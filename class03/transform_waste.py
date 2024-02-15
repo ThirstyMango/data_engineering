@@ -1,0 +1,218 @@
+#!/usr/bin/env python3
+
+import logging
+import sys
+
+import pandas as pd
+
+# Logging configuration
+logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")
+
+
+def load_csv_to_dataframe(file_path: str) -> pd.DataFrame:
+    """
+    Loads data from a CSV file into a pandas DataFrame.
+
+    Args:
+        file_path (str): Path to the CSV file.
+
+    Returns:
+        pd.DataFrame: Data in the form of a pandas DataFrame.
+
+    Raises:
+        Exception: If loading the file fails.
+    """
+    try:
+        dataframe = pd.read_csv(file_path)
+        return dataframe
+    except Exception as e:
+        logging.error(f"Error loading CSV file: {e}")
+        raise
+
+
+def select_rows(
+    dataframe: pd.DataFrame, property_name: str, property_value: int
+) -> pd.DataFrame:
+    """
+    Selects rows based on a property value from a pandas DataFrame.
+
+    Args:
+        dataframe (pd.DataFrame): DataFrame from which rows should be selected.
+        property_name (str): Name of the property for selection.
+        property_value (int): Value of the property for selection.
+
+    Returns:
+        pd.DataFrame: DataFrame with selected rows.
+
+    Raises:
+        Exception: If selecting rows fails.
+    """
+    try:
+        selected_data = dataframe[dataframe[property_name] == property_value]
+        return selected_data
+    except Exception as e:
+        logging.error(f"Error selecting rows: {e}")
+        raise
+
+
+def project_columns(dataframe: pd.DataFrame, columns: list) -> pd.DataFrame:
+    """
+    Projects columns in a pandas DataFrame.
+
+    Args:
+        dataframe (pd.DataFrame): DataFrame from which columns should be selected.
+        columns (list): List of column names to keep.
+
+    Returns:
+        pd.DataFrame: DataFrame with selected columns.
+
+    Raises:
+        Exception: If projecting columns fails.
+    """
+    try:
+        return dataframe[columns]
+    except Exception as e:
+        logging.error(f"Error performing column projection: {e}")
+        raise
+
+
+def rename_columns(dataframe: pd.DataFrame, column_names: dict) -> pd.DataFrame:
+    """
+    Renames columns in a pandas DataFrame.
+
+    Args:
+        dataframe (pd.DataFrame): DataFrame to be renamed.
+        column_names (dict): Dictionary where keys are original column names and values are new names.
+
+    Returns:
+        pd.DataFrame: DataFrame with renamed columns.
+
+    Raises:
+        Exception: If renaming columns fails.
+    """
+    try:
+        return dataframe.rename(columns=column_names, copy=False)
+    except Exception as e:
+        logging.error(f"Error renaming columns: {e}")
+        raise
+
+
+def encode_region_names(dataframe: pd.DataFrame) -> pd.DataFrame:
+    """
+    Encodes region names to numeric values in a pandas DataFrame.
+
+    Args:
+        dataframe (pd.DataFrame): DataFrame containing region names.
+
+    Returns:
+        pd.DataFrame: DataFrame with encoded region names.
+
+    Raises:
+        Exception: If encoding region names fails.
+    """
+    try:
+        region_mapping = {
+            "Hlavní město Praha": 1,
+            "Středočeský kraj": 2,
+            "Jihočeský kraj": 3,
+            "Plzeňský kraj": 4,
+            "Karlovarský kraj": 5,
+            "Ústecký kraj": 6,
+            "Liberecký kraj": 7,
+            "Královéhradecký kraj": 8,
+            "Pardubický kraj": 9,
+            "Kraj Vysočina": 10,
+            "Jihomoravský kraj": 11,
+            "Olomoucký kraj": 12,
+            "Moravskoslezský kraj": 13,
+            "Zlínský kraj": 14,
+        }
+        dataframe["id"] = dataframe["id"].map(region_mapping)
+        return dataframe
+    except Exception as e:
+        logging.error(f"Error converting values in 'id' column: {e}")
+        raise
+
+
+def normalize(dataframe: pd.DataFrame, columns: list, ident_name: str) -> pd.DataFrame:
+    """
+    Normalizes data in a pandas DataFrame.
+
+    Args:
+        dataframe (pd.DataFrame): DataFrame to be normalized.
+        columns (list): List of columns to be used for normalization.
+        ident_name (str): Name for the identifier column.
+
+    Returns:
+        pd.DataFrame: Normalized DataFrame.
+    """
+    try:
+        categories = dataframe[columns].copy()
+        categories.drop_duplicates(subset=columns, inplace=True)
+        categories[ident_name] = range(1, len(categories) + 1)
+
+        dataframe = pd.merge(dataframe, categories, on=columns, how="left")
+        dataframe.drop(columns, axis=1, inplace=True)
+
+        return dataframe, categories
+    except Exception as e:
+        logging.error(f"Error disaggregating columns: {e}")
+        raise
+
+
+def save_dataframe_to_csv(dataframe: pd.DataFrame, file_path: str) -> None:
+    """
+    Saves a pandas DataFrame to a CSV file.
+
+    Args:
+        dataframe (pd.DataFrame): DataFrame to be saved.
+        file_path (str): Path to the output CSV file.
+
+    Raises:
+        Exception: If saving the DataFrame to a CSV file fails.
+    """
+    try:
+        dataframe.to_csv(file_path, index=False)
+        logging.info(f"Result has been saved to the file: {file_path}")
+    except Exception as e:
+        logging.error(f"Failed to save the result to CSV file: {e}")
+        raise
+
+
+if __name__ == "__main__":
+    if len(sys.argv) != 4:
+        logging.error(
+            "Usage: python script.py <input_file_path> <output_file_path1> <output_file_path2>"
+        )
+        sys.exit(1)
+
+    input_file_path = sys.argv[1]
+    output_file_path = sys.argv[2]
+    output_file_path2 = sys.argv[3]
+
+    try:
+        dataframe = load_csv_to_dataframe(input_file_path)
+
+        selected_data = select_rows(dataframe, "uzemi_cis", 100)
+        projected_data = project_columns(
+            selected_data, ["uzemi_txt", "stapro_txt", "cznace_txt", "hodnota", "rok"]
+        )
+        renamed_data = rename_columns(
+            projected_data,
+            {
+                "uzemi_txt": "id",
+                "stapro_txt": "stapro_txt",
+                "cznace_txt": "cznace_txt",
+                "hodnota": "value",
+                "rok": "year",
+            },
+        )
+        renamed_data = encode_region_names(renamed_data)
+        renamed_data, categories = normalize(
+            renamed_data, ["stapro_txt", "cznace_txt"], "cate_id"
+        )
+
+        save_dataframe_to_csv(renamed_data, output_file_path)
+        save_dataframe_to_csv(categories, output_file_path2)
+    except Exception as e:
+        logging.error(f"Failed to process the data: {e}")
