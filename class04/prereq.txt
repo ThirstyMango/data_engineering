@@ -1,0 +1,10 @@
+python3 -m pip install --upgrade pip
+
+# Install psycopg2-binary: This package provides pre-built binary wheels, so you don't need to compile it from source.
+pip install psycopg2-binary
+
+# Add PostgreSQL bin directory to PATH
+export PATH=$PATH:/Applications/Postgres.app/Contents/Versions/15/bin
+
+
+pip install psycopg2
