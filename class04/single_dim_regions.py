@@ -56,7 +56,7 @@ def read_data_from_file(file_path: str) -> pd.DataFrame:
 
 def execute_ddl(conn_params: Dict[str, Any], ddl_statement: str) -> None:
     """
-    Alter the table to add primary key constraints.
+    Create, drop or alter the table.
 
     Args:
         conn_params (dict): Connection parameters for the database.
@@ -102,6 +102,10 @@ def insert_data(
 
 
 class DimRegionsQueries:
+    """
+    Contains SQL queries related to the dim_regions table.
+    """
+
     drop_table_query = """
     DROP TABLE IF EXISTS dim_regions;
     """
