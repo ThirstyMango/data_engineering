@@ -107,12 +107,13 @@ def rename_columns(dataframe: pd.DataFrame, column_names: dict) -> pd.DataFrame:
         raise
 
 
-def encode_region_names(dataframe: pd.DataFrame) -> pd.DataFrame:
+def encode_region_names(dataframe: pd.DataFrame, column_name: str) -> pd.DataFrame:
     """
     Encodes region names to numeric values in a DataFrame.
 
     Args:
         dataframe (pd.DataFrame): DataFrame containing region names.
+        column_name (str): Name of the column to encode its values.
 
     Returns:
         pd.DataFrame: DataFrame with encoded region names.
@@ -137,10 +138,10 @@ def encode_region_names(dataframe: pd.DataFrame) -> pd.DataFrame:
             "Moravskoslezský kraj": 13,
             "Zlínský kraj": 14,
         }
-        dataframe["region_id"] = dataframe["region_id"].map(region_mapping)
+        dataframe[column_name] = dataframe[column_name].map(region_mapping)
         return dataframe
     except Exception as e:
-        logging.error(f"Error replacing values in the 'region_id' column: {e}")
+        logging.error(f"Error replacing values in the 'region_ref' column: {e}")
         raise
 
 
@@ -188,6 +189,7 @@ def normalize(dataframe: pd.DataFrame, columns: list, ident_name: str) -> pd.Dat
 
         dataframe = pd.merge(dataframe, categories, on=columns, how="left")
         dataframe.drop(columns, axis=1, inplace=True)
+        dataframe = rename_columns(dataframe, {"cate_id": "cate_ref"})
 
         return dataframe, categories
     except Exception as e:
@@ -235,18 +237,16 @@ if __name__ == "__main__":
         dataframe = rename_columns(
             dataframe,
             {
-                "hodnota": "value",
-                "ukazatel_txt": "UKAZATEL_TODO",
-                "ozp_txt": "OZP_TODO",
-                "uzemi_txt": "region_id",
+                "hodnota": "expenses_amount",
+                "ukazatel_txt": "ukazatel",
+                "ozp_txt": "ozp",
+                "uzemi_txt": "region_ref",
                 "rok": "year",
             },
         )
-        dataframe = encode_region_names(dataframe)
-        dataframe = filter_empty_values(dataframe, "value")
-        dataframe, categories = normalize(
-            dataframe, ["UKAZATEL_TODO", "OZP_TODO"], "cate_id"
-        )
+        dataframe = encode_region_names(dataframe, "region_ref")
+        dataframe = filter_empty_values(dataframe, "expenses_amount")
+        dataframe, categories = normalize(dataframe, ["ukazatel", "ozp"], "cate_id")
 
         save_dataframe_to_csv(dataframe, output_file_path)
         save_dataframe_to_csv(categories, output_file_path2)

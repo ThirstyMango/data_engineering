@@ -109,7 +109,9 @@ def format_numbers(dataframe: pd.DataFrame, column: str) -> pd.DataFrame:
         Exception: If formatting numbers fails.
     """
     try:
-        dataframe[column] = dataframe[column].str.replace(" ", "").str.replace(",", ".")
+        dataframe[column] = (
+            dataframe[column].str.replace(r"\s+", "", regex=True).str.replace(",", ".")
+        )
         return dataframe
     except Exception as e:
         logging.error(f"Error formatting numbers: {e}")
@@ -145,9 +147,9 @@ if __name__ == "__main__":
 
     try:
         dataframe = load_csv_to_dataframe(input_file_path)
-        dataframe = add_surrogate_key(dataframe, "id")
+        dataframe = add_surrogate_key(dataframe, "region_id")
         dataframe = project_columns(
-            dataframe, ["id", "Název kraje  (kraj)", "Rozloha  (km²)"]
+            dataframe, ["region_id", "Název kraje  (kraj)", "Rozloha  (km²)"]
         )
         dataframe = rename_columns(
             dataframe,

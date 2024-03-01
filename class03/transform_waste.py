@@ -97,12 +97,13 @@ def rename_columns(dataframe: pd.DataFrame, column_names: dict) -> pd.DataFrame:
         raise
 
 
-def encode_region_names(dataframe: pd.DataFrame) -> pd.DataFrame:
+def encode_region_names(dataframe: pd.DataFrame, column_name: str) -> pd.DataFrame:
     """
     Encodes region names to numeric values in a pandas DataFrame.
 
     Args:
         dataframe (pd.DataFrame): DataFrame containing region names.
+        column_name (str): Name of the column to encode its values.
 
     Returns:
         pd.DataFrame: DataFrame with encoded region names.
@@ -127,10 +128,10 @@ def encode_region_names(dataframe: pd.DataFrame) -> pd.DataFrame:
             "Moravskoslezský kraj": 13,
             "Zlínský kraj": 14,
         }
-        dataframe["id"] = dataframe["id"].map(region_mapping)
+        dataframe[column_name] = dataframe[column_name].map(region_mapping)
         return dataframe
     except Exception as e:
-        logging.error(f"Error converting values in 'id' column: {e}")
+        logging.error(f"Error converting values in {column_name} column: {e}")
         raise
 
 
@@ -153,6 +154,7 @@ def normalize(dataframe: pd.DataFrame, columns: list, ident_name: str) -> pd.Dat
 
         dataframe = pd.merge(dataframe, categories, on=columns, how="left")
         dataframe.drop(columns, axis=1, inplace=True)
+        dataframe = rename_columns(dataframe, {"cate_id": "cate_ref"})
 
         return dataframe, categories
     except Exception as e:
@@ -200,16 +202,16 @@ if __name__ == "__main__":
         renamed_data = rename_columns(
             projected_data,
             {
-                "uzemi_txt": "id",
-                "stapro_txt": "stapro_txt",
-                "cznace_txt": "cznace_txt",
-                "hodnota": "value",
+                "uzemi_txt": "region_ref",
+                "stapro_txt": "stapro",
+                "cznace_txt": "cznace",
+                "hodnota": "waste_amount",
                 "rok": "year",
             },
         )
-        renamed_data = encode_region_names(renamed_data)
+        renamed_data = encode_region_names(renamed_data, "region_ref")
         renamed_data, categories = normalize(
-            renamed_data, ["stapro_txt", "cznace_txt"], "cate_id"
+            renamed_data, ["stapro", "cznace"], "cate_id"
         )
 
         save_dataframe_to_csv(renamed_data, output_file_path)

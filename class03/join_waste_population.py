@@ -116,9 +116,11 @@ if __name__ == "__main__":
         first_dataframe = load_csv_to_dataframe(input_file_path1)
         second_dataframe = load_csv_to_dataframe(input_file_path2)
 
-        dataframe = join_dataframes(first_dataframe, second_dataframe, ["id", "year"], "inner")
+        dataframe = join_dataframes(
+            first_dataframe, second_dataframe, ["region_ref", "year"], "inner"
+        )
         dataframe = calculate_new_column_as_share(
-            dataframe, "value", "population", "waste_per_capita"
+            dataframe, "waste_amount", "population", "waste_per_capita"
         )
 
         save_dataframe_to_csv(dataframe, output_file_path)

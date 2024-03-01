@@ -51,12 +51,13 @@ def rename_columns(dataframe: pd.DataFrame, column_names: dict) -> pd.DataFrame:
         raise
 
 
-def encode_region_names(dataframe: pd.DataFrame) -> pd.DataFrame:
+def encode_region_names(dataframe: pd.DataFrame, column_name: str) -> pd.DataFrame:
     """
     Encodes region names to numeric values in a pandas DataFrame.
 
     Args:
         dataframe (pd.DataFrame): DataFrame containing region names.
+        column_name (str): Name of the column to encode its values.
 
     Returns:
         pd.DataFrame: DataFrame with encoded region names.
@@ -83,11 +84,11 @@ Praha""": 1,
             "Zlínský": 14,
         }
 
-        dataframe["id"] = dataframe["id"].map(region_mapping)
+        dataframe[column_name] = dataframe[column_name].map(region_mapping)
 
         return dataframe
     except Exception as e:
-        logging.error(f"Error replacing values in the 'id' column: {e}")
+        logging.error(f"Error replacing values in the {column_name} column: {e}")
         raise
 
 
@@ -122,9 +123,10 @@ if __name__ == "__main__":
         dataframe = load_csv_to_dataframe(input_file_path)
 
         dataframe = rename_columns(
-            dataframe, {"region": "id", "population": "population", "year": "year"}
+            dataframe,
+            {"region": "region_ref", "population": "population", "year": "year"},
         )
-        dataframe = encode_region_names(dataframe)
+        dataframe = encode_region_names(dataframe, "region_ref")
 
         save_dataframe_to_csv(dataframe, output_file_path)
     except Exception as e:

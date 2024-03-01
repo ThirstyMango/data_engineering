@@ -1,0 +1,8 @@
+{
+    "dim_regions": "input/dim_regions.csv",
+    "dim_years": "input/dim_years.csv",
+    "dim_waste_category": "input/dim_waste_category.csv",
+    "dim_expenses_category": "input/dim_expenses_category.csv",
+    "fact_waste_population": "input/fact_waste_population.csv",
+    "fact_expenses": "input/fact_expenses.csv"
+}

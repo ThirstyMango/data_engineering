@@ -1,4 +1,4 @@
-
+#!/bin/bash
 
 python3 extract_waste_csv.py https://www.czso.cz/documents/62353418/118474244/280040-19data112919.csv dataset_waste.csv
 

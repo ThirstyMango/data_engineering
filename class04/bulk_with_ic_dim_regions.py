@@ -1,9 +1,11 @@
-import csv
+#!/usr/bin/env python3
+
 import json
 import logging
 import sys
-from typing import Any, Dict, List, Tuple
+from typing import Any, Dict
 
+import pandas as pd
 from psycopg2 import Error, connect
 from psycopg2.extras import execute_values
 
@@ -33,55 +35,43 @@ def read_config_file(config_file: str) -> Dict[str, Any]:
     return config
 
 
-def read_data_from_file(file_path: str) -> List[Tuple[int, str, float]]:
+def read_data_from_file(file_path: str) -> pd.DataFrame:
     """
-    Read data from a CSV file.
+    Read data from a CSV file using Pandas.
 
     Args:
         file_path (str): Path to the CSV file.
 
     Returns:
-        list: List of tuples containing the data.
+        pd.DataFrame: DataFrame containing the data.
     """
-    data: List[Tuple[int, str, float]] = []
     try:
-        with open(file_path, "r", newline="") as file:
-            reader = csv.reader(file)
-            next(reader)  # Skip header
-            for row in reader:
-                data.append((int(row[0]), row[1], float(row[2])))
+        data_df = pd.read_csv(file_path)
     except FileNotFoundError:
         logging.error(f"File '{file_path}' not found.")
         raise
     except Exception as e:
         logging.error(f"An error occurred while reading data from file: {e}")
         raise
-    return data
+    return data_df
 
 
-def create_table(
-    conn_params: Dict[str, Any], drop_table_query: str, create_table_query: str
-) -> None:
+def execute_ddl(conn_params: Dict[str, Any], ddl_statement: str) -> None:
     """
-    Create a table in the database.
+    Alter the table to add primary key constraints.
 
     Args:
         conn_params (dict): Connection parameters for the database.
-        drop_table_query (str): SQL query to drop the table if it already exists.
-        create_table_query (str): SQL query to create the table.
+        ddl_statement (str): SQL query to create, drop or alter the table.
     """
     try:
         conn = connect(**conn_params)
         cur = conn.cursor()
 
-        # Drop the table if it already exists
-        cur.execute(drop_table_query)
-
-        # Create the table
-        cur.execute(create_table_query)
+        cur.execute(ddl_statement)
         conn.commit()
     except Error as e:
-        logging.error(f"Error creating table: {e}")
+        logging.error(f"Error altering table: {e}")
         raise
     finally:
         cur.close()
@@ -89,7 +79,7 @@ def create_table(
 
 
 def insert_data(
-    conn_params: Dict[str, Any], insert_query: str, data: List[Tuple[int, str, float]]
+    conn_params: Dict[str, Any], insert_query: str, data_df: pd.DataFrame
 ) -> None:
     """
     Insert data into the database.
@@ -97,13 +87,13 @@ def insert_data(
     Args:
         conn_params (dict): Connection parameters for the database.
         insert_query (str): SQL query to insert data.
-        data (list): List of tuples containing the data to insert.
+        data_df (pd.DataFrame): DataFrame containing the data to insert.
     """
     try:
         conn = connect(**conn_params)
         cur = conn.cursor()
 
-        execute_values(cur, insert_query, data)
+        execute_values(cur, insert_query, data_df.to_numpy())
         conn.commit()
     except Error as e:
         logging.error(f"Error inserting data: {e}")
@@ -111,6 +101,25 @@ def insert_data(
     finally:
         cur.close()
         conn.close()
+
+
+class DimRegionsQueries:
+    drop_table_query = """
+    DROP TABLE IF EXISTS dim_regions;
+    """
+
+    create_table_query = """
+    CREATE TABLE IF NOT EXISTS dim_regions (
+        region_id INTEGER PRIMARY KEY,
+        region_name VARCHAR(255),
+        region_area FLOAT
+    );
+    """
+
+    insert_query = """
+    INSERT INTO dim_regions (region_id, region_name, region_area)
+    VALUES %s;
+    """
 
 
 if __name__ == "__main__":
@@ -124,28 +133,13 @@ if __name__ == "__main__":
     try:
         conn_params = read_config_file(config_file)
 
-        drop_table_query = """
-        DROP TABLE IF EXISTS dim_regions;
-        """
-
-        create_table_query = """
-        CREATE TABLE IF NOT EXISTS dim_regions (
-            id SERIAL PRIMARY KEY,
-            region_name VARCHAR(255),
-            region_area FLOAT
-        );
-        """
-
-        insert_query = """
-        INSERT INTO dim_regions (id, region_name, region_area)
-        VALUES %s;
-        """
-
         data = read_data_from_file(dataset_file)
 
-        create_table(conn_params, drop_table_query, create_table_query)
+        execute_ddl(conn_params, DimRegionsQueries.drop_table_query)
 
-        insert_data(conn_params, insert_query, data)
+        execute_ddl(conn_params, DimRegionsQueries.create_table_query)
+
+        insert_data(conn_params, DimRegionsQueries.insert_query, data)
 
         logging.info("Data insertion completed successfully.")
     except Exception as e:
