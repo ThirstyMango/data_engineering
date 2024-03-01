@@ -84,7 +84,7 @@ def insert_data(
 
 def execute_ddl(conn_params: Dict[str, Any], ddl_statement: str) -> None:
     """
-    Alter the table to add primary key constraints.
+    Create, drop or alter the table.
 
     Args:
         conn_params (dict): Connection parameters for the database.
@@ -105,6 +105,10 @@ def execute_ddl(conn_params: Dict[str, Any], ddl_statement: str) -> None:
 
 
 class DimRegionsQueries:
+    """
+    Contains SQL queries related to the dim_regions table.
+    """
+
     drop_table_query = """
     DROP TABLE IF EXISTS dim_regions;
     """
@@ -129,6 +133,10 @@ class DimRegionsQueries:
 
 
 class DimYearsQueries:
+    """
+    Contains SQL queries related to the dim_years table.
+    """
+
     drop_table_query = """
     DROP TABLE IF EXISTS dim_years;
     """
@@ -151,6 +159,10 @@ class DimYearsQueries:
 
 
 class DimWasteCategoryQueries:
+    """
+    Contains SQL queries related to the dim_waste_category table.
+    """
+
     drop_table_query = """
     DROP TABLE IF EXISTS dim_waste_category;
     """
@@ -175,6 +187,10 @@ class DimWasteCategoryQueries:
 
 
 class DimExpensesCategoryQueries:
+    """
+    Contains SQL queries related to the dim_expenses_category table.
+    """
+
     drop_table_query = """
     DROP TABLE IF EXISTS dim_expenses_category;
     """
@@ -199,6 +215,10 @@ class DimExpensesCategoryQueries:
 
 
 class FactWastePopulationQueries:
+    """
+    Contains SQL queries related to the fact_waste table.
+    """
+
     drop_table_query = """
     DROP TABLE IF EXISTS fact_waste;
     """
@@ -228,6 +248,10 @@ class FactWastePopulationQueries:
 
 
 class FactExpensesQueries:
+    """
+    Contains SQL queries related to the fact_expenses table.
+    """
+
     drop_table_query = """
     DROP TABLE IF EXISTS fact_expenses;
     """
