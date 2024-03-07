@@ -44,7 +44,7 @@ def read_data_from_file(file_path: str) -> pd.DataFrame:
         pd.DataFrame: DataFrame containing the data.
     """
     try:
-        data_df = pd.read_csv(file_path)
+        data_df = pd.read_csv(file_path, dtype=str)
     except FileNotFoundError:
         logging.error(f"File '{file_path}' not found.")
         raise

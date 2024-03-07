@@ -160,7 +160,7 @@ def filter_empty_values(dataframe: pd.DataFrame, column_name: str) -> pd.DataFra
         Exception: If filtering empty values fails.
     """
     try:
-        filtered_rows = dataframe[dataframe[column_name] != ""]
+        filtered_rows = dataframe[pd.to_numeric(dataframe[column_name], errors='coerce').notnull()]
         return filtered_rows
     except Exception as e:
         logging.error(f"Error filtering empty values: {e}")

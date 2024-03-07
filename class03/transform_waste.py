@@ -135,6 +135,28 @@ def encode_region_names(dataframe: pd.DataFrame, column_name: str) -> pd.DataFra
         raise
 
 
+def filter_empty_values(dataframe: pd.DataFrame, column_name: str) -> pd.DataFrame:
+    """
+    Filters rows with empty values in a specific column.
+
+    Args:
+        dataframe (pd.DataFrame): DataFrame to be filtered.
+        column_name (str): Name of the column to be checked for empty values.
+
+    Returns:
+        pd.DataFrame: DataFrame with empty values filtered out.
+
+    Raises:
+        Exception: If filtering empty values fails.
+    """
+    try:
+        filtered_rows = dataframe[pd.to_numeric(dataframe[column_name], errors='coerce').notnull()]
+        return filtered_rows
+    except Exception as e:
+        logging.error(f"Error filtering empty values: {e}")
+        raise
+
+
 def normalize(dataframe: pd.DataFrame, columns: list, ident_name: str) -> pd.DataFrame:
     """
     Normalizes data in a pandas DataFrame.
@@ -196,11 +218,11 @@ if __name__ == "__main__":
         dataframe = load_csv_to_dataframe(input_file_path)
 
         selected_data = select_rows(dataframe, "uzemi_cis", 100)
-        projected_data = project_columns(
+        selected_data = project_columns(
             selected_data, ["uzemi_txt", "stapro_txt", "cznace_txt", "hodnota", "rok"]
         )
-        renamed_data = rename_columns(
-            projected_data,
+        selected_data = rename_columns(
+            selected_data,
             {
                 "uzemi_txt": "region_ref",
                 "stapro_txt": "stapro",
@@ -209,12 +231,13 @@ if __name__ == "__main__":
                 "rok": "year",
             },
         )
-        renamed_data = encode_region_names(renamed_data, "region_ref")
-        renamed_data, categories = normalize(
-            renamed_data, ["stapro", "cznace"], "cate_id"
+        selected_data = encode_region_names(selected_data, "region_ref")
+        selected_data = filter_empty_values(selected_data, "waste_amount")
+        selected_data, categories = normalize(
+            selected_data, ["stapro", "cznace"], "cate_id"
         )
 
-        save_dataframe_to_csv(renamed_data, output_file_path)
+        save_dataframe_to_csv(selected_data, output_file_path)
         save_dataframe_to_csv(categories, output_file_path2)
     except Exception as e:
         logging.error(f"Failed to process the data: {e}")
