@@ -1,6 +1,7 @@
 import csv
 import logging
 from datetime import datetime, timedelta
+from typing import List
 
 import pandas as pd
 import requests
