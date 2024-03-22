@@ -233,11 +233,11 @@ class DimRegionsQueries:
     """
 
     drop_table_query = """
-    DROP TABLE IF EXISTS dim_regionsXX;
+    DROP TABLE IF EXISTS dim_regions;
     """
 
     create_table_query = """
-    CREATE TABLE dim_regionsXX (
+    CREATE TABLE dim_regions (
         region_id INTEGER,
         region_name VARCHAR(255),
         region_area FLOAT
@@ -245,13 +245,13 @@ class DimRegionsQueries:
     """
 
     insert_query = """
-    INSERT INTO dim_regionsXX (region_id, region_name, region_area)
+    INSERT INTO dim_regions (region_id, region_name, region_area)
     VALUES %s;
     """
 
     alter_table_query = """
-    ALTER TABLE dim_regionsXX
-    ADD CONSTRAINT dim_regions_pkXX PRIMARY KEY (region_id);
+    ALTER TABLE dim_regions
+    ADD CONSTRAINT dim_regions_pk PRIMARY KEY (region_id);
     """
 
 
@@ -259,20 +259,19 @@ default_args = {"owner": "koupil", "retries": 3, "retry_delay": timedelta(minute
 
 
 @dag(
-    dag_id="dag_etl_regions",
+    dag_id="dag_taskflow",
     default_args=default_args,
-    start_date=datetime(2024, 3, 21),
+    start_date=datetime(2024, 3, 25),
     schedule_interval="@daily",
     catchup=False,
 )
 def etl_regions():
     @task()
-    def extract_region_data(url: str) -> str:
+    def extract_regions_dataset(url: str) -> str:
         try:
             output_file_path = "dataset_regions.csv"
             html_content = fetch_html_content(url)
             table = extract_table(html_content)
-            preview_table(table, num_rows=10)
             save_as_csv(table, output_file_path)
             logging.info("File was successfully saved as " + output_file_path)
             return output_file_path
@@ -281,7 +280,7 @@ def etl_regions():
             raise
 
     @task()
-    def transform_region_dataset(input_file_path: str) -> str:
+    def transform_regions_dataset(input_file_path: str) -> str:
         output_file_path = "TODO.CSV"
 
         try:
@@ -327,19 +326,16 @@ def etl_regions():
             with open(file_path, "r") as f:
                 columns = f.readline().strip().split(",")
                 # Assuming first line contains column names
-                copy_sql = f"COPY dim_regionsXX ({', '.join(columns)}) FROM STDIN WITH CSV HEADER"
+                copy_sql = f"COPY dim_regions ({', '.join(columns)}) FROM STDIN WITH CSV HEADER"
                 hook.copy_expert(copy_sql, f.name)
-        except FileNotFoundError:
-            logging.error(f"File '{file_path}' not found.")
-            raise
-        except Exception as e:
-            logging.error(f"An error occurred while reading data from file: {e}")
+        except Exception as ex:
+            logging.error(f"An error occurred while inserting data from file: {ex}")
             raise
 
-    input_file_path = extract_region_data(
+    input_file_path = extract_regions_dataset(
         url="https://cs.wikipedia.org/wiki/Kraje_v_Česku"
     )
-    data_file = transform_region_dataset(input_file_path)
+    data_file = transform_regions_dataset(input_file_path)
 
     (
         input_file_path
@@ -351,4 +347,4 @@ def etl_regions():
     )
 
 
-dag_etl_regions = etl_regions()
+etl_regions = etl_regions()

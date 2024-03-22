@@ -101,27 +101,26 @@ default_args = {"owner": "koupil", "retries": 3, "retry_delay": timedelta(minute
 
 
 @dag(
-    dag_id="dag_extract_region_data",
+    dag_id="dag_extract_regions_dataset",
     default_args=default_args,
-    start_date=datetime(2024, 3, 20),
+    start_date=datetime(2024, 3, 25),
     schedule_interval="@daily",
 )
-def extract_workflow():
+def dag_extract_regions_dataset():
     @task()
-    def extract_region_data(url: str, output_file_path: str):
+    def extract_regions_data(url: str, output_file_path: str):
         try:
             html_content = fetch_html_content(url)
             table = extract_table(html_content)
-            preview_table(table, num_rows=10)
             save_as_csv(table, output_file_path)
             logging.info("File was successfully saved as " + output_file_path)
         except Exception:
             logging.error("Failed to download file content.")
 
-    extract_region_data(
+    extract_regions_data(
         url="https://cs.wikipedia.org/wiki/Kraje_v_Česku",
         output_file_path="dataset_regions.csv",
     )
 
 
-dag_extract__region_data = extract_workflow()
+dag_extract_regions_dataset = dag_extract_regions_dataset()

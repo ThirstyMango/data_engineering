@@ -230,29 +230,28 @@ default_args = {"owner": "koupil", "retries": 3, "retry_delay": timedelta(minute
 
 
 @dag(
-    dag_id="dag_extract_transform_region_data_v4",
+    dag_id="dag_extract_transform_dim_regions",
     default_args=default_args,
-    start_date=datetime(2024, 3, 20),
+    start_date=datetime(2024, 3, 25),
     schedule_interval="@daily",
 )
 def extract_transform_workflow():
     @task()
-    def extract_region_data(url: str) -> str:
+    def extract_regions_data(url: str) -> str:
         try:
             output_file_path = "dataset_regions.csv"
             html_content = fetch_html_content(url)
             table = extract_table(html_content)
-            preview_table(table, num_rows=10)
             save_as_csv(table, output_file_path)
             logging.info("File was successfully saved as " + output_file_path)
             return output_file_path
         except Exception:
             logging.error("Failed to download file content.")
-            return "TODO"
+            raise
 
     @task()
-    def transform_region_dataset(input_file_path: str):
-        output_file_path = "TODO.CSV"
+    def transform_regions_dataset(input_file_path: str):
+        output_file_path = "dim_regions.csv"
 
         try:
             dataframe = load_csv_to_dataframe(input_file_path)
@@ -272,10 +271,10 @@ def extract_transform_workflow():
         except Exception as e:
             logging.error(f"Failed to process the data: {e}")
 
-    input_file_path = extract_region_data(
+    input_file_path = extract_regions_data(
         url="https://cs.wikipedia.org/wiki/Kraje_v_Česku"
     )
-    transform_region_dataset(input_file_path)
+    transform_regions_dataset(input_file_path)
 
 
-dag_extract_transform_region_data_v4 = extract_transform_workflow()
+extract_transform_workflow = extract_transform_workflow()
