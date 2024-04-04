@@ -31,12 +31,12 @@ def as_data_cube(data):
 
     create_concept_schemes(result)
     create_resource_classes(result)
-    create_resources(result, data)
+    map = create_resources(result, data)
     dimensions = create_dimensions(result)
     measures = create_measures(result)
     structure = create_structure(result, dimensions, measures)
-    #dataset = create_dataset(result, structure)
-    #create_observations(result, dataset, data)
+    dataset = create_dataset(result, structure)
+    create_observations(result, dataset, data, map)
 
     return result
 
@@ -174,9 +174,13 @@ def create_resources(collector: Graph, data: pd.DataFrame):
         collector.add((year_resource, SKOS.inScheme, NSR.year))
         collector.add((year_resource, SKOS.inScheme, SDMX_CODE.timePeriod))
     
+
+    map = {}
+    
     region_names = data["region_name"].unique()
     for index,region_name in enumerate(region_names):
         #encoded_region_name = urllib.parse.quote(region_name.encode(), safe='')
+        map['REG::' + str(region_name)] = index
         region_name_resource = NSR[f"region_name/{index}"]
         collector.add((region_name_resource, RDF.type, SKOS.Concept))
         collector.add((region_name_resource, RDF.type, SDMX_CODE.Region))
@@ -189,6 +193,7 @@ def create_resources(collector: Graph, data: pd.DataFrame):
     stapros = data["stapro"].unique()
     for index, stapro in enumerate(stapros):
         #encoded_stapro = urllib.parse.quote(stapro.encode(), safe='')
+        map['STA::' + str(stapro)] = index
         stapro_resource = NSR[f"stapro/{index}"]
         collector.add((stapro_resource, RDF.type, SKOS.Concept))
         #collector.add((stapro_resource, RDF.type, SDMX_CODE.Category))
@@ -203,6 +208,7 @@ def create_resources(collector: Graph, data: pd.DataFrame):
     cznaces = data["cznace"].unique()
     for index, cznace in enumerate(cznaces):
         #encoded_cznace = urllib.parse.quote(cznace, safe='')
+        map['CZN::' + str(cznace)] = index
         cznace_resource = NSR[f"cznace/{index}"]
         collector.add((cznace_resource, RDF.type, SKOS.Concept))
         #collector.add((cznace_resource, RDF.type, SDMX_CODE.Category))
@@ -211,6 +217,8 @@ def create_resources(collector: Graph, data: pd.DataFrame):
         collector.add((cznace_resource, SKOS.prefLabel, Literal(cznace, lang="cs")))
         collector.add((cznace_resource, SKOS.inScheme, NSR.cznace))
         #collector.add((cznace_resource, SKOS.inScheme, SDMX_CODE.category))
+
+    return map
 
 def create_dimensions(collector: Graph):
     year = NS.year
@@ -306,14 +314,19 @@ def create_structure(collector: Graph, dimensions, measures):
 def create_dataset(collector: Graph, structure):
     dataset = NSR.dataCubeInstance
     collector.add((dataset, RDF.type, QB.DataSet))
+    collector.add((dataset, RDFS.label, Literal("Produkce odpadů v krajích České republiky", lang="en")))
     collector.add((dataset, RDFS.label, Literal("Waste Data Cube", lang="en")))
     collector.add((dataset, QB.structure, structure))
     collector.add((dataset, DCTERMS.publisher, Literal("Publisher Name", lang="en")))
     collector.add((dataset, DCTERMS.issued, Literal("2024-04-04", datatype=XSD.date)))
+    collector.add((dataset, DCTERMS.modified, Literal("2024-04-04", datatype=XSD.date)))
+    collector.add((dataset, DCTERMS.title, Literal("Produkce odpadů v krajích České republiky", lang="en")))
+    collector.add((dataset, DCTERMS.title, Literal("Waste Data Cube", lang="en")))
+    collector.add((dataset, DCTERMS.license, Literal("https://gitlab.mff.cuni.cz/contosp/ndbi046/-/blob/master/LICENSE", datatype=XSD.anyURI)))
 
     return dataset
 
-def create_observations(collector: Graph, dataset, data: pd.DataFrame):
+def create_observations(collector: Graph, dataset, data: pd.DataFrame, map):
     for index, row in data.iterrows():
         resource = NSR["observation-" + str(index).zfill(3)]
 
@@ -321,24 +334,29 @@ def create_observations(collector: Graph, dataset, data: pd.DataFrame):
         collector.add((resource, RDF.type, QB.Observation))
         collector.add((resource, QB.dataSet, dataset))
         
-        collector.add((resource, NS.year, Literal(row['year'], datatype=XSD.integer)))
+        collector.add((resource, NS.year, NSR[f"year/{row['year']}"]))
 
         # Dimension: Waste Category
         waste_category = BNode()
         collector.add((resource, NS.waste_category, waste_category))
-        collector.add((waste_category, NS.stapro, Literal(row['stapro'], datatype=XSD.string)))
-        collector.add((waste_category, NS.cznace, Literal(row['cznace'], datatype=XSD.string)))
+        key = 'STA::' + str(row['stapro'])
+        collector.add((waste_category, NS.stapro, NSR[f"stapro/{map[key]}"]))
+        key2 = 'CZN::' + str(row['cznace'])
+        collector.add((waste_category, NS.cznace, NSR[f"cznace/{map[key2]}"]))
         
         # Dimension: Region
         region = BNode()
         collector.add((resource, NS.region, region))
-        collector.add((region, NS.region_name, Literal(row['region_name'], datatype=XSD.string)))
+        key3 = 'REG::' + str(row['region_name'])
+        collector.add((region, NS.region_name, NSR[f"region_name/{map[key3]}"]))
         collector.add((region, NS.region_area, Literal(row['region_area'], datatype=XSD.string)))
         
         # Measures
         collector.add((resource, NS.population, Literal(row['population'], datatype=XSD.integer)))
         collector.add((resource, NS.waste_amount, Literal(row['waste_amount'], datatype=XSD.float)))
         collector.add((resource, NS.waste_per_capita, Literal(row['waste_per_capita'], datatype=XSD.float)))
+
+
 
 def main():
     file_path = "dataset.csv"
