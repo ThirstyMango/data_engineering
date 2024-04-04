@@ -23,9 +23,14 @@
 
 #!/usr/bin/env python3
 
+import sys
 import pandas as pd
+import logging
 from rdflib import Graph, BNode, Literal, Namespace
 from rdflib.namespace import RDF, QB, XSD, SKOS, DCTERMS, OWL
+
+# Set up logging
+logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")
 
 NS = Namespace("https://ndbi046.pavel.koupil/ontology#")
 NSR = Namespace("https://ndbi046.pavel.koupil/resources/")
@@ -229,14 +234,17 @@ def create_observations(collector: Graph, dataset: BNode, data: pd.DataFrame) ->
         collector.add((resource, NS.waste_amount, Literal(row['waste_amount'], datatype=XSD.float)))
         collector.add((resource, NS.waste_per_capita, Literal(row['waste_per_capita'], datatype=XSD.float)))
 
-def main() -> None:
+def main(input_file_path: str, output_file_path: str) -> None:
     """
     Main function to execute the program.
     """
-    file_path = "dataset.csv"
-    data = load_csv_file_as_object(file_path)
+    data = load_csv_file_as_object(input_file_path)
     data_cube = as_data_cube(data)
-    data_cube.serialize(format="turtle", destination="data_cube.ttl")
+    data_cube.serialize(format="turtle", destination=output_file_path)
 
 if __name__ == "__main__":
-    main()
+    if len(sys.argv) != 3:
+        logging.error("Usage: python script.py <input_file_path> <output_file_path>")
+        sys.exit(1)
+
+    main(sys.argv[1], sys.argv[2])

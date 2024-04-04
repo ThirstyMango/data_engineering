@@ -27,6 +27,7 @@ import pandas as pd
 from rdflib import Graph, BNode, Literal, Namespace
 from rdflib.namespace import RDF, QB, XSD, SKOS, DCTERMS, OWL
 import logging
+import sys
 
 logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s") 
 
@@ -34,7 +35,7 @@ NS = Namespace("https://ndbi046.pavel.koupil/ontology#")
 NSR = Namespace("https://ndbi046.pavel.koupil/resources/")
 RDFS = Namespace("http://www.w3.org/2000/01/rdf-schema#")
 
-def load_csv_file_as_object(file_path: str) -> pd.DataFrame:
+def load_csv_file_as_dataframe(file_path: str) -> pd.DataFrame:
     """
     Load a CSV file as a Pandas DataFrame.
 
@@ -196,17 +197,21 @@ def create_structure(collector: Graph, dimensions: list, measures: list) -> BNod
         logging.error(f"Error creating structure: {e}")
         return BNode()
 
-def main() -> None:
-    """
-    Main function to convert CSV data into a Data Cube.
-    """
+def main(input_file_path: str, output_file_path: str):
     try:
-        file_path = "dataset.csv"
-        data = load_csv_file_as_object(file_path)
-        data_cube = as_data_cube(data)
-        data_cube.serialize(format="turtle", destination="data_cube.ttl")
+        data = load_csv_file_as_dataframe(input_file_path)
+        if data is not None:
+            data_cube = as_data_cube(data)
+            if data_cube is not None:
+                data_cube.serialize(format="turtle", destination=output_file_path)
+                logging.info("Data Cube serialization successful.")
     except Exception as e:
-        logging.error(f"Error in main function: {e}")
+        logging.error(f"An error occurred: {e}")
+
 
 if __name__ == "__main__":
-    main()
+    if len(sys.argv) != 3:
+        logging.error("Usage: python script.py <input_file_path> <output_file_path>")
+        sys.exit(1)
+
+    main(sys.argv[1], sys.argv[2])

@@ -25,6 +25,7 @@
 
 from rdflib import Graph
 import logging
+import sys
 
 logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s") 
 
@@ -365,14 +366,17 @@ class IntegrityConstraints:
         return result
 
 
-def main() -> None:
+def main(data_cube_file: str) -> None:
     """
     Main function to execute integrity constraints validation.
     """
-    rdf_file_source = "data_cube.ttl"
-    print("Validating " + rdf_file_source)
-    logging.info("FAILED" if IntegrityConstraints.validate_dataset(rdf_file_source) else "PASSED")
+    print("Validating " + data_cube_file)
+    logging.info("FAILED" if IntegrityConstraints.validate_dataset(data_cube_file) else "PASSED")
 
 
 if __name__ == "__main__":
-    main()
+    if len(sys.argv) != 2:
+        logging.error("Usage: python script.py <data_cube_file>")
+        sys.exit(1)
+
+    main(sys.argv[1])

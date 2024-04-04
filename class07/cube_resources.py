@@ -27,6 +27,7 @@ import pandas as pd
 from rdflib import Graph, BNode, Literal, Namespace
 from rdflib.namespace import RDF, QB, XSD, SKOS, DCTERMS, OWL
 import logging
+import sys
 
 logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s") 
 
@@ -38,7 +39,7 @@ SDMX_CONCEPT = Namespace("http://purl.org/linked-data/sdmx/2009/concept#")
 SDMX_MEASURE = Namespace("http://purl.org/linked-data/sdmx/2009/measure#")
 SDMX_CODE = Namespace("http://purl.org/linked-data/sdmx/2009/code#")
 
-def load_csv_file_as_object(file_path: str) -> pd.DataFrame:
+def load_csv_file_as_dataframe(file_path: str) -> pd.DataFrame:
     """
     Load a CSV file as a pandas DataFrame.
 
@@ -443,17 +444,22 @@ def create_observations(collector: Graph, dataset, data: pd.DataFrame):
     except Exception as e:
         logging.error(f"Error creating observations: {e}")
 
-def main():
-    """
-    Main function to execute the Data Cube creation process.
-    """
+
+def main(input_file_path: str, output_file_path: str):
     try:
-        file_path = "dataset.csv"
-        data = load_csv_file_as_object(file_path)
-        data_cube = as_data_cube(data)
-        data_cube.serialize(format="turtle", destination="data_cube.ttl")
+        data = load_csv_file_as_dataframe(input_file_path)
+        if data is not None:
+            data_cube = as_data_cube(data)
+            if data_cube is not None:
+                data_cube.serialize(format="turtle", destination=output_file_path)
+                logging.info("Data Cube serialization successful.")
     except Exception as e:
-        logging.error(f"Error executing main process: {e}")
+        logging.error(f"An error occurred: {e}")
+
 
 if __name__ == "__main__":
-    main()
+    if len(sys.argv) != 3:
+        logging.error("Usage: python script.py <input_file_path> <output_file_path>")
+        sys.exit(1)
+
+    main(sys.argv[1], sys.argv[2])
