@@ -1,4 +1,28 @@
+# Copyright (c) 2024 Pavel Koupil
+# 
+# Permission is hereby granted, free of charge, to any person
+# obtaining a copy of this software and associated documentation
+# files (the "Software"), to deal in the Software without
+# restriction, including without limitation the rights to use,
+# copy, modify, merge, publish, distribute, sublicense, and/or sell
+# copies of the Software, and to permit persons to whom the
+# Software is furnished to do so, subject to the following
+# conditions:
+# 
+# The above copyright notice and this permission notice shall be
+# included in all copies or substantial portions of the Software.
+# 
+# THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+# EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES
+# OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+# NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT
+# HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+# WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+# FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
+# OTHER DEALINGS IN THE SOFTWARE.
+
 #!/usr/bin/env python3
+
 import pandas as pd
 from rdflib import Graph, BNode, Literal, Namespace
 from rdflib.namespace import RDF, QB, XSD, SKOS, DCTERMS, OWL
@@ -7,11 +31,29 @@ NS = Namespace("https://ndbi046.pavel.koupil/ontology#")
 NSR = Namespace("https://ndbi046.pavel.koupil/resources/")
 RDFS = Namespace("http://www.w3.org/2000/01/rdf-schema#")
 
-def load_csv_file_as_object(file_path: str):
+def load_csv_file_as_object(file_path: str) -> pd.DataFrame:
+    """
+    Loads a CSV file as a Pandas DataFrame.
+
+    Args:
+        file_path (str): The path to the CSV file.
+
+    Returns:
+        pd.DataFrame: The loaded CSV data as a DataFrame.
+    """
     result = pd.read_csv(file_path, low_memory=False)
     return result
 
-def as_data_cube(data):
+def as_data_cube(data: pd.DataFrame) -> Graph:
+    """
+    Converts a DataFrame into a RDF Data Cube representation.
+
+    Args:
+        data (pd.DataFrame): The input DataFrame containing the data.
+
+    Returns:
+        rdflib.Graph: The RDF graph representing the Data Cube.
+    """
     result = Graph()
 
     # Bind namespaces to prefixes
@@ -30,7 +72,16 @@ def as_data_cube(data):
 
     return result
 
-def create_dimensions(collector: Graph):
+def create_dimensions(collector: Graph) -> list:
+    """
+    Creates dimensions in the RDF graph.
+
+    Args:
+        collector (rdflib.Graph): The RDF graph.
+
+    Returns:
+        list: List of dimension nodes.
+    """
     year = NS.year
     collector.add((year, RDF.type, RDFS.Property))
     collector.add((year, RDF.type, QB.DimensionProperty))
@@ -70,7 +121,16 @@ def create_dimensions(collector: Graph):
 
     return [year, waste_category, region]
 
-def create_measures(collector: Graph):
+def create_measures(collector: Graph) -> list:
+    """
+    Creates measures in the RDF graph.
+
+    Args:
+        collector (rdflib.Graph): The RDF graph.
+
+    Returns:
+        list: List of measure nodes.
+    """
     population = NS.population
     collector.add((population, RDF.type, QB.MeasureProperty))
     collector.add((population, RDFS.label, Literal("Population", lang="en")))
@@ -88,7 +148,18 @@ def create_measures(collector: Graph):
 
     return [population, waste_amount, waste_per_capita]
 
-def create_structure(collector: Graph, dimensions, measures):
+def create_structure(collector: Graph, dimensions: list, measures: list) -> BNode:
+    """
+    Creates the structure of the RDF Data Cube.
+
+    Args:
+        collector (rdflib.Graph): The RDF graph.
+        dimensions (list): List of dimension nodes.
+        measures (list): List of measure nodes.
+
+    Returns:
+        rdflib.BNode: The structure of the RDF Data Cube.
+    """
     structure = NS.structure
 
     for index, dimension in enumerate(dimensions):
@@ -104,7 +175,17 @@ def create_structure(collector: Graph, dimensions, measures):
 
     return structure
 
-def create_dataset(collector: Graph, structure):
+def create_dataset(collector: Graph, structure: BNode) -> BNode:
+    """
+    Creates the dataset for the RDF Data Cube.
+
+    Args:
+        collector (rdflib.Graph): The RDF graph.
+        structure (rdflib.BNode): The structure of the RDF Data Cube.
+
+    Returns:
+        rdflib.BNode: The dataset for the RDF Data Cube.
+    """
     dataset = NSR.dataCubeInstance
     collector.add((dataset, RDF.type, QB.DataSet))
     collector.add((dataset, RDFS.label, Literal("Waste Data Cube", lang="en")))
@@ -114,11 +195,18 @@ def create_dataset(collector: Graph, structure):
 
     return dataset
 
-def create_observations(collector: Graph, dataset, data: pd.DataFrame):
+def create_observations(collector: Graph, dataset: BNode, data: pd.DataFrame) -> None:
+    """
+    Creates observations for the RDF Data Cube.
+
+    Args:
+        collector (rdflib.Graph): The RDF graph.
+        dataset (rdflib.BNode): The dataset for the RDF Data Cube.
+        data (pd.DataFrame): The input DataFrame containing the data.
+    """
     for index, row in data.iterrows():
         resource = NSR["observation-" + str(index).zfill(3)]
 
-        #observation = BNode()
         collector.add((resource, RDF.type, QB.Observation))
         collector.add((resource, QB.dataSet, dataset))
         
@@ -141,7 +229,10 @@ def create_observations(collector: Graph, dataset, data: pd.DataFrame):
         collector.add((resource, NS.waste_amount, Literal(row['waste_amount'], datatype=XSD.float)))
         collector.add((resource, NS.waste_per_capita, Literal(row['waste_per_capita'], datatype=XSD.float)))
 
-def main():
+def main() -> None:
+    """
+    Main function to execute the program.
+    """
     file_path = "dataset.csv"
     data = load_csv_file_as_object(file_path)
     data_cube = as_data_cube(data)

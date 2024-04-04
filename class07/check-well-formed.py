@@ -1,10 +1,38 @@
+# Copyright (c) 2024 Pavel Koupil
+# 
+# Permission is hereby granted, free of charge, to any person
+# obtaining a copy of this software and associated documentation
+# files (the "Software"), to deal in the Software without
+# restriction, including without limitation the rights to use,
+# copy, modify, merge, publish, distribute, sublicense, and/or sell
+# copies of the Software, and to permit persons to whom the
+# Software is furnished to do so, subject to the following
+# conditions:
+# 
+# The above copyright notice and this permission notice shall be
+# included in all copies or substantial portions of the Software.
+# 
+# THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+# EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES
+# OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+# NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT
+# HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+# WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+# FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
+# OTHER DEALINGS IN THE SOFTWARE.
+
 #!/usr/bin/env python3
+
 from rdflib import Graph
 import logging
 
-logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")
+logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s") 
 
 class IntegrityConstraints:
+    """
+    Class for defining and validating integrity constraints on RDF data.
+    """
+
     # IC-1. Unique DataSet
     # Every qb:Observation has exactly one associated qb:DataSet.
     IC1 = """
@@ -308,10 +336,18 @@ class IntegrityConstraints:
         FILTER NOT EXISTS { ?list qb:hierarchyRoot/(^<$p>)* ?v }
     }
     """
-    
-    
 
-    def validate_dataset(rdf_file_source: str):
+    @staticmethod
+    def validate_dataset(rdf_file_source: str) -> bool:
+        """
+        Validates the RDF dataset against integrity constraints.
+
+        Args:
+            rdf_file_source (str): The file path to the RDF dataset.
+
+        Returns:
+            bool: True if the dataset passes all integrity constraints, False otherwise.
+        """
         CONSTRAINTS = [IntegrityConstraints.IC1, IntegrityConstraints.IC2, IntegrityConstraints.IC3, IntegrityConstraints.IC4, IntegrityConstraints.IC5, IntegrityConstraints.IC6, IntegrityConstraints.IC7, IntegrityConstraints.IC8, IntegrityConstraints.IC9, IntegrityConstraints.IC10, IntegrityConstraints.IC11, IntegrityConstraints.IC12, IntegrityConstraints.IC13, IntegrityConstraints.IC14, IntegrityConstraints.IC15, IntegrityConstraints.IC16, IntegrityConstraints.IC17, IntegrityConstraints.IC18, IntegrityConstraints.IC19, IntegrityConstraints.IC20, IntegrityConstraints.IC21]
         g = Graph()
         g.parse(rdf_file_source)
@@ -329,8 +365,10 @@ class IntegrityConstraints:
         return result
 
 
-
-def main():
+def main() -> None:
+    """
+    Main function to execute integrity constraints validation.
+    """
     rdf_file_source = "data_cube.ttl"
     print("Validating " + rdf_file_source)
     logging.info("FAILED" if IntegrityConstraints.validate_dataset(rdf_file_source) else "PASSED")

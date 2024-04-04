@@ -1,144 +1,270 @@
+# Copyright (c) 2024 Pavel Koupil
+# 
+# Permission is hereby granted, free of charge, to any person
+# obtaining a copy of this software and associated documentation
+# files (the "Software"), to deal in the Software without
+# restriction, including without limitation the rights to use,
+# copy, modify, merge, publish, distribute, sublicense, and/or sell
+# copies of the Software, and to permit persons to whom the
+# Software is furnished to do so, subject to the following
+# conditions:
+# 
+# The above copyright notice and this permission notice shall be
+# included in all copies or substantial portions of the Software.
+# 
+# THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+# EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES
+# OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+# NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT
+# HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+# WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+# FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
+# OTHER DEALINGS IN THE SOFTWARE.
+
 #!/usr/bin/env python3
+
 import pandas as pd
 from rdflib import Graph, BNode, Literal, Namespace
 from rdflib.namespace import RDF, QB, XSD, SKOS, DCTERMS, OWL
+import logging
 
+# Set up logging
+logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s") 
+
+# Define namespaces
 NS = Namespace("https://ndbi046.pavel.koupil/ontology#")
 NSR = Namespace("https://ndbi046.pavel.koupil/resources/")
 RDFS = Namespace("http://www.w3.org/2000/01/rdf-schema#")
 
-def load_csv_file_as_object(file_path: str):
-    result = pd.read_csv(file_path, low_memory=False)
-    return result
+def load_csv_file_as_dataframe(file_path: str) -> pd.DataFrame:
+    """
+    Load a CSV file as a pandas DataFrame.
 
-def as_data_cube(data):
-    result = Graph()
+    Args:
+        file_path (str): The file path of the CSV file.
 
-    # Bind namespaces to prefixes
-    result.bind("ndbi", NS)
-    result.bind("ndbi-r", NSR)
-    result.bind("rdfs", RDFS)
-    result.bind("rdf", RDF)
-    result.bind("xsd", XSD)
-    result.bind("owl", OWL)
+    Returns:
+        pd.DataFrame: The pandas DataFrame containing the data from the CSV file.
+    """
+    try:
+        result = pd.read_csv(file_path, low_memory=False)
+        logging.info("CSV file loaded successfully.")
+        return result
+    except Exception as e:
+        logging.error(f"Error loading CSV file: {e}")
+        return None
 
-    dimensions = create_dimensions(result)
-    measures = create_measures(result)
-    structure = create_structure(result, dimensions, measures)
-    dataset = create_dataset(result, structure)
-    create_observations(result, dataset, data)
+def as_data_cube(data: pd.DataFrame) -> Graph:
+    """
+    Convert a pandas DataFrame to a RDF Data Cube.
 
-    return result
+    Args:
+        data (pd.DataFrame): The pandas DataFrame containing the data.
 
-def create_dimensions(collector: Graph):
-    year = NS.year
-    collector.add((year, RDF.type, RDFS.Property))
-    collector.add((year, RDF.type, QB.DimensionProperty))
-    collector.add((year, RDFS.label, Literal("Rok", lang="cs")))
-    collector.add((year, RDFS.label, Literal("Year", lang="en")))
-    collector.add((year, RDFS.range, XSD.gYear))
+    Returns:
+        Graph: The RDF Graph representing the Data Cube.
+    """
+    try:
+        result = Graph()
 
-    waste_category = NS.waste_category
-    collector.add((waste_category, RDF.type, RDFS.Property))
-    collector.add((waste_category, RDF.type, OWL.Class))
-    collector.add((waste_category, RDFS.label, Literal("Waste Category", lang="en")))
+        # Bind namespaces to prefixes
+        result.bind("ndbi", NS)
+        result.bind("ndbi-r", NSR)
+        result.bind("rdfs", RDFS)
+        result.bind("rdf", RDF)
+        result.bind("xsd", XSD)
+        result.bind("owl", OWL)
 
-    sta_pro = NS.stapro
-    collector.add((sta_pro, RDF.type, RDFS.Property))
-    collector.add((sta_pro, RDFS.domain, waste_category))
-    collector.add((sta_pro, RDFS.range, XSD.string))
+        dimensions = create_dimensions(result)
+        measures = create_measures(result)
+        structure = create_structure(result, dimensions, measures)
+        dataset = create_dataset(result, structure)
+        create_observations(result, dataset, data)
 
-    cznace = NS.cznace
-    collector.add((cznace, RDF.type, RDFS.Property))
-    collector.add((cznace, RDFS.domain, waste_category))
-    collector.add((cznace, RDFS.range, XSD.string))
+        logging.info("Data Cube creation successful.")
+        return result
+    except Exception as e:
+        logging.error(f"Error creating Data Cube: {e}")
+        return None
 
-    region = NS.region
-    collector.add((region, RDF.type, RDFS.Property))
-    collector.add((region, RDF.type, OWL.Class))
-    collector.add((region, RDFS.label, Literal("Region", lang="en")))
-    
-    region_name = NS.region_name
-    collector.add((region_name, RDF.type, RDFS.Property))
-    collector.add((region_name, RDFS.domain, region))
-    collector.add((region_name, RDFS.range, XSD.string))
+def create_dimensions(collector: Graph) -> list:
+    """
+    Create dimension properties in the RDF Graph.
 
-    region_area = NS.region_area
-    collector.add((region_area, RDF.type, RDFS.Property))
-    collector.add((region_area, RDFS.domain, region))
-    collector.add((region_area, RDFS.range, XSD.string))
+    Args:
+        collector (Graph): The RDF Graph to which the dimension properties will be added.
 
-    return [year, waste_category, region]
+    Returns:
+        list: A list of dimension properties.
+    """
+    try:
+        year = NS.year
+        collector.add((year, RDF.type, RDFS.Property))
+        collector.add((year, RDF.type, QB.DimensionProperty))
+        collector.add((year, RDFS.label, Literal("Rok", lang="cs")))
+        collector.add((year, RDFS.label, Literal("Year", lang="en")))
+        collector.add((year, RDFS.range, XSD.gYear))
 
-def create_measures(collector: Graph):
-    waste_per_capita = NS.waste_per_capita
-    collector.add((waste_per_capita, RDF.type, QB.MeasureProperty))
-    collector.add((waste_per_capita, RDFS.label, Literal("Waste Per Capita", lang="en")))
-    collector.add((waste_per_capita, RDFS.range, XSD.float))
+        waste_category = NS.waste_category
+        collector.add((waste_category, RDF.type, RDFS.Property))
+        collector.add((waste_category, RDF.type, OWL.Class))
+        collector.add((waste_category, RDFS.label, Literal("Waste Category", lang="en")))
 
-    return [waste_per_capita]
+        sta_pro = NS.stapro
+        collector.add((sta_pro, RDF.type, RDFS.Property))
+        collector.add((sta_pro, RDFS.domain, waste_category))
+        collector.add((sta_pro, RDFS.range, XSD.string))
 
-def create_structure(collector: Graph, dimensions, measures):
-    structure = NS.structure
+        cznace = NS.cznace
+        collector.add((cznace, RDF.type, RDFS.Property))
+        collector.add((cznace, RDFS.domain, waste_category))
+        collector.add((cznace, RDFS.range, XSD.string))
 
-    for index, dimension in enumerate(dimensions):
-        component = BNode()
-        collector.add((structure, QB.component, component))
-        collector.add((component, QB.dimension, dimension))
-        collector.add((component, QB.order, Literal(index + 1)))
+        region = NS.region
+        collector.add((region, RDF.type, RDFS.Property))
+        collector.add((region, RDF.type, OWL.Class))
+        collector.add((region, RDFS.label, Literal("Region", lang="en")))
 
-    for measure in measures:
-        component = BNode()
-        collector.add((structure, QB.component, component))
-        collector.add((component, QB.measure, measure))
+        region_name = NS.region_name
+        collector.add((region_name, RDF.type, RDFS.Property))
+        collector.add((region_name, RDFS.domain, region))
+        collector.add((region_name, RDFS.range, XSD.string))
 
-    return structure
+        region_area = NS.region_area
+        collector.add((region_area, RDF.type, RDFS.Property))
+        collector.add((region_area, RDFS.domain, region))
+        collector.add((region_area, RDFS.range, XSD.string))
+
+        return [year, waste_category, region]
+
+    except Exception as e:
+        logging.error(f"Error creating dimensions: {e}")
+        return []
+
+def create_measures(collector: Graph) -> list:
+    """
+    Create measure properties in the RDF Graph.
+
+    Args:
+        collector (Graph): The RDF Graph to which the measure properties will be added.
+
+    Returns:
+        list: A list of measure properties.
+    """
+    try:
+        waste_per_capita = NS.waste_per_capita
+        collector.add((waste_per_capita, RDF.type, QB.MeasureProperty))
+        collector.add((waste_per_capita, RDFS.label, Literal("Waste Per Capita", lang="en")))
+        collector.add((waste_per_capita, RDFS.range, XSD.float))
+
+        return [waste_per_capita]
+
+    except Exception as e:
+        logging.error(f"Error creating measures: {e}")
+        return []
+
+def create_structure(collector: Graph, dimensions: list, measures: list):
+    """
+    Create the structure of the Data Cube in the RDF Graph.
+
+    Args:
+        collector (Graph): The RDF Graph to which the structure will be added.
+        dimensions (list): A list of dimension properties.
+        measures (list): A list of measure properties.
+    """
+    try:
+        structure = NS.structure
+
+        for index, dimension in enumerate(dimensions):
+            component = BNode()
+            collector.add((structure, QB.component, component))
+            collector.add((component, QB.dimension, dimension))
+            collector.add((component, QB.order, Literal(index + 1)))
+
+        for measure in measures:
+            component = BNode()
+            collector.add((structure, QB.component, component))
+            collector.add((component, QB.measure, measure))
+
+        return structure
+
+    except Exception as e:
+        logging.error(f"Error creating structure: {e}")
 
 def create_dataset(collector: Graph, structure):
-    dataset = NSR.dataCubeInstance
-    collector.add((dataset, RDF.type, QB.DataSet))
-    collector.add((dataset, RDFS.label, Literal("Produkce odpadů v krajích České republiky", lang="en")))
-    collector.add((dataset, RDFS.label, Literal("Waste Data Cube", lang="en")))
-    collector.add((dataset, QB.structure, structure))
-    collector.add((dataset, DCTERMS.publisher, Literal("Publisher Name", lang="en")))
-    collector.add((dataset, DCTERMS.issued, Literal("2024-04-04", datatype=XSD.date)))
-    collector.add((dataset, DCTERMS.modified, Literal("2024-04-04", datatype=XSD.date)))
-    collector.add((dataset, DCTERMS.title, Literal("Produkce odpadů v krajích České republiky", lang="en")))
-    collector.add((dataset, DCTERMS.title, Literal("Waste Data Cube", lang="en")))
-    collector.add((dataset, DCTERMS.license, Literal("https://gitlab.mff.cuni.cz/contosp/ndbi046/-/blob/master/LICENSE", datatype=XSD.anyURI)))
+    """
+    Create the dataset in the RDF Graph.
 
-    return dataset
+    Args:
+        collector (Graph): The RDF Graph to which the dataset will be added.
+        structure: The structure of the Data Cube.
+    """
+    try:
+        dataset = NSR.dataCubeInstance
+        collector.add((dataset, RDF.type, QB.DataSet))
+        collector.add((dataset, RDFS.label, Literal("Produkce odpadů v krajích České republiky", lang="en")))
+        collector.add((dataset, RDFS.label, Literal("Waste Data Cube", lang="en")))
+        collector.add((dataset, QB.structure, structure))
+        collector.add((dataset, DCTERMS.publisher, Literal("Publisher Name", lang="en")))
+        collector.add((dataset, DCTERMS.issued, Literal("2024-04-04", datatype=XSD.date)))
+        collector.add((dataset, DCTERMS.modified, Literal("2024-04-04", datatype=XSD.date)))
+        collector.add((dataset, DCTERMS.title, Literal("Produkce odpadů v krajích České republiky", lang="en")))
+        collector.add((dataset, DCTERMS.title, Literal("Waste Data Cube", lang="en")))
+        collector.add((dataset, DCTERMS.license, Literal("https://gitlab.mff.cuni.cz/contosp/ndbi046/-/blob/master/LICENSE", datatype=XSD.anyURI)))
+
+        return dataset
+
+    except Exception as e:
+        logging.error(f"Error creating dataset: {e}")
 
 def create_observations(collector: Graph, dataset, data: pd.DataFrame):
-    for index, row in data.iterrows():
-        resource = NSR["observation-" + str(index).zfill(3)]
+    """
+    Create observations in the RDF Graph.
 
-        #observation = BNode()
-        collector.add((resource, RDF.type, QB.Observation))
-        collector.add((resource, QB.dataSet, dataset))
-        
-        collector.add((resource, NS.year, Literal(row['year'], datatype=XSD.integer)))
+    Args:
+        collector (Graph): The RDF Graph to which the observations will be added.
+        dataset: The dataset of the Data Cube.
+        data (pd.DataFrame): The pandas DataFrame containing the data.
+    """
+    try:
+        for index, row in data.iterrows():
+            resource = NSR["observation-" + str(index).zfill(3)]
 
-        # Dimension: Waste Category
-        waste_category = BNode()
-        collector.add((resource, NS.waste_category, waste_category))
-        collector.add((waste_category, NS.stapro, Literal(row['stapro'], datatype=XSD.string)))
-        collector.add((waste_category, NS.cznace, Literal(row['cznace'], datatype=XSD.string)))
-        
-        # Dimension: Region
-        region = BNode()
-        collector.add((resource, NS.region, region))
-        collector.add((region, NS.region_name, Literal(row['region_name'], datatype=XSD.string)))
-        collector.add((region, NS.region_area, Literal(row['region_area'], datatype=XSD.string)))
-        
-        # Measures
-        collector.add((resource, NS.waste_per_capita, Literal(row['waste_per_capita'], datatype=XSD.float)))
+            collector.add((resource, RDF.type, QB.Observation))
+            collector.add((resource, QB.dataSet, dataset))
+            
+            collector.add((resource, NS.year, Literal(row['year'], datatype=XSD.integer)))
+
+            # Dimension: Waste Category
+            waste_category = BNode()
+            collector.add((resource, NS.waste_category, waste_category))
+            collector.add((waste_category, NS.stapro, Literal(row['stapro'], datatype=XSD.string)))
+            collector.add((waste_category, NS.cznace, Literal(row['cznace'], datatype=XSD.string)))
+            
+            # Dimension: Region
+            region = BNode()
+            collector.add((resource, NS.region, region))
+            collector.add((region, NS.region_name, Literal(row['region_name'], datatype=XSD.string)))
+            collector.add((region, NS.region_area, Literal(row['region_area'], datatype=XSD.string)))
+            
+            # Measures
+            collector.add((resource, NS.waste_per_capita, Literal(row['waste_per_capita'], datatype=XSD.float)))
+
+        logging.info("Observations created successfully.")
+    except Exception as e:
+        logging.error(f"Error creating observations: {e}")
 
 def main():
-    file_path = "dataset.csv"
-    data = load_csv_file_as_object(file_path)
-    data_cube = as_data_cube(data)
-    data_cube.serialize(format="turtle", destination="data_cube.ttl")
+    try:
+        file_path = "dataset.csv"
+        data = load_csv_file_as_dataframe(file_path)
+        if data is not None:
+            data_cube = as_data_cube(data)
+            if data_cube is not None:
+                data_cube.serialize(format="turtle", destination="data_cube.ttl")
+                logging.info("Data Cube serialization successful.")
+    except Exception as e:
+        logging.error(f"An error occurred: {e}")
 
 if __name__ == "__main__":
     main()
