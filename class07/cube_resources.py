@@ -7,6 +7,7 @@ from rdflib.namespace import RDF, QB, XSD, SKOS, DCTERMS, OWL
 NS = Namespace("https://ndbi046.pavel.koupil/ontology#")
 NSR = Namespace("https://ndbi046.pavel.koupil/resources/")
 RDFS = Namespace("http://www.w3.org/2000/01/rdf-schema#")
+SDMX_DIMENSION = Namespace("http://purl.org/linked-data/sdmx/2009/dimension#")
 SDMX_CONCEPT = Namespace("http://purl.org/linked-data/sdmx/2009/concept#")
 SDMX_MEASURE = Namespace("http://purl.org/linked-data/sdmx/2009/measure#")
 SDMX_CODE = Namespace("http://purl.org/linked-data/sdmx/2009/code#")
@@ -28,6 +29,7 @@ def as_data_cube(data):
     result.bind("sdmx-code", SDMX_CODE)
     result.bind("sdmx-measure", SDMX_MEASURE)
     result.bind("sdmx-concept", SDMX_CONCEPT)
+    result.bind("sdmx-dimension", SDMX_DIMENSION)
 
     create_concept_schemes(result)
     create_resource_classes(result)
@@ -174,13 +176,10 @@ def create_resources(collector: Graph, data: pd.DataFrame):
         collector.add((year_resource, SKOS.inScheme, NSR.year))
         collector.add((year_resource, SKOS.inScheme, SDMX_CODE.timePeriod))
     
-
-    map = {}
-    
     region_names = data["region_name"].unique()
+    region_names_index = pd.Index(region_names)
+    data["region_name_index"] = data["region_name"].apply(lambda x: region_names_index.get_loc(x))
     for index,region_name in enumerate(region_names):
-        #encoded_region_name = urllib.parse.quote(region_name.encode(), safe='')
-        map['REG::' + str(region_name)] = index
         region_name_resource = NSR[f"region_name/{index}"]
         collector.add((region_name_resource, RDF.type, SKOS.Concept))
         collector.add((region_name_resource, RDF.type, SDMX_CODE.Region))
@@ -191,9 +190,9 @@ def create_resources(collector: Graph, data: pd.DataFrame):
         collector.add((region_name_resource, SKOS.inScheme, SDMX_CODE.region))
 
     stapros = data["stapro"].unique()
+    stapros_index = pd.Index(stapros)
+    data["stapro_index"] = data["stapro"].apply(lambda x: stapros_index.get_loc(x))
     for index, stapro in enumerate(stapros):
-        #encoded_stapro = urllib.parse.quote(stapro.encode(), safe='')
-        map['STA::' + str(stapro)] = index
         stapro_resource = NSR[f"stapro/{index}"]
         collector.add((stapro_resource, RDF.type, SKOS.Concept))
         #collector.add((stapro_resource, RDF.type, SDMX_CODE.Category))
@@ -206,9 +205,9 @@ def create_resources(collector: Graph, data: pd.DataFrame):
 
     #cznaces = data.dropna(subset="cznace")["cznace"].unique()
     cznaces = data["cznace"].unique()
+    cznaces_index = pd.Index(cznaces)
+    data["cznace_index"] = data["cznace"].apply(lambda x: cznaces_index.get_loc(x))
     for index, cznace in enumerate(cznaces):
-        #encoded_cznace = urllib.parse.quote(cznace, safe='')
-        map['CZN::' + str(cznace)] = index
         cznace_resource = NSR[f"cznace/{index}"]
         collector.add((cznace_resource, RDF.type, SKOS.Concept))
         #collector.add((cznace_resource, RDF.type, SDMX_CODE.Category))
@@ -229,7 +228,8 @@ def create_dimensions(collector: Graph):
     collector.add((year, RDFS.label, Literal("Year", lang="en")))
     collector.add((year, RDFS.range, NSR.year))
     collector.add((year, QB.codeList, NSR.year))
-    collector.add((year, QB.concept, SDMX_CONCEPT.timePeriod))
+    collector.add((year, QB.concept, SDMX_CONCEPT.refPeriod))
+    collector.add((year, QB.dimension, SDMX_DIMENSION.frequency))
 
     waste_category = NS.waste_category
     collector.add((waste_category, RDF.type, RDFS.Property))
@@ -266,7 +266,8 @@ def create_dimensions(collector: Graph):
     collector.add((region_name, RDFS.label, Literal("Region name", lang="en")))
     collector.add((region_name, RDFS.domain, region))
     collector.add((region_name, RDFS.range, NSR.region_name))
-    collector.add((region_name, QB.concept, SDMX_CONCEPT.region))
+    collector.add((region_name, QB.concept, SDMX_CONCEPT.refArea))
+    collector.add((region_name, QB.dimension, SDMX_DIMENSION.refArea))
 
     region_area = NS.region_area
     collector.add((region_area, RDF.type, RDFS.Property))
@@ -278,22 +279,13 @@ def create_dimensions(collector: Graph):
     return [year, waste_category, region]
 
 def create_measures(collector: Graph):
-    population = NS.population
-    collector.add((population, RDF.type, QB.MeasureProperty))
-    collector.add((population, RDFS.label, Literal("Population", lang="en")))
-    collector.add((population, RDFS.range, XSD.integer))
-
-    waste_amount = NS.waste_amount
-    collector.add((waste_amount, RDF.type, QB.MeasureProperty))
-    collector.add((waste_amount, RDFS.label, Literal("Waste Amount", lang="en")))
-    collector.add((waste_amount, RDFS.range, XSD.float))
-
     waste_per_capita = NS.waste_per_capita
     collector.add((waste_per_capita, RDF.type, QB.MeasureProperty))
     collector.add((waste_per_capita, RDFS.label, Literal("Waste Per Capita", lang="en")))
     collector.add((waste_per_capita, RDFS.range, XSD.float))
+    collector.add((waste_per_capita, QB.measure, SDMX_MEASURE.obsValue))
 
-    return [population, waste_amount, waste_per_capita]
+    return [waste_per_capita]
 
 def create_structure(collector: Graph, dimensions, measures):
     structure = NS.structure
@@ -339,21 +331,16 @@ def create_observations(collector: Graph, dataset, data: pd.DataFrame, map):
         # Dimension: Waste Category
         waste_category = BNode()
         collector.add((resource, NS.waste_category, waste_category))
-        key = 'STA::' + str(row['stapro'])
-        collector.add((waste_category, NS.stapro, NSR[f"stapro/{map[key]}"]))
-        key2 = 'CZN::' + str(row['cznace'])
-        collector.add((waste_category, NS.cznace, NSR[f"cznace/{map[key2]}"]))
+        collector.add((waste_category, NS.stapro, NSR[f"stapro/{row['stapro_index']}"]))
+        collector.add((waste_category, NS.cznace, NSR[f"cznace/{row['cznace_index']}"]))
         
         # Dimension: Region
         region = BNode()
         collector.add((resource, NS.region, region))
-        key3 = 'REG::' + str(row['region_name'])
-        collector.add((region, NS.region_name, NSR[f"region_name/{map[key3]}"]))
+        collector.add((region, NS.region_name, NSR[f"region_name/{row['region_name_index']}"]))
         collector.add((region, NS.region_area, Literal(row['region_area'], datatype=XSD.string)))
         
         # Measures
-        collector.add((resource, NS.population, Literal(row['population'], datatype=XSD.integer)))
-        collector.add((resource, NS.waste_amount, Literal(row['waste_amount'], datatype=XSD.float)))
         collector.add((resource, NS.waste_per_capita, Literal(row['waste_per_capita'], datatype=XSD.float)))
 
 

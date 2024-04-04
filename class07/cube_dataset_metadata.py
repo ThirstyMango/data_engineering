@@ -71,22 +71,12 @@ def create_dimensions(collector: Graph):
     return [year, waste_category, region]
 
 def create_measures(collector: Graph):
-    population = NS.population
-    collector.add((population, RDF.type, QB.MeasureProperty))
-    collector.add((population, RDFS.label, Literal("Population", lang="en")))
-    collector.add((population, RDFS.range, XSD.integer))
-
-    waste_amount = NS.waste_amount
-    collector.add((waste_amount, RDF.type, QB.MeasureProperty))
-    collector.add((waste_amount, RDFS.label, Literal("Waste Amount", lang="en")))
-    collector.add((waste_amount, RDFS.range, XSD.float))
-
     waste_per_capita = NS.waste_per_capita
     collector.add((waste_per_capita, RDF.type, QB.MeasureProperty))
     collector.add((waste_per_capita, RDFS.label, Literal("Waste Per Capita", lang="en")))
     collector.add((waste_per_capita, RDFS.range, XSD.float))
 
-    return [population, waste_amount, waste_per_capita]
+    return [waste_per_capita]
 
 def create_structure(collector: Graph, dimensions, measures):
     structure = NS.structure
@@ -142,8 +132,6 @@ def create_observations(collector: Graph, dataset, data: pd.DataFrame):
         collector.add((region, NS.region_area, Literal(row['region_area'], datatype=XSD.string)))
         
         # Measures
-        collector.add((resource, NS.population, Literal(row['population'], datatype=XSD.integer)))
-        collector.add((resource, NS.waste_amount, Literal(row['waste_amount'], datatype=XSD.float)))
         collector.add((resource, NS.waste_per_capita, Literal(row['waste_per_capita'], datatype=XSD.float)))
 
 def main():
