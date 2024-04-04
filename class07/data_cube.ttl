@@ -1,0 +1,55 @@
+@prefix ndbi: <https://ndbi046.pavel.koupil/ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix qb: <http://purl.org/linked-data/cube#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ndbi:cznace a rdf:Property ;
+    rdfs:domain ndbi:waste_category ;
+    rdfs:range xsd:string .
+
+ndbi:region_area a rdf:Property ;
+    rdfs:domain ndbi:region ;
+    rdfs:range xsd:string .
+
+ndbi:region_name a rdf:Property ;
+    rdfs:domain ndbi:region ;
+    rdfs:range xsd:string .
+
+ndbi:stapro a rdf:Property ;
+    rdfs:domain ndbi:waste_category ;
+    rdfs:range xsd:string .
+
+ndbi:structure qb:component [ qb:dimension ndbi:region ;
+            qb:order 3 ],
+        [ qb:dimension ndbi:waste_category ;
+            qb:order 2 ],
+        [ qb:measure ndbi:waste_per_capita ],
+        [ qb:measure ndbi:waste_amount ],
+        [ qb:dimension ndbi:year ;
+            qb:order 1 ],
+        [ qb:measure ndbi:population ] .
+
+ndbi:population a qb:MeasureProperty ;
+    rdfs:label "Population"@en ;
+    rdfs:range xsd:integer .
+
+ndbi:waste_amount a qb:MeasureProperty ;
+    rdfs:label "Waste Amount"@en ;
+    rdfs:range xsd:float .
+
+ndbi:waste_per_capita a qb:MeasureProperty ;
+    rdfs:label "Waste Per Capita"@en ;
+    rdfs:range xsd:float .
+
+ndbi:year a qb:DimensionProperty ;
+    rdfs:label "Year"@en ;
+    rdfs:range xsd:gYear .
+
+ndbi:region a owl:Class ;
+    rdfs:label "Region"@en .
+
+ndbi:waste_category a owl:Class ;
+    rdfs:label "Waste Category"@en .
+
