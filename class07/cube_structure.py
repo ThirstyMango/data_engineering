@@ -30,35 +30,39 @@ def as_data_cube(data):
 
 def create_dimensions(collector: Graph):
     year = NS.year
+    collector.add((year, RDF.type, RDFS.Property))
     collector.add((year, RDF.type, QB.DimensionProperty))
+    collector.add((year, RDFS.label, Literal("Rok", lang="cs")))
     collector.add((year, RDFS.label, Literal("Year", lang="en")))
     collector.add((year, RDFS.range, XSD.gYear))
 
     waste_category = NS.waste_category
+    collector.add((waste_category, RDF.type, RDFS.Property))
     collector.add((waste_category, RDF.type, OWL.Class))
     collector.add((waste_category, RDFS.label, Literal("Waste Category", lang="en")))
 
     sta_pro = NS.stapro
-    collector.add((sta_pro, RDF.type, RDF.Property))
+    collector.add((sta_pro, RDF.type, RDFS.Property))
     collector.add((sta_pro, RDFS.domain, waste_category))
     collector.add((sta_pro, RDFS.range, XSD.string))
 
     cznace = NS.cznace
-    collector.add((cznace, RDF.type, RDF.Property))
+    collector.add((cznace, RDF.type, RDFS.Property))
     collector.add((cznace, RDFS.domain, waste_category))
     collector.add((cznace, RDFS.range, XSD.string))
 
     region = NS.region
+    collector.add((region, RDF.type, RDFS.Property))
     collector.add((region, RDF.type, OWL.Class))
     collector.add((region, RDFS.label, Literal("Region", lang="en")))
     
     region_name = NS.region_name
-    collector.add((region_name, RDF.type, RDF.Property))
+    collector.add((region_name, RDF.type, RDFS.Property))
     collector.add((region_name, RDFS.domain, region))
     collector.add((region_name, RDFS.range, XSD.string))
 
     region_area = NS.region_area
-    collector.add((region_area, RDF.type, RDF.Property))
+    collector.add((region_area, RDF.type, RDFS.Property))
     collector.add((region_area, RDFS.domain, region))
     collector.add((region_area, RDFS.range, XSD.string))
 
