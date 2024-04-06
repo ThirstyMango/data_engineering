@@ -271,7 +271,7 @@ def create_dimensions(collector: Graph) -> tuple:
         collector.add((year, RDFS.range, XSD.int))
         collector.add((year, QB.codeList, NSR.year))
         collector.add((year, QB.concept, SDMX_CONCEPT.refPeriod))
-        collector.add((year, QB.dimension, SDMX_DIMENSION.frequency))
+        collector.add((year, RDFS.subPropertyOf, SDMX_DIMENSION.refPeriod))
 
         waste_category = NS.waste_category
         collector.add((waste_category, RDF.type, RDFS.Property))
@@ -309,7 +309,7 @@ def create_dimensions(collector: Graph) -> tuple:
         collector.add((region_name, RDFS.domain, region))
         collector.add((region_name, RDFS.range, NSR.region_name))
         collector.add((region_name, QB.concept, SDMX_CONCEPT.refArea))
-        collector.add((region_name, QB.dimension, SDMX_DIMENSION.refArea))
+        collector.add((region_name, RDFS.subPropertyOf, SDMX_DIMENSION.refArea))
 
         region_area = NS.region_area
         collector.add((region_area, RDF.type, RDFS.Property))
@@ -335,10 +335,11 @@ def create_measures(collector: Graph) -> list:
     """
     try:
         waste_per_capita = NS.waste_per_capita
+        collector.add((waste_per_capita, RDF.type, RDFS.Property))
         collector.add((waste_per_capita, RDF.type, QB.MeasureProperty))
         collector.add((waste_per_capita, RDFS.label, Literal("Waste Per Capita", lang="en")))
         collector.add((waste_per_capita, RDFS.range, XSD.float))
-        collector.add((waste_per_capita, QB.measure, SDMX_MEASURE.obsValue))
+        collector.add((waste_per_capita, RDFS.subPropertyOf, SDMX_MEASURE.obsValue))
 
         return [waste_per_capita]
     except Exception as e:
