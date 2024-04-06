@@ -37,7 +37,7 @@ NS = Namespace("https://ndbi046.pavel.koupil/ontology#")
 NSR = Namespace("https://ndbi046.pavel.koupil/resources/")
 RDFS = Namespace("http://www.w3.org/2000/01/rdf-schema#")
 
-def load_csv_file_as_dataframe(file_path: str):
+def load_csv_file_as_dataframe(file_path: str) -> pd.DataFrame:
     """
     Load a CSV file as a pandas DataFrame.
 
@@ -55,7 +55,7 @@ def load_csv_file_as_dataframe(file_path: str):
         logging.error(f"Error loading CSV file: {e}")
         return None
 
-def as_data_cube(data):
+def as_data_cube(data: pd.DataFrame) -> Graph:
     """
     Convert a pandas DataFrame to an RDF Data Cube.
 
@@ -76,9 +76,9 @@ def as_data_cube(data):
         result.bind("xsd", XSD)
         result.bind("owl", OWL)
 
-        dimensions = create_dimensions(result)
+        dimensions, dimension_attributes = create_dimensions(result)
         measures = create_measures(result)
-        structure = create_structure(result, dimensions, measures)
+        structure = create_structure(result, dimensions, dimension_attributes, measures)
         dataset = create_dataset(result, structure)
         create_observations(result, dataset, data)
 
@@ -88,7 +88,7 @@ def as_data_cube(data):
         logging.error(f"Error creating Data Cube: {e}")
         return None
 
-def create_dimensions(collector: Graph):
+def create_dimensions(collector: Graph) -> tuple:
     """
     Create dimension properties in the RDF Graph.
 
@@ -96,7 +96,7 @@ def create_dimensions(collector: Graph):
         collector (Graph): The RDF Graph to which the dimension properties will be added.
 
     Returns:
-        list: A list of dimension properties.
+        list: A tuple containing list of dimension resources and a list of theirs attributes.
     """
     try:
         year = NS.year
@@ -104,7 +104,7 @@ def create_dimensions(collector: Graph):
         collector.add((year, RDF.type, QB.DimensionProperty))
         collector.add((year, RDFS.label, Literal("Rok", lang="cs")))
         collector.add((year, RDFS.label, Literal("Year", lang="en")))
-        collector.add((year, RDFS.range, XSD.gYear))
+        collector.add((year, RDFS.range, XSD.int))
 
         waste_category = NS.waste_category
         collector.add((waste_category, RDF.type, RDFS.Property))
@@ -136,13 +136,12 @@ def create_dimensions(collector: Graph):
         collector.add((region_area, RDFS.domain, region))
         collector.add((region_area, RDFS.range, XSD.string))
 
-        return [year, waste_category, region]
-
+        return ([year, waste_category, region], [[], [sta_pro, cznace], [region_name, region_area]])
     except Exception as e:
         logging.error(f"Error creating dimensions: {e}")
         return []
 
-def create_measures(collector: Graph):
+def create_measures(collector: Graph) -> list:
     """
     Create measure properties in the RDF Graph.
 
@@ -165,7 +164,7 @@ def create_measures(collector: Graph):
         logging.error(f"Error creating measures: {e}")
         return []
 
-def create_structure(collector: Graph, dimensions, measures):
+def create_structure(collector: Graph, dimensions: list, dimension_attributes: list, measures: list) -> BNode:
     """
     Create the structure of the Data Cube in the RDF Graph.
 
@@ -176,12 +175,18 @@ def create_structure(collector: Graph, dimensions, measures):
     """
     try:
         structure = NS.structure
+        collector.add((structure, RDF.type, QB.DataStructureDefinition))
 
         for index, dimension in enumerate(dimensions):
             component = BNode()
             collector.add((structure, QB.component, component))
             collector.add((component, QB.dimension, dimension))
             collector.add((component, QB.order, Literal(index + 1)))
+            attributes = dimension_attributes[index]
+            for attribute in attributes:
+                att_component = BNode()
+                collector.add((component, QB.component, att_component))
+                collector.add((att_component, QB.attribute, attribute))
 
         for measure in measures:
             component = BNode()
@@ -193,7 +198,7 @@ def create_structure(collector: Graph, dimensions, measures):
     except Exception as e:
         logging.error(f"Error creating structure: {e}")
 
-def create_dataset(collector: Graph, structure):
+def create_dataset(collector: Graph, structure: BNode) -> BNode:
     """
     Create the dataset in the RDF Graph.
 
@@ -206,15 +211,13 @@ def create_dataset(collector: Graph, structure):
         collector.add((dataset, RDF.type, QB.DataSet))
         collector.add((dataset, RDFS.label, Literal("Waste Data Cube", lang="en")))
         collector.add((dataset, QB.structure, structure))
-        collector.add((dataset, DCTERMS.publisher, Literal("Publisher Name", lang="en")))
-        collector.add((dataset, DCTERMS.issued, Literal("2024-04-04", datatype=XSD.date)))
 
         return dataset
 
     except Exception as e:
         logging.error(f"Error creating dataset: {e}")
 
-def create_observations(collector: Graph, dataset, data: pd.DataFrame):
+def create_observations(collector: Graph, dataset: BNode, data: pd.DataFrame) -> None:
     """
     Create observations in the RDF Graph.
 
@@ -230,7 +233,7 @@ def create_observations(collector: Graph, dataset, data: pd.DataFrame):
             collector.add((resource, RDF.type, QB.Observation))
             collector.add((resource, QB.dataSet, dataset))
             
-            collector.add((resource, NS.year, Literal(row['year'], datatype=XSD.integer)))
+            collector.add((resource, NS.year, Literal(row['year'], datatype=XSD.int)))
 
             # Dimension: Waste Category
             waste_category = BNode()

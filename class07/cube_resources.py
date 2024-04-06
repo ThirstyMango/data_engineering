@@ -85,9 +85,9 @@ def as_data_cube(data: pd.DataFrame) -> Graph:
         create_concept_schemes(result)
         create_resource_classes(result)
         create_resources(result, data)
-        dimensions = create_dimensions(result)
+        dimensions, dimension_attributes = create_dimensions(result)
         measures = create_measures(result)
-        structure = create_structure(result, dimensions, measures)
+        structure = create_structure(result, dimensions, dimension_attributes, measures)
         dataset = create_dataset(result, structure)
         create_observations(result, dataset, data)
 
@@ -251,7 +251,7 @@ def create_resources(collector: Graph, data: pd.DataFrame) -> None:
         return {}
 
 
-def create_dimensions(collector: Graph) -> list:
+def create_dimensions(collector: Graph) -> tuple:
     """
     Create dimensions in the Data Cube.
 
@@ -259,7 +259,7 @@ def create_dimensions(collector: Graph) -> list:
         collector (Graph): The Data Cube graph to add dimensions to.
 
     Returns:
-        list: List of created dimension resources.
+        list: A tuple containing list of dimension resources and a list of theirs attributes.
     """
     try:
         year = NS.year
@@ -268,7 +268,7 @@ def create_dimensions(collector: Graph) -> list:
         collector.add((year, RDF.type, QB.CodedProperty))
         collector.add((year, RDFS.label, Literal("Rok", lang="cs")))
         collector.add((year, RDFS.label, Literal("Year", lang="en")))
-        collector.add((year, RDFS.range, NSR.year))
+        collector.add((year, RDFS.range, XSD.int))
         collector.add((year, QB.codeList, NSR.year))
         collector.add((year, QB.concept, SDMX_CONCEPT.refPeriod))
         collector.add((year, QB.dimension, SDMX_DIMENSION.frequency))
@@ -318,7 +318,7 @@ def create_dimensions(collector: Graph) -> list:
         collector.add((region_area, RDFS.domain, region))
         collector.add((region_area, RDFS.range, NSR.region_area))
 
-        return [year, waste_category, region]
+        return ([year, waste_category, region], [[], [stapro, cznace], [region_name, region_area]])
     except Exception as e:
         logging.error(f"Error creating dimensions: {e}")
         return []
@@ -345,7 +345,7 @@ def create_measures(collector: Graph) -> list:
         logging.error(f"Error creating measures: {e}")
         return []
 
-def create_structure(collector: Graph, dimensions: list, measures: list):
+def create_structure(collector: Graph, dimensions: list, dimension_attributes: list, measures: list) -> BNode:
     """
     Create the structure in the Data Cube.
 
@@ -359,12 +359,18 @@ def create_structure(collector: Graph, dimensions: list, measures: list):
     """
     try:
         structure = NS.structure
+        collector.add((structure, RDF.type, QB.DataStructureDefinition))
 
         for index, dimension in enumerate(dimensions):
             component = BNode()
             collector.add((structure, QB.component, component))
             collector.add((component, QB.dimension, dimension))
             collector.add((component, QB.order, Literal(index + 1)))
+            attributes = dimension_attributes[index]
+            for attribute in attributes:
+                att_component = BNode()
+                collector.add((component, QB.component, att_component))
+                collector.add((att_component, QB.attribute, attribute))
 
         for measure in measures:
             component = BNode()
@@ -376,7 +382,7 @@ def create_structure(collector: Graph, dimensions: list, measures: list):
         logging.error(f"Error creating structure: {e}")
         return None
 
-def create_dataset(collector: Graph, structure):
+def create_dataset(collector: Graph, structure: BNode) -> BNode:
     """
     Create the dataset in the Data Cube.
 
@@ -390,13 +396,13 @@ def create_dataset(collector: Graph, structure):
     try:
         dataset = NSR.dataCubeInstance
         collector.add((dataset, RDF.type, QB.DataSet))
-        collector.add((dataset, RDFS.label, Literal("Produkce odpadů v krajích České republiky", lang="en")))
+        collector.add((dataset, RDFS.label, Literal("Produkce odpadů v krajích České republiky", lang="cs")))
         collector.add((dataset, RDFS.label, Literal("Waste Data Cube", lang="en")))
         collector.add((dataset, QB.structure, structure))
-        collector.add((dataset, DCTERMS.publisher, Literal("Publisher Name", lang="en")))
+        collector.add((dataset, DCTERMS.publisher, Literal("Pavel Koupil", lang="en")))
         collector.add((dataset, DCTERMS.issued, Literal("2024-04-04", datatype=XSD.date)))
         collector.add((dataset, DCTERMS.modified, Literal("2024-04-04", datatype=XSD.date)))
-        collector.add((dataset, DCTERMS.title, Literal("Produkce odpadů v krajích České republiky", lang="en")))
+        collector.add((dataset, DCTERMS.title, Literal("Produkce odpadů v krajích České republiky", lang="cs")))
         collector.add((dataset, DCTERMS.title, Literal("Waste Data Cube", lang="en")))
         collector.add((dataset, DCTERMS.license, Literal("https://gitlab.mff.cuni.cz/contosp/ndbi046/-/blob/master/LICENSE", datatype=XSD.anyURI)))
 

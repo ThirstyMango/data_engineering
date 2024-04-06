@@ -73,16 +73,16 @@ def as_data_cube(data: pd.DataFrame) -> Graph:
         result.bind("xsd", XSD)
         result.bind("owl", OWL)
 
-        dimensions = create_dimensions(result)
+        dimensions, dimension_attributes = create_dimensions(result)
         measures = create_measures(result)
-        structure = create_structure(result, dimensions, measures)
+        structure = create_structure(result, dimensions, dimension_attributes, measures)
 
         return result
     except Exception as e:
         logging.error(f"Error creating Data Cube: {e}")
         return Graph()
 
-def create_dimensions(collector: Graph) -> list:
+def create_dimensions(collector: Graph) -> tuple:
     """
     Create dimensions for the Data Cube.
 
@@ -90,7 +90,7 @@ def create_dimensions(collector: Graph) -> list:
         collector (Graph): The Data Cube graph to add dimensions to.
 
     Returns:
-        list: A list of dimension resources.
+        list: A tuple containing list of dimension resources and a list of theirs attributes.
     """
     try:
         year = NS.year
@@ -98,7 +98,7 @@ def create_dimensions(collector: Graph) -> list:
         collector.add((year, RDF.type, QB.DimensionProperty))
         collector.add((year, RDFS.label, Literal("Rok", lang="cs")))
         collector.add((year, RDFS.label, Literal("Year", lang="en")))
-        collector.add((year, RDFS.range, XSD.gYear))
+        collector.add((year, RDFS.range, XSD.int))
 
         waste_category = NS.waste_category
         collector.add((waste_category, RDF.type, RDFS.Property))
@@ -130,7 +130,7 @@ def create_dimensions(collector: Graph) -> list:
         collector.add((region_area, RDFS.domain, region))
         collector.add((region_area, RDFS.range, XSD.string))
 
-        return [year, waste_category, region]
+        return ([year, waste_category, region], [[], [sta_pro, cznace], [region_name, region_area]])
     except Exception as e:
         logging.error(f"Error creating dimensions: {e}")
         return []
@@ -146,27 +146,17 @@ def create_measures(collector: Graph) -> list:
         list: A list of measure resources.
     """
     try:
-        population = NS.population
-        collector.add((population, RDF.type, QB.MeasureProperty))
-        collector.add((population, RDFS.label, Literal("Population", lang="en")))
-        collector.add((population, RDFS.range, XSD.integer))
-
-        waste_amount = NS.waste_amount
-        collector.add((waste_amount, RDF.type, QB.MeasureProperty))
-        collector.add((waste_amount, RDFS.label, Literal("Waste Amount", lang="en")))
-        collector.add((waste_amount, RDFS.range, XSD.float))
-
         waste_per_capita = NS.waste_per_capita
         collector.add((waste_per_capita, RDF.type, QB.MeasureProperty))
         collector.add((waste_per_capita, RDFS.label, Literal("Waste Per Capita", lang="en")))
         collector.add((waste_per_capita, RDFS.range, XSD.float))
 
-        return [population, waste_amount, waste_per_capita]
+        return [waste_per_capita]
     except Exception as e:
         logging.error(f"Error creating measures: {e}")
         return []
 
-def create_structure(collector: Graph, dimensions: list, measures: list) -> BNode:
+def create_structure(collector: Graph, dimensions: list, dimension_attributes: list, measures: list) -> BNode:
     """
     Create the structure of the Data Cube.
 
@@ -180,12 +170,18 @@ def create_structure(collector: Graph, dimensions: list, measures: list) -> BNod
     """
     try:
         structure = NS.structure
+        collector.add((structure, RDF.type, QB.DataStructureDefinition))
 
         for index, dimension in enumerate(dimensions):
             component = BNode()
             collector.add((structure, QB.component, component))
             collector.add((component, QB.dimension, dimension))
             collector.add((component, QB.order, Literal(index + 1)))
+            attributes = dimension_attributes[index]
+            for attribute in attributes:
+                att_component = BNode()
+                collector.add((component, QB.component, att_component))
+                collector.add((att_component, QB.attribute, attribute))
 
         for measure in measures:
             component = BNode()

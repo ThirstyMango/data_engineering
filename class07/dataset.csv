@@ -1,623 +1,623 @@
-year,population,waste_amount,waste_per_capita,region_name,region_area,stapro,cznace
-2014,573993.0,144478.0,0.25170690234898335,Plzeňský kraj,7648.91,Celková produkce komunálního odpadu,
-2014,573993.0,1293044.0,2.2527173676334034,Plzeňský kraj,7648.91,Produkce podnikového odpadu,
-2014,573993.0,4779.0,0.00832588550731455,Plzeňský kraj,7648.91,Produkce podnikového odpadu,Doprava a skladování
-2014,573993.0,798861.0,1.3917608751326236,Plzeňský kraj,7648.91,Produkce podnikového odpadu,Stavebnictví
-2014,573993.0,3946.0,0.006874648297104669,Plzeňský kraj,7648.91,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2014,573993.0,244843.0,0.426560951091738,Plzeňský kraj,7648.91,Produkce podnikového odpadu,Zpracovatelský průmysl
-2014,573993.0,92108.0,0.1604688558919708,Plzeňský kraj,7648.91,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2014,573993.0,13362.0,0.02327902953520339,Plzeňský kraj,7648.91,Produkce podnikového odpadu,Těžba a dobývání
-2014,573993.0,65521.0,0.1141494756904701,Plzeňský kraj,7648.91,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2014,510006.0,167964.0,0.3293373019140951,Kraj Vysočina,6795.73,Celková produkce komunálního odpadu,
-2014,510006.0,516692.0,1.0131096496903957,Kraj Vysočina,6795.73,Produkce podnikového odpadu,
-2014,510006.0,720.0,0.001411748097081211,Kraj Vysočina,6795.73,Produkce podnikového odpadu,Doprava a skladování
-2014,510006.0,230970.0,0.45287702497617677,Kraj Vysočina,6795.73,Produkce podnikového odpadu,Stavebnictví
-2014,510006.0,9104.0,0.01785077038309353,Kraj Vysočina,6795.73,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2014,510006.0,191559.0,0.375601463512194,Kraj Vysočina,6795.73,Produkce podnikového odpadu,Zpracovatelský průmysl
-2014,510006.0,3942.0,0.007729320831519629,Kraj Vysočina,6795.73,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2014,510006.0,27.0,5.294055364054541e-05,Kraj Vysočina,6795.73,Produkce podnikového odpadu,Těžba a dobývání
-2014,510006.0,28995.0,0.056852272326207924,Kraj Vysočina,6795.73,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2014,1309139.0,464289.0,0.3546521797914507,Středočeský kraj,10928.5,Celková produkce komunálního odpadu,
-2014,1309139.0,1759371.0,1.3439145881376997,Středočeský kraj,10928.5,Produkce podnikového odpadu,
-2014,1309139.0,7427.0,0.005673194366679168,Středočeský kraj,10928.5,Produkce podnikového odpadu,Doprava a skladování
-2014,1309139.0,313689.0,0.23961473915298528,Středočeský kraj,10928.5,Produkce podnikového odpadu,Stavebnictví
-2014,1309139.0,11551.0,0.008823356419753747,Středočeský kraj,10928.5,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2014,1309139.0,550580.0,0.4205664944669741,Středočeský kraj,10928.5,Produkce podnikového odpadu,Zpracovatelský průmysl
-2014,1309139.0,295630.0,0.2258201764671284,Středočeský kraj,10928.5,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2014,1309139.0,9924.0,0.007580554853227961,Středočeský kraj,10928.5,Produkce podnikového odpadu,Těžba a dobývání
-2014,1309139.0,375388.0,0.2867441883558583,Středočeský kraj,10928.5,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2014,551730.0,150331.0,0.2724720424845486,Královéhradecký kraj,4759.09,Celková produkce komunálního odpadu,
-2014,551730.0,424812.0,0.7699635691370779,Královéhradecký kraj,4759.09,Produkce podnikového odpadu,
-2014,551730.0,641.0,0.001161800155873344,Královéhradecký kraj,4759.09,Produkce podnikového odpadu,Doprava a skladování
-2014,551730.0,109860.0,0.19911913435919742,Královéhradecký kraj,4759.09,Produkce podnikového odpadu,Stavebnictví
-2014,551730.0,8948.0,0.01621807768292462,Královéhradecký kraj,4759.09,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2014,551730.0,171316.0,0.31050695086364705,Královéhradecký kraj,4759.09,Produkce podnikového odpadu,Zpracovatelský průmysl
-2014,551730.0,1434.0,0.0025990973845902887,Královéhradecký kraj,4759.09,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2014,551730.0,266.0,0.00048211987747630183,Královéhradecký kraj,4759.09,Produkce podnikového odpadu,Těžba a dobývání
-2014,551730.0,73995.0,0.13411451253330434,Královéhradecký kraj,4759.09,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2014,1251075.0,376250.0,0.3007413624283117,Hlavní město Praha,496.21,Celková produkce komunálního odpadu,
-2014,1251075.0,6284710.0,5.023447834862019,Hlavní město Praha,496.21,Produkce podnikového odpadu,
-2014,1251075.0,179173.0,0.14321523489798774,Hlavní město Praha,496.21,Produkce podnikového odpadu,Doprava a skladování
-2014,1251075.0,3709023.0,2.9646687848450335,Hlavní město Praha,496.21,Produkce podnikového odpadu,Stavebnictví
-2014,1251075.0,10488.0,0.00838319045620766,Hlavní město Praha,496.21,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2014,1251075.0,406328.0,0.3247830865455708,Hlavní město Praha,496.21,Produkce podnikového odpadu,Zpracovatelský průmysl
-2014,1251075.0,52124.0,0.041663369502228084,Hlavní město Praha,496.21,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2014,1251075.0,271.0,0.00021661371220750155,Hlavní město Praha,496.21,Produkce podnikového odpadu,Těžba a dobývání
-2014,1251075.0,1257854.0,1.0054185400555522,Hlavní město Praha,496.21,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2014,299880.0,92045.0,0.30693944244364413,Karlovarský kraj,3310.34,Celková produkce komunálního odpadu,
-2014,299880.0,154960.0,0.5167400293450713,Karlovarský kraj,3310.34,Produkce podnikového odpadu,
-2014,299880.0,189.0,0.0006302521008403362,Karlovarský kraj,3310.34,Produkce podnikového odpadu,Doprava a skladování
-2014,299880.0,25672.0,0.08560757636387889,Karlovarský kraj,3310.34,Produkce podnikového odpadu,Stavebnictví
-2014,299880.0,764.0,0.002547685740963052,Karlovarský kraj,3310.34,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2014,299880.0,46744.0,0.15587568360677603,Karlovarský kraj,3310.34,Produkce podnikového odpadu,Zpracovatelský průmysl
-2014,299880.0,10530.0,0.0351140456182473,Karlovarský kraj,3310.34,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2014,299880.0,13050.0,0.04351740696278512,Karlovarský kraj,3310.34,Produkce podnikového odpadu,Těžba a dobývání
-2014,299880.0,24107.0,0.08038882219554488,Karlovarský kraj,3310.34,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2014,1219722.0,396985.0,0.32547170584772595,Moravskoslezský kraj,5426.83,Celková produkce komunálního odpadu,
-2014,1219722.0,2615899.0,2.144668211280931,Moravskoslezský kraj,5426.83,Produkce podnikového odpadu,
-2014,1219722.0,32938.0,0.02700451414338677,Moravskoslezský kraj,5426.83,Produkce podnikového odpadu,Doprava a skladování
-2014,1219722.0,593808.0,0.48683880425211645,Moravskoslezský kraj,5426.83,Produkce podnikového odpadu,Stavebnictví
-2014,1219722.0,8721.0,0.007149989915734897,Moravskoslezský kraj,5426.83,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2014,1219722.0,1182783.0,0.9697152301917978,Moravskoslezský kraj,5426.83,Produkce podnikového odpadu,Zpracovatelský průmysl
-2014,1219722.0,387535.0,0.31772403875637234,Moravskoslezský kraj,5426.83,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2014,1219722.0,29845.0,0.024468690406502465,Moravskoslezský kraj,5426.83,Produkce podnikového odpadu,Těžba a dobývání
-2014,1219722.0,121733.0,0.09980388973880934,Moravskoslezský kraj,5426.83,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2014,516109.0,156313.0,0.3028681925717242,Pardubický kraj,4519.22,Celková produkce komunálního odpadu,
-2014,516109.0,697884.0,1.3522027323685502,Pardubický kraj,4519.22,Produkce podnikového odpadu,
-2014,516109.0,1028.0,0.0019918273077973838,Pardubický kraj,4519.22,Produkce podnikového odpadu,Doprava a skladování
-2014,516109.0,346298.0,0.6709784173498234,Pardubický kraj,4519.22,Produkce podnikového odpadu,Stavebnictví
-2014,516109.0,4408.0,0.008540831491022246,Pardubický kraj,4519.22,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2014,516109.0,159710.0,0.3094501355333854,Pardubický kraj,4519.22,Produkce podnikového odpadu,Zpracovatelský průmysl
-2014,516109.0,6790.0,0.013156135622513849,Pardubický kraj,4519.22,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2014,516109.0,45.0,8.719088409618898e-05,Pardubický kraj,4519.22,Produkce podnikového odpadu,Těžba a dobývání
-2014,516109.0,150923.0,0.29242466223220287,Pardubický kraj,4519.22,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2014,585829.0,180322.0,0.30780654423048365,Zlínský kraj,3963.04,Celková produkce komunálního odpadu,
-2014,585829.0,712867.0,1.216851675147526,Zlínský kraj,3963.04,Produkce podnikového odpadu,
-2014,585829.0,932.0,0.001590907927057213,Zlínský kraj,3963.04,Produkce podnikového odpadu,Doprava a skladování
-2014,585829.0,220535.0,0.3764494417312902,Zlínský kraj,3963.04,Produkce podnikového odpadu,Stavebnictví
-2014,585829.0,4938.0,0.008429080840996264,Zlínský kraj,3963.04,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2014,585829.0,192918.0,0.32930769900431694,Zlínský kraj,3963.04,Produkce podnikového odpadu,Zpracovatelský průmysl
-2014,585829.0,57019.0,0.09733044967046697,Zlínský kraj,3963.04,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2014,585829.0,211.0,0.00036017336116853213,Zlínský kraj,3963.04,Produkce podnikového odpadu,Těžba a dobývání
-2014,585829.0,202987.0,0.34649530835789966,Zlínský kraj,3963.04,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2014,636911.0,207289.0,0.325459915121579,Jihočeský kraj,10058.0,Celková produkce komunálního odpadu,
-2014,636911.0,1124384.0,1.7653706718835127,Jihočeský kraj,10058.0,Produkce podnikového odpadu,
-2014,636911.0,1561.0,0.0024508918828533345,Jihočeský kraj,10058.0,Produkce podnikového odpadu,Doprava a skladování
-2014,636911.0,447994.0,0.7033855593638672,Jihočeský kraj,10058.0,Produkce podnikového odpadu,Stavebnictví
-2014,636911.0,52194.0,0.0819486553066284,Jihočeský kraj,10058.0,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2014,636911.0,207663.0,0.3260471243234926,Jihočeský kraj,10058.0,Produkce podnikového odpadu,Zpracovatelský průmysl
-2014,636911.0,87892.0,0.1379973026058586,Jihočeský kraj,10058.0,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2014,636911.0,175479.0,0.2755157313973224,Jihočeský kraj,10058.0,Produkce podnikového odpadu,Těžba a dobývání
-2014,636911.0,88776.0,0.1393852516285635,Jihočeský kraj,10058.0,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2014,1170678.0,344785.0,0.29451736515079296,Jihomoravský kraj,7187.83,Celková produkce komunálního odpadu,
-2014,1170678.0,2225041.0,1.9006430461664094,Jihomoravský kraj,7187.83,Produkce podnikového odpadu,
-2014,1170678.0,6554.0,0.005598465162922683,Jihomoravský kraj,7187.83,Produkce podnikového odpadu,Doprava a skladování
-2014,1170678.0,1507863.0,1.2880254006652556,Jihomoravský kraj,7187.83,Produkce podnikového odpadu,Stavebnictví
-2014,1170678.0,6430.0,0.005492543637106019,Jihomoravský kraj,7187.83,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2014,1170678.0,347935.0,0.29720811358887755,Jihomoravský kraj,7187.83,Produkce podnikového odpadu,Zpracovatelský průmysl
-2014,1170678.0,1652.0,0.0014111480697510332,Jihomoravský kraj,7187.83,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2014,1170678.0,20786.0,0.0177555228679449,Jihomoravský kraj,7187.83,Produkce podnikového odpadu,Těžba a dobývání
-2014,1170678.0,202720.0,0.17316461059317764,Jihomoravský kraj,7187.83,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2014,636109.0,198534.0,0.31210688734163483,Olomoucký kraj,5271.54,Celková produkce komunálního odpadu,
-2014,636109.0,647551.0,1.017987483277237,Olomoucký kraj,5271.54,Produkce podnikového odpadu,
-2014,636109.0,1777.0,0.002793546389062252,Olomoucký kraj,5271.54,Produkce podnikového odpadu,Doprava a skladování
-2014,636109.0,335882.0,0.5280258572037182,Olomoucký kraj,5271.54,Produkce podnikového odpadu,Stavebnictví
-2014,636109.0,8278.0,0.013013492970544356,Olomoucký kraj,5271.54,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2014,636109.0,189478.0,0.29787033354346504,Olomoucký kraj,5271.54,Produkce podnikového odpadu,Zpracovatelský průmysl
-2014,636109.0,3021.0,0.004749186067167734,Olomoucký kraj,5271.54,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2014,636109.0,297.0,0.0004669011128595885,Olomoucký kraj,5271.54,Produkce podnikového odpadu,Těžba a dobývání
-2014,636109.0,60328.0,0.09483909204240154,Olomoucký kraj,5271.54,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2014,824789.0,261880.0,0.31751150900412106,Ústecký kraj,5338.66,Celková produkce komunálního odpadu,
-2014,824789.0,1332152.0,1.6151427819721165,Ústecký kraj,5338.66,Produkce podnikového odpadu,
-2014,824789.0,9493.0,0.011509610336704296,Ústecký kraj,5338.66,Produkce podnikového odpadu,Doprava a skladování
-2014,824789.0,657580.0,0.7972705746560635,Ústecký kraj,5338.66,Produkce podnikového odpadu,Stavebnictví
-2014,824789.0,3846.0,0.004663010782151557,Ústecký kraj,5338.66,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2014,824789.0,366080.0,0.44384685052783196,Ústecký kraj,5338.66,Produkce podnikového odpadu,Zpracovatelský průmysl
-2014,824789.0,10349.0,0.012547451530027679,Ústecký kraj,5338.66,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2014,824789.0,56779.0,0.06884063681741634,Ústecký kraj,5338.66,Produkce podnikového odpadu,Těžba a dobývání
-2014,824789.0,131864.0,0.1598760410238255,Ústecký kraj,5338.66,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2014,438813.0,119118.0,0.27145503893458034,Liberecký kraj,3163.41,Celková produkce komunálního odpadu,
-2014,438813.0,446299.0,1.0170596586700942,Liberecký kraj,3163.41,Produkce podnikového odpadu,
-2014,438813.0,953.0,0.002171767928479785,Liberecký kraj,3163.41,Produkce podnikového odpadu,Doprava a skladování
-2014,438813.0,111908.0,0.2550243497799746,Liberecký kraj,3163.41,Produkce podnikového odpadu,Stavebnictví
-2014,438813.0,1696.0,0.0038649720951749377,Liberecký kraj,3163.41,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2014,438813.0,136396.0,0.310829442154175,Liberecký kraj,3163.41,Produkce podnikového odpadu,Zpracovatelský průmysl
-2014,438813.0,2176.0,0.004958832122111241,Liberecký kraj,3163.41,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2014,438813.0,14737.0,0.033583781702000624,Liberecký kraj,3163.41,Produkce podnikového odpadu,Těžba a dobývání
-2014,438813.0,158863.0,0.36202892803996234,Liberecký kraj,3163.41,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2015,575665.0,162766.0,0.28274430441315695,Plzeňský kraj,7648.91,Celková produkce komunálního odpadu,
-2015,575665.0,1158043.0,2.0116612960662885,Plzeňský kraj,7648.91,Produkce podnikového odpadu,
-2015,575665.0,4714.0,0.008188790355501898,Plzeňský kraj,7648.91,Produkce podnikového odpadu,Doprava a skladování
-2015,575665.0,446832.0,0.7762014365994111,Plzeňský kraj,7648.91,Produkce podnikového odpadu,Stavebnictví
-2015,575665.0,4070.0,0.00707008416353261,Plzeňský kraj,7648.91,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2015,575665.0,247901.0,0.4306341361729478,Plzeňský kraj,7648.91,Produkce podnikového odpadu,Zpracovatelský průmysl
-2015,575665.0,272473.0,0.4733186836093909,Plzeňský kraj,7648.91,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2015,575665.0,10623.0,0.018453440803244944,Plzeňský kraj,7648.91,Produkce podnikového odpadu,Těžba a dobývání
-2015,575665.0,105051.0,0.18248634188286592,Plzeňský kraj,7648.91,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2015,509507.0,170922.0,0.33546545974834496,Kraj Vysočina,6795.73,Celková produkce komunálního odpadu,
-2015,509507.0,683072.0,1.3406528271446712,Kraj Vysočina,6795.73,Produkce podnikového odpadu,
-2015,509507.0,905.0,0.0017762268231839799,Kraj Vysočina,6795.73,Produkce podnikového odpadu,Doprava a skladování
-2015,509507.0,366963.0,0.7202315179183014,Kraj Vysočina,6795.73,Produkce podnikového odpadu,Stavebnictví
-2015,509507.0,8445.0,0.016574845880429512,Kraj Vysočina,6795.73,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2015,509507.0,211297.0,0.4147087282412214,Kraj Vysočina,6795.73,Produkce podnikového odpadu,Zpracovatelský průmysl
-2015,509507.0,3119.0,0.006121603824873849,Kraj Vysočina,6795.73,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2015,509507.0,36658.0,0.07194798108760037,Kraj Vysočina,6795.73,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2015,1320721.0,494366.0,0.3743152414476638,Středočeský kraj,10928.5,Celková produkce komunálního odpadu,
-2015,1320721.0,1875646.0,1.420168226294577,Středočeský kraj,10928.5,Produkce podnikového odpadu,
-2015,1320721.0,5945.0,0.004501329198218246,Středočeský kraj,10928.5,Produkce podnikového odpadu,Doprava a skladování
-2015,1320721.0,420902.0,0.31869107858510615,Středočeský kraj,10928.5,Produkce podnikového odpadu,Stavebnictví
-2015,1320721.0,11295.0,0.00855214689552146,Středočeský kraj,10928.5,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2015,1320721.0,555473.0,0.42058315117273065,Středočeský kraj,10928.5,Produkce podnikového odpadu,Zpracovatelský průmysl
-2015,1320721.0,282870.0,0.21417846767031037,Středočeský kraj,10928.5,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2015,1320721.0,5991.0,0.0045361586587931895,Středočeský kraj,10928.5,Produkce podnikového odpadu,Těžba a dobývání
-2015,1320721.0,427677.0,0.3238208523980462,Středočeský kraj,10928.5,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2015,551270.0,162861.0,0.2954287372793731,Královéhradecký kraj,4759.09,Celková produkce komunálního odpadu,
-2015,551270.0,590596.0,1.0713370943457834,Královéhradecký kraj,4759.09,Produkce podnikového odpadu,
-2015,551270.0,755.0,0.001369564823044969,Královéhradecký kraj,4759.09,Produkce podnikového odpadu,Doprava a skladování
-2015,551270.0,267611.0,0.4854445190197181,Královéhradecký kraj,4759.09,Produkce podnikového odpadu,Stavebnictví
-2015,551270.0,8752.0,0.015876067988463003,Královéhradecký kraj,4759.09,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2015,551270.0,185287.0,0.33610934750666643,Královéhradecký kraj,4759.09,Produkce podnikového odpadu,Zpracovatelský průmysl
-2015,551270.0,872.0,0.0015818020207883615,Královéhradecký kraj,4759.09,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2015,551270.0,0.0,0.0,Královéhradecký kraj,4759.09,Produkce podnikového odpadu,Těžba a dobývání
-2015,551270.0,89755.0,0.16281495455947176,Královéhradecký kraj,4759.09,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2015,1262507.0,380337.0,0.3012553593762252,Hlavní město Praha,496.21,Celková produkce komunálního odpadu,
-2015,1262507.0,6197019.0,4.9085026855296645,Hlavní město Praha,496.21,Produkce podnikového odpadu,
-2015,1262507.0,137348.0,0.10878989185802534,Hlavní město Praha,496.21,Produkce podnikového odpadu,Doprava a skladování
-2015,1262507.0,3350342.0,2.6537215239202636,Hlavní město Praha,496.21,Produkce podnikového odpadu,Stavebnictví
-2015,1262507.0,20436.0,0.01618684094424823,Hlavní město Praha,496.21,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2015,1262507.0,381481.0,0.3021614929659796,Hlavní město Praha,496.21,Produkce podnikového odpadu,Zpracovatelský průmysl
-2015,1262507.0,47373.0,0.037522960268735146,Hlavní město Praha,496.21,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2015,1262507.0,77432.0,0.06133193716945728,Hlavní město Praha,496.21,Produkce podnikového odpadu,Těžba a dobývání
-2015,1262507.0,1217573.0,0.9644089102080227,Hlavní město Praha,496.21,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2015,298506.0,88744.0,0.297293856739898,Karlovarský kraj,3310.34,Celková produkce komunálního odpadu,
-2015,298506.0,187703.0,0.6288081311598427,Karlovarský kraj,3310.34,Produkce podnikového odpadu,
-2015,298506.0,303.0,0.0010150549737693714,Karlovarský kraj,3310.34,Produkce podnikového odpadu,Doprava a skladování
-2015,298506.0,66011.0,0.22113793357587452,Karlovarský kraj,3310.34,Produkce podnikového odpadu,Stavebnictví
-2015,298506.0,580.0,0.0019430095207466516,Karlovarský kraj,3310.34,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2015,298506.0,43862.0,0.146938419998258,Karlovarský kraj,3310.34,Produkce podnikového odpadu,Zpracovatelský průmysl
-2015,298506.0,3111.0,0.01042190106731523,Karlovarský kraj,3310.34,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2015,298506.0,21307.0,0.0713787997561188,Karlovarský kraj,3310.34,Produkce podnikového odpadu,Těžba a dobývání
-2015,298506.0,22652.0,0.07588457183440199,Karlovarský kraj,3310.34,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2015,1215209.0,380300.0,0.3129502826262808,Moravskoslezský kraj,5426.83,Celková produkce komunálního odpadu,
-2015,1215209.0,2776323.0,2.2846465093658788,Moravskoslezský kraj,5426.83,Produkce podnikového odpadu,
-2015,1215209.0,34240.0,0.028176223184653834,Moravskoslezský kraj,5426.83,Produkce podnikového odpadu,Doprava a skladování
-2015,1215209.0,663125.0,0.5456880256811791,Moravskoslezský kraj,5426.83,Produkce podnikového odpadu,Stavebnictví
-2015,1215209.0,5293.0,0.004355629360875372,Moravskoslezský kraj,5426.83,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2015,1215209.0,1232862.0,1.014526719272158,Moravskoslezský kraj,5426.83,Produkce podnikového odpadu,Zpracovatelský průmysl
-2015,1215209.0,369259.0,0.30386460271443017,Moravskoslezský kraj,5426.83,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2015,1215209.0,25021.0,0.020589873840631528,Moravskoslezský kraj,5426.83,Produkce podnikového odpadu,Těžba a dobývání
-2015,1215209.0,117597.0,0.09677100811465353,Moravskoslezský kraj,5426.83,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2015,516247.0,162432.0,0.3146400850755549,Pardubický kraj,4519.22,Celková produkce komunálního odpadu,
-2015,516247.0,723734.0,1.4019141999856657,Pardubický kraj,4519.22,Produkce podnikového odpadu,
-2015,516247.0,780.0,0.001510904663852768,Pardubický kraj,4519.22,Produkce podnikového odpadu,Doprava a skladování
-2015,516247.0,352089.0,0.6820165540913555,Pardubický kraj,4519.22,Produkce podnikového odpadu,Stavebnictví
-2015,516247.0,4847.0,0.009388916545762009,Pardubický kraj,4519.22,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2015,516247.0,166248.0,0.3220318955848654,Pardubický kraj,4519.22,Produkce podnikového odpadu,Zpracovatelský průmysl
-2015,516247.0,8026.0,0.015546821579592715,Pardubický kraj,4519.22,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2015,516247.0,289.0,0.0005598095485300641,Pardubický kraj,4519.22,Produkce podnikového odpadu,Těžba a dobývání
-2015,516247.0,166692.0,0.32289194900890467,Pardubický kraj,4519.22,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2015,584828.0,174800.0,0.29889129795427033,Zlínský kraj,3963.04,Celková produkce komunálního odpadu,
-2015,584828.0,994746.0,1.7009206125561704,Zlínský kraj,3963.04,Produkce podnikového odpadu,
-2015,584828.0,15260.0,0.026093141915229778,Zlínský kraj,3963.04,Produkce podnikového odpadu,Doprava a skladování
-2015,584828.0,465334.0,0.7956766775872565,Zlínský kraj,3963.04,Produkce podnikového odpadu,Stavebnictví
-2015,584828.0,4297.0,0.007347459423967389,Zlínský kraj,3963.04,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2015,584828.0,198548.0,0.3394981088456777,Zlínský kraj,3963.04,Produkce podnikového odpadu,Zpracovatelský průmysl
-2015,584828.0,60094.0,0.10275499805070892,Zlínský kraj,3963.04,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2015,584828.0,541.0,0.0009250583077417634,Zlínský kraj,3963.04,Produkce podnikového odpadu,Těžba a dobývání
-2015,584828.0,218306.0,0.37328240097943327,Zlínský kraj,3963.04,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2015,637292.0,220537.0,0.3460533005278585,Jihočeský kraj,10058.0,Celková produkce komunálního odpadu,
-2015,637292.0,1542155.0,2.4198562040634433,Jihočeský kraj,10058.0,Produkce podnikového odpadu,
-2015,637292.0,1704.0,0.002673813573683649,Jihočeský kraj,10058.0,Produkce podnikového odpadu,Doprava a skladování
-2015,637292.0,446977.0,0.701369231058918,Jihočeský kraj,10058.0,Produkce podnikového odpadu,Stavebnictví
-2015,637292.0,10126.0,0.01588910577882666,Jihočeský kraj,10058.0,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2015,637292.0,201175.0,0.3156716230550517,Jihočeský kraj,10058.0,Produkce podnikového odpadu,Zpracovatelský průmysl
-2015,637292.0,102630.0,0.1610407787952775,Jihočeský kraj,10058.0,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2015,637292.0,726319.0,1.1396957752490224,Jihočeský kraj,10058.0,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2015,1173563.0,348218.0,0.2967186252463651,Jihomoravský kraj,7187.83,Celková produkce komunálního odpadu,
-2015,1173563.0,3635845.0,3.098125111306338,Jihomoravský kraj,7187.83,Produkce podnikového odpadu,
-2015,1173563.0,8193.0,0.006981303943631488,Jihomoravský kraj,7187.83,Produkce podnikového odpadu,Doprava a skladování
-2015,1173563.0,2911286.0,2.480724085541211,Jihomoravský kraj,7187.83,Produkce podnikového odpadu,Stavebnictví
-2015,1173563.0,11290.0,0.009620276031197302,Jihomoravský kraj,7187.83,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2015,1173563.0,366948.0,0.31267856945046835,Jihomoravský kraj,7187.83,Produkce podnikového odpadu,Zpracovatelský průmysl
-2015,1173563.0,1729.0,0.0014732911654508536,Jihomoravský kraj,7187.83,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2015,1173563.0,17399.0,0.014825791201665356,Jihomoravský kraj,7187.83,Produkce podnikového odpadu,Těžba a dobývání
-2015,1173563.0,193160.0,0.16459278283313294,Jihomoravský kraj,7187.83,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2015,635094.0,209861.0,0.3304408481264191,Olomoucký kraj,5271.54,Celková produkce komunálního odpadu,
-2015,635094.0,990369.0,1.5594053793611655,Olomoucký kraj,5271.54,Produkce podnikového odpadu,
-2015,635094.0,1090.0,0.0017162813693720929,Olomoucký kraj,5271.54,Produkce podnikového odpadu,Doprava a skladování
-2015,635094.0,601999.0,0.9478896037436978,Olomoucký kraj,5271.54,Produkce podnikového odpadu,Stavebnictví
-2015,635094.0,8643.0,0.013609009060076145,Olomoucký kraj,5271.54,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2015,635094.0,262928.0,0.4139985576938217,Olomoucký kraj,5271.54,Produkce podnikového odpadu,Zpracovatelský průmysl
-2015,635094.0,3101.0,0.004882741767360422,Olomoucký kraj,5271.54,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2015,635094.0,297.0,0.00046764730890230425,Olomoucký kraj,5271.54,Produkce podnikového odpadu,Těžba a dobývání
-2015,635094.0,65962.0,0.10386179053809358,Olomoucký kraj,5271.54,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2015,823381.0,264375.0,0.32108464975509515,Ústecký kraj,5338.66,Celková produkce komunálního odpadu,
-2015,823381.0,1446743.0,1.7570760073404657,Ústecký kraj,5338.66,Produkce podnikového odpadu,
-2015,823381.0,9787.0,0.011886356376938502,Ústecký kraj,5338.66,Produkce podnikového odpadu,Doprava a skladování
-2015,823381.0,839270.0,1.0192972633568178,Ústecký kraj,5338.66,Produkce podnikového odpadu,Stavebnictví
-2015,823381.0,5222.0,0.006342142944760688,Ústecký kraj,5338.66,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2015,823381.0,362519.0,0.4402809877808694,Ústecký kraj,5338.66,Produkce podnikového odpadu,Zpracovatelský průmysl
-2015,823381.0,9461.0,0.011490427882110469,Ústecký kraj,5338.66,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2015,823381.0,11295.0,0.01371782929166449,Ústecký kraj,5338.66,Produkce podnikového odpadu,Těžba a dobývání
-2015,823381.0,106918.0,0.12985240125774095,Ústecký kraj,5338.66,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2015,439152.0,116816.0,0.26600357051772505,Liberecký kraj,3163.41,Celková produkce komunálního odpadu,
-2015,439152.0,445377.0,1.0141750464531643,Liberecký kraj,3163.41,Produkce podnikového odpadu,
-2015,439152.0,6827.0,0.01554587022261085,Liberecký kraj,3163.41,Produkce podnikového odpadu,Doprava a skladování
-2015,439152.0,109592.0,0.24955368528436622,Liberecký kraj,3163.41,Produkce podnikového odpadu,Stavebnictví
-2015,439152.0,1258.0,0.0028646117972820346,Liberecký kraj,3163.41,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2015,439152.0,146264.0,0.33306007942580246,Liberecký kraj,3163.41,Produkce podnikového odpadu,Zpracovatelský průmysl
-2015,439152.0,2068.0,0.004709075673115459,Liberecký kraj,3163.41,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2015,439152.0,21016.0,0.047855867672241044,Liberecký kraj,3163.41,Produkce podnikového odpadu,Těžba a dobývání
-2015,439152.0,141458.0,0.3221162604291908,Liberecký kraj,3163.41,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2016,577638.0,190830.0,0.33036261464792827,Plzeňský kraj,7648.91,Celková produkce komunálního odpadu,
-2016,577638.0,1782794.0,3.0863516596899787,Plzeňský kraj,7648.91,Produkce podnikového odpadu,
-2016,577638.0,3795.0,0.006569858631184236,Plzeňský kraj,7648.91,Produkce podnikového odpadu,Doprava a skladování
-2016,577638.0,1246772.0,2.1583967813751865,Plzeňský kraj,7648.91,Produkce podnikového odpadu,Stavebnictví
-2016,577638.0,4753.0,0.008228336778397544,Plzeňský kraj,7648.91,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2016,577638.0,285495.0,0.49424553093806156,Plzeňský kraj,7648.91,Produkce podnikového odpadu,Zpracovatelský průmysl
-2016,577638.0,34674.0,0.060027214276069094,Plzeňský kraj,7648.91,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2016,577638.0,11304.0,0.019569349661898976,Plzeňský kraj,7648.91,Produkce podnikového odpadu,Těžba a dobývání
-2016,577638.0,111513.0,0.19304997247411007,Plzeňský kraj,7648.91,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2016,509187.0,186700.0,0.36666293522811855,Kraj Vysočina,6795.73,Celková produkce komunálního odpadu,
-2016,509187.0,481678.0,0.9459746615683433,Kraj Vysočina,6795.73,Produkce podnikového odpadu,
-2016,509187.0,1109.0,0.002177981763085075,Kraj Vysočina,6795.73,Produkce podnikového odpadu,Doprava a skladování
-2016,509187.0,154964.0,0.3043361279844144,Kraj Vysočina,6795.73,Produkce podnikového odpadu,Stavebnictví
-2016,509187.0,7545.0,0.014817738866074742,Kraj Vysočina,6795.73,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2016,509187.0,225182.0,0.44223831323266305,Kraj Vysočina,6795.73,Produkce podnikového odpadu,Zpracovatelský průmysl
-2016,509187.0,3296.0,0.006473063923470159,Kraj Vysočina,6795.73,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2016,509187.0,40294.0,0.07913399203043282,Kraj Vysočina,6795.73,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2016,1333249.0,529175.0,0.3969063543269112,Středočeský kraj,10928.5,Celková produkce komunálního odpadu,
-2016,1333249.0,1818642.0,1.3640677772869134,Středočeský kraj,10928.5,Produkce podnikového odpadu,
-2016,1333249.0,7948.0,0.005961377057098862,Středočeský kraj,10928.5,Produkce podnikového odpadu,Doprava a skladování
-2016,1333249.0,437314.0,0.32800624639508447,Středočeský kraj,10928.5,Produkce podnikového odpadu,Stavebnictví
-2016,1333249.0,13538.0,0.01015414224949728,Středočeský kraj,10928.5,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2016,1333249.0,577152.0,0.432891380379809,Středočeský kraj,10928.5,Produkce podnikového odpadu,Zpracovatelský průmysl
-2016,1333249.0,272224.0,0.2041809144428385,Středočeský kraj,10928.5,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2016,1333249.0,2277.0,0.0017078580220198927,Středočeský kraj,10928.5,Produkce podnikového odpadu,Těžba a dobývání
-2016,1333249.0,330413.0,0.2478254249581286,Středočeský kraj,10928.5,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2016,551177.0,167767.0,0.30437953688198166,Královéhradecký kraj,4759.09,Celková produkce komunálního odpadu,
-2016,551177.0,495272.0,0.8985716022257823,Královéhradecký kraj,4759.09,Produkce podnikového odpadu,
-2016,551177.0,794.0,0.0014405535789773522,Královéhradecký kraj,4759.09,Produkce podnikového odpadu,Doprava a skladování
-2016,551177.0,146770.0,0.2662846962046675,Královéhradecký kraj,4759.09,Produkce podnikového odpadu,Stavebnictví
-2016,551177.0,9478.0,0.017195927986835446,Královéhradecký kraj,4759.09,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2016,551177.0,216318.0,0.39246557820808925,Královéhradecký kraj,4759.09,Produkce podnikového odpadu,Zpracovatelský průmysl
-2016,551177.0,596.0,0.001081322333841942,Královéhradecký kraj,4759.09,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2016,551177.0,0.0,0.0,Královéhradecký kraj,4759.09,Produkce podnikového odpadu,Těžba a dobývání
-2016,551177.0,83493.0,0.15148128459641821,Královéhradecký kraj,4759.09,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2016,1272732.0,393515.0,0.30918920872579614,Hlavní město Praha,496.21,Celková produkce komunálního odpadu,
-2016,1272732.0,5950042.0,4.6750156356562105,Hlavní město Praha,496.21,Produkce podnikového odpadu,
-2016,1272732.0,194541.0,0.15285307511714957,Hlavní město Praha,496.21,Produkce podnikového odpadu,Doprava a skladování
-2016,1272732.0,2991147.0,2.350178199338117,Hlavní město Praha,496.21,Produkce podnikového odpadu,Stavebnictví
-2016,1272732.0,26068.0,0.020481923924282566,Hlavní město Praha,496.21,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2016,1272732.0,385110.0,0.30258530468315403,Hlavní město Praha,496.21,Produkce podnikového odpadu,Zpracovatelský průmysl
-2016,1272732.0,59470.0,0.04672625501676708,Hlavní město Praha,496.21,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2016,1272732.0,523.0,0.0004109270451281181,Hlavní město Praha,496.21,Produkce podnikového odpadu,Těžba a dobývání
-2016,1272732.0,1489373.0,1.1702172963357564,Hlavní město Praha,496.21,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2016,297317.0,100816.0,0.3390858914895549,Karlovarský kraj,3310.34,Celková produkce komunálního odpadu,
-2016,297317.0,176078.0,0.5922231153953524,Karlovarský kraj,3310.34,Produkce podnikového odpadu,
-2016,297317.0,416.0,0.0013991799997981951,Karlovarský kraj,3310.34,Produkce podnikového odpadu,Doprava a skladování
-2016,297317.0,31635.0,0.10640158484042285,Karlovarský kraj,3310.34,Produkce podnikového odpadu,Stavebnictví
-2016,297317.0,1121.0,0.0037703864898408095,Karlovarský kraj,3310.34,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2016,297317.0,38764.0,0.1303793594042722,Karlovarský kraj,3310.34,Produkce podnikového odpadu,Zpracovatelský průmysl
-2016,297317.0,4934.0,0.016595082016837247,Karlovarský kraj,3310.34,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2016,297317.0,47550.0,0.15993031007308697,Karlovarský kraj,3310.34,Produkce podnikového odpadu,Těžba a dobývání
-2016,297317.0,18362.0,0.061758997971861684,Karlovarský kraj,3310.34,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2016,1211437.0,413620.0,0.3414292282636241,Moravskoslezský kraj,5426.83,Celková produkce komunálního odpadu,
-2016,1211437.0,2601796.0,2.1476940195817034,Moravskoslezský kraj,5426.83,Produkce podnikového odpadu,
-2016,1211437.0,6235.0,0.005146780228769634,Moravskoslezský kraj,5426.83,Produkce podnikového odpadu,Doprava a skladování
-2016,1211437.0,571656.0,0.4718825659113928,Moravskoslezský kraj,5426.83,Produkce podnikového odpadu,Stavebnictví
-2016,1211437.0,12061.0,0.00995594488198726,Moravskoslezský kraj,5426.83,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2016,1211437.0,1230439.0,1.0156855040749126,Moravskoslezský kraj,5426.83,Produkce podnikového odpadu,Zpracovatelský průmysl
-2016,1211437.0,300232.0,0.24783129457000241,Moravskoslezský kraj,5426.83,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2016,1211437.0,31624.0,0.02610453535759598,Moravskoslezský kraj,5426.83,Produkce podnikového odpadu,Těžba a dobývání
-2016,1211437.0,112587.0,0.0929367354637509,Moravskoslezský kraj,5426.83,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2016,516553.0,171452.0,0.3319156020776184,Pardubický kraj,4519.22,Celková produkce komunálního odpadu,
-2016,516553.0,798419.0,1.5456671435457736,Pardubický kraj,4519.22,Produkce podnikového odpadu,
-2016,516553.0,1330.0,0.0025747599955861255,Pardubický kraj,4519.22,Produkce podnikového odpadu,Doprava a skladování
-2016,516553.0,421230.0,0.8154632728877772,Pardubický kraj,4519.22,Produkce podnikového odpadu,Stavebnictví
-2016,516553.0,4211.0,0.00815211604617532,Pardubický kraj,4519.22,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2016,516553.0,170302.0,0.3296893058408334,Pardubický kraj,4519.22,Produkce podnikového odpadu,Zpracovatelský průmysl
-2016,516553.0,9496.0,0.018383399186530713,Pardubický kraj,4519.22,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2016,516553.0,161376.0,0.31240937522383955,Pardubický kraj,4519.22,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2016,584155.0,183297.0,0.3137814449931953,Zlínský kraj,3963.04,Celková produkce komunálního odpadu,
-2016,584155.0,849067.0,1.4534960755278992,Zlínský kraj,3963.04,Produkce podnikového odpadu,
-2016,584155.0,1316.0,0.002252826732630894,Zlínský kraj,3963.04,Produkce podnikového odpadu,Doprava a skladování
-2016,584155.0,388192.0,0.6645359536424408,Zlínský kraj,3963.04,Produkce podnikového odpadu,Stavebnictví
-2016,584155.0,2538.0,0.004344737270073867,Zlínský kraj,3963.04,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2016,584155.0,201677.0,0.34524569677568456,Zlínský kraj,3963.04,Produkce podnikového odpadu,Zpracovatelský průmysl
-2016,584155.0,69952.0,0.11974903921048352,Zlínský kraj,3963.04,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2016,584155.0,247.0,0.00042283298097251583,Zlínský kraj,3963.04,Produkce podnikového odpadu,Těžba a dobývání
-2016,584155.0,150364.0,0.2574042848216655,Zlínský kraj,3963.04,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2016,638307.0,237458.0,0.3720122135586794,Jihočeský kraj,10058.0,Celková produkce komunálního odpadu,
-2016,638307.0,1548826.0,2.4264593682977,Jihočeský kraj,10058.0,Produkce podnikového odpadu,
-2016,638307.0,2615.0,0.004096774749454416,Jihočeský kraj,10058.0,Produkce podnikového odpadu,Doprava a skladování
-2016,638307.0,547496.0,0.8577314677733442,Jihočeský kraj,10058.0,Produkce podnikového odpadu,Stavebnictví
-2016,638307.0,10122.0,0.015857573236702716,Jihočeský kraj,10058.0,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2016,638307.0,259463.0,0.40648622058037903,Jihočeský kraj,10058.0,Produkce podnikového odpadu,Zpracovatelský průmysl
-2016,638307.0,118786.0,0.18609540550236797,Jihočeský kraj,10058.0,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2016,638307.0,59.0,9.243201155556809e-05,Jihočeský kraj,10058.0,Produkce podnikového odpadu,Těžba a dobývání
-2016,638307.0,560134.0,0.8775307179773996,Jihočeský kraj,10058.0,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2016,1176972.0,364094.0,0.30934805585859304,Jihomoravský kraj,7187.83,Celková produkce komunálního odpadu,
-2016,1176972.0,2811180.0,2.3884850276812024,Jihomoravský kraj,7187.83,Produkce podnikového odpadu,
-2016,1176972.0,11494.0,0.009765737842531513,Jihomoravský kraj,7187.83,Produkce podnikového odpadu,Doprava a skladování
-2016,1176972.0,2087721.0,1.7738068535190301,Jihomoravský kraj,7187.83,Produkce podnikového odpadu,Stavebnictví
-2016,1176972.0,11243.0,0.009552478733563755,Jihomoravský kraj,7187.83,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2016,1176972.0,345367.0,0.29343688719867594,Jihomoravský kraj,7187.83,Produkce podnikového odpadu,Zpracovatelský průmysl
-2016,1176972.0,2848.0,0.002419768694582369,Jihomoravský kraj,7187.83,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2016,1176972.0,4924.0,0.004183616942459124,Jihomoravský kraj,7187.83,Produkce podnikového odpadu,Těžba a dobývání
-2016,1176972.0,218454.0,0.18560679438423344,Jihomoravský kraj,7187.83,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2016,634081.0,222118.0,0.3502990942797529,Olomoucký kraj,5271.54,Celková produkce komunálního odpadu,
-2016,634081.0,599504.0,0.9454691119904239,Olomoucký kraj,5271.54,Produkce podnikového odpadu,
-2016,634081.0,2676.0,0.004220281005108181,Olomoucký kraj,5271.54,Produkce podnikového odpadu,Doprava a skladování
-2016,634081.0,250403.0,0.3949069598363616,Olomoucký kraj,5271.54,Produkce podnikového odpadu,Stavebnictví
-2016,634081.0,7084.0,0.011172074230263956,Olomoucký kraj,5271.54,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2016,634081.0,190404.0,0.30028340227825784,Olomoucký kraj,5271.54,Produkce podnikového odpadu,Zpracovatelský průmysl
-2016,634081.0,3178.0,0.005011977964960313,Olomoucký kraj,5271.54,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2016,634081.0,547.0,0.0008626658108348933,Olomoucký kraj,5271.54,Produkce podnikového odpadu,Těžba a dobývání
-2016,634081.0,78523.0,0.12383749079376294,Olomoucký kraj,5271.54,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2016,822300.0,285872.0,0.34764927641979815,Ústecký kraj,5338.66,Celková produkce komunálního odpadu,
-2016,822300.0,1459487.0,1.7748838623373464,Ústecký kraj,5338.66,Produkce podnikového odpadu,
-2016,822300.0,13797.0,0.016778547975191536,Ústecký kraj,5338.66,Produkce podnikového odpadu,Doprava a skladování
-2016,822300.0,786124.0,0.956006323726134,Ústecký kraj,5338.66,Produkce podnikového odpadu,Stavebnictví
-2016,822300.0,3557.0,0.004325671895901739,Ústecký kraj,5338.66,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2016,822300.0,400768.0,0.4873744375532044,Ústecký kraj,5338.66,Produkce podnikového odpadu,Zpracovatelský průmysl
-2016,822300.0,7707.0,0.009372491791317038,Ústecký kraj,5338.66,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2016,822300.0,7908.0,0.009616928128420285,Ústecký kraj,5338.66,Produkce podnikového odpadu,Těžba a dobývání
-2016,822300.0,134369.0,0.16340629940411042,Ústecký kraj,5338.66,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2016,440179.0,132899.0,0.30192035512825466,Liberecký kraj,3163.41,Celková produkce komunálního odpadu,
-2016,440179.0,429031.0,0.9746739394655356,Liberecký kraj,3163.41,Produkce podnikového odpadu,
-2016,440179.0,4730.0,0.01074562848295807,Liberecký kraj,3163.41,Produkce podnikového odpadu,Doprava a skladování
-2016,440179.0,80561.0,0.18301872647263953,Liberecký kraj,3163.41,Produkce podnikového odpadu,Stavebnictví
-2016,440179.0,1255.0,0.0028511128427298896,Liberecký kraj,3163.41,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2016,440179.0,144206.0,0.32760763234956686,Liberecký kraj,3163.41,Produkce podnikového odpadu,Zpracovatelský průmysl
-2016,440179.0,1854.0,0.004211922876829653,Liberecký kraj,3163.41,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2016,440179.0,36842.0,0.08369776840785226,Liberecký kraj,3163.41,Produkce podnikového odpadu,Těžba a dobývání
-2016,440179.0,142845.0,0.3245157083822718,Liberecký kraj,3163.41,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2018,582601.0,196569.0,0.3373990089272075,Plzeňský kraj,7648.91,Celková produkce komunálního odpadu,
-2018,582601.0,930665.0,1.5974311750237298,Plzeňský kraj,7648.91,Produkce podnikového odpadu,
-2018,582601.0,3084.0,0.005293502757461797,Plzeňský kraj,7648.91,Produkce podnikového odpadu,Doprava a skladování
-2018,582601.0,364688.0,0.6259652832727716,Plzeňský kraj,7648.91,Produkce podnikového odpadu,Stavebnictví
-2018,582601.0,6347.0,0.01089424837925098,Plzeňský kraj,7648.91,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2018,582601.0,289705.0,0.49726141905008747,Plzeňský kraj,7648.91,Produkce podnikového odpadu,Zpracovatelský průmysl
-2018,582601.0,55131.0,0.09462908577225236,Plzeňský kraj,7648.91,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2018,582601.0,11442.0,0.019639513148793086,Plzeňský kraj,7648.91,Produkce podnikového odpadu,Těžba a dobývání
-2018,582601.0,131897.0,0.22639336355413053,Plzeňský kraj,7648.91,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2018,509019.0,197182.0,0.38737650264528434,Kraj Vysočina,6795.73,Celková produkce komunálního odpadu,
-2018,509019.0,580035.0,1.1395154208389078,Kraj Vysočina,6795.73,Produkce podnikového odpadu,
-2018,509019.0,1246.0,0.0024478457582133477,Kraj Vysočina,6795.73,Produkce podnikového odpadu,Doprava a skladování
-2018,509019.0,194187.0,0.3814926358348117,Kraj Vysočina,6795.73,Produkce podnikového odpadu,Stavebnictví
-2018,509019.0,13342.0,0.02621120233232944,Kraj Vysočina,6795.73,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2018,509019.0,243895.0,0.47914714381977885,Kraj Vysočina,6795.73,Produkce podnikového odpadu,Zpracovatelský průmysl
-2018,509019.0,1268.0,0.0024910661488078047,Kraj Vysočina,6795.73,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2018,509019.0,43487.0,0.08543296026277998,Kraj Vysočina,6795.73,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2018,1360998.0,547676.0,0.40240764497817044,Středočeský kraj,10928.5,Celková produkce komunálního odpadu,
-2018,1360998.0,1892443.0,1.3904818375927077,Středočeský kraj,10928.5,Produkce podnikového odpadu,
-2018,1360998.0,9114.0,0.006696556497511385,Středočeský kraj,10928.5,Produkce podnikového odpadu,Doprava a skladování
-2018,1360998.0,553699.0,0.40683307396484053,Středočeský kraj,10928.5,Produkce podnikového odpadu,Stavebnictví
-2018,1360998.0,13513.0,0.009928743466191721,Středočeský kraj,10928.5,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2018,1360998.0,637439.0,0.46836145240477944,Středočeský kraj,10928.5,Produkce podnikového odpadu,Zpracovatelský průmysl
-2018,1360998.0,41906.0,0.030790640397708152,Středočeský kraj,10928.5,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2018,1360998.0,290.0,0.00021307893178388213,Středočeský kraj,10928.5,Produkce podnikového odpadu,Těžba a dobývání
-2018,1360998.0,468124.0,0.34395642021516565,Středočeský kraj,10928.5,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2018,550688.0,182670.0,0.33171233075716194,Královéhradecký kraj,4759.09,Celková produkce komunálního odpadu,
-2018,550688.0,642172.0,1.1661267360102272,Královéhradecký kraj,4759.09,Produkce podnikového odpadu,
-2018,550688.0,1009.0,0.0018322534720204545,Královéhradecký kraj,4759.09,Produkce podnikového odpadu,Doprava a skladování
-2018,550688.0,240109.0,0.4360164013016445,Královéhradecký kraj,4759.09,Produkce podnikového odpadu,Stavebnictví
-2018,550688.0,11655.0,0.02116443430762973,Královéhradecký kraj,4759.09,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2018,550688.0,206122.0,0.3742990586321111,Královéhradecký kraj,4759.09,Produkce podnikového odpadu,Zpracovatelský průmysl
-2018,550688.0,710.0,0.0012892962984484863,Královéhradecký kraj,4759.09,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2018,550688.0,133242.0,0.24195551746179325,Královéhradecký kraj,4759.09,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2018,1301135.0,404733.0,0.31106149630899177,Hlavní město Praha,496.21,Celková produkce komunálního odpadu,
-2018,1301135.0,8043425.0,6.181852767007267,Hlavní město Praha,496.21,Produkce podnikového odpadu,
-2018,1301135.0,139032.0,0.1068544001967513,Hlavní město Praha,496.21,Produkce podnikového odpadu,Doprava a skladování
-2018,1301135.0,4210257.0,3.2358340986907583,Hlavní město Praha,496.21,Produkce podnikového odpadu,Stavebnictví
-2018,1301135.0,10895.0,0.00837345855733648,Hlavní město Praha,496.21,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2018,1301135.0,425690.0,0.3271682031457151,Hlavní město Praha,496.21,Produkce podnikového odpadu,Zpracovatelský průmysl
-2018,1301135.0,47950.0,0.03685244036936982,Hlavní město Praha,496.21,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2018,1301135.0,676.0,0.0005195463960311574,Hlavní město Praha,496.21,Produkce podnikového odpadu,Těžba a dobývání
-2018,1301135.0,2381264.0,1.830143682246654,Hlavní město Praha,496.21,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2018,295285.0,96936.0,0.32827945882791204,Karlovarský kraj,3310.34,Celková produkce komunálního odpadu,
-2018,295285.0,208954.0,0.7076349966981053,Karlovarský kraj,3310.34,Produkce podnikového odpadu,
-2018,295285.0,384.0,0.0013004385593579084,Karlovarský kraj,3310.34,Produkce podnikového odpadu,Doprava a skladování
-2018,295285.0,85705.0,0.2902450175254415,Karlovarský kraj,3310.34,Produkce podnikového odpadu,Stavebnictví
-2018,295285.0,590.0,0.0019980696615134533,Karlovarský kraj,3310.34,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2018,295285.0,41851.0,0.1417308701762704,Karlovarský kraj,3310.34,Produkce podnikového odpadu,Zpracovatelský průmysl
-2018,295285.0,3887.0,0.013163553854750496,Karlovarský kraj,3310.34,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2018,295285.0,10983.0,0.03719457473288518,Karlovarský kraj,3310.34,Produkce podnikového odpadu,Těžba a dobývání
-2018,295285.0,34843.0,0.11799786646798856,Karlovarský kraj,3310.34,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2018,1204346.0,433716.0,0.3601257445949918,Moravskoslezský kraj,5426.83,Celková produkce komunálního odpadu,
-2018,1204346.0,2729960.0,2.2667572275741357,Moravskoslezský kraj,5426.83,Produkce podnikového odpadu,
-2018,1204346.0,10519.0,0.008734200968824574,Moravskoslezský kraj,5426.83,Produkce podnikového odpadu,Doprava a skladování
-2018,1204346.0,685523.0,0.5692076861632787,Moravskoslezský kraj,5426.83,Produkce podnikového odpadu,Stavebnictví
-2018,1204346.0,23314.0,0.01935822429766861,Moravskoslezský kraj,5426.83,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2018,1204346.0,1371156.0,1.1385067082051172,Moravskoslezský kraj,5426.83,Produkce podnikového odpadu,Zpracovatelský průmysl
-2018,1204346.0,197561.0,0.16404006821959802,Moravskoslezský kraj,5426.83,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2018,1204346.0,18672.0,0.01550385022244438,Moravskoslezský kraj,5426.83,Produkce podnikového odpadu,Těžba a dobývání
-2018,1204346.0,162089.0,0.13458673836256357,Moravskoslezský kraj,5426.83,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2018,519125.0,178309.0,0.3434798940524922,Pardubický kraj,4519.22,Celková produkce komunálního odpadu,
-2018,519125.0,807410.0,1.55532867806405,Pardubický kraj,4519.22,Produkce podnikového odpadu,
-2018,519125.0,1195.0,0.0023019503973031544,Pardubický kraj,4519.22,Produkce podnikového odpadu,Doprava a skladování
-2018,519125.0,456369.0,0.8791119672525884,Pardubický kraj,4519.22,Produkce podnikového odpadu,Stavebnictví
-2018,519125.0,7255.0,0.013975439441367686,Pardubický kraj,4519.22,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2018,519125.0,185849.0,0.35800433421622924,Pardubický kraj,4519.22,Produkce podnikového odpadu,Zpracovatelský průmysl
-2018,519125.0,7903.0,0.015223693715386467,Pardubický kraj,4519.22,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2018,519125.0,101.0,0.00019455815073440887,Pardubický kraj,4519.22,Produkce podnikového odpadu,Těžba a dobývání
-2018,519125.0,115272.0,0.22205056585600771,Pardubický kraj,4519.22,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2018,582860.0,193089.0,0.3312785231444944,Zlínský kraj,3963.04,Celková produkce komunálního odpadu,
-2018,582860.0,950338.0,1.6304738702261263,Zlínský kraj,3963.04,Produkce podnikového odpadu,
-2018,582860.0,1657.0,0.0028428782211851905,Zlínský kraj,3963.04,Produkce podnikového odpadu,Doprava a skladování
-2018,582860.0,384808.0,0.6602065676148646,Zlínský kraj,3963.04,Produkce podnikového odpadu,Stavebnictví
-2018,582860.0,4754.0,0.00815633256699722,Zlínský kraj,3963.04,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2018,582860.0,239513.0,0.4109271523178808,Zlínský kraj,3963.04,Produkce podnikového odpadu,Zpracovatelský průmysl
-2018,582860.0,67298.0,0.11546168891328965,Zlínský kraj,3963.04,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2018,582860.0,3181.0,0.005457571286415263,Zlínský kraj,3963.04,Produkce podnikového odpadu,Těžba a dobývání
-2018,582860.0,207899.0,0.3566877123151357,Zlínský kraj,3963.04,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2018,640909.0,251400.0,0.39225537478799644,Jihočeský kraj,10058.0,Celková produkce komunálního odpadu,
-2018,640909.0,1083075.0,1.6899044950219142,Jihočeský kraj,10058.0,Produkce podnikového odpadu,
-2018,640909.0,1699.0,0.002650922361832959,Jihočeský kraj,10058.0,Produkce podnikového odpadu,Doprava a skladování
-2018,640909.0,570279.0,0.8897971474889571,Jihočeský kraj,10058.0,Produkce podnikového odpadu,Stavebnictví
-2018,640909.0,8906.0,0.01389588849587071,Jihočeský kraj,10058.0,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2018,640909.0,246048.0,0.38390473530563624,Jihočeský kraj,10058.0,Produkce podnikového odpadu,Zpracovatelský průmysl
-2018,640909.0,68310.0,0.1065829938415594,Jihočeský kraj,10058.0,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2018,640909.0,78.0,0.00012170214492229006,Jihočeský kraj,10058.0,Produkce podnikového odpadu,Těžba a dobývání
-2018,640909.0,131032.0,0.2044471211981732,Jihočeský kraj,10058.0,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2018,1184729.0,385951.0,0.325771547754803,Jihomoravský kraj,7187.83,Celková produkce komunálního odpadu,
-2018,1184729.0,3509716.0,2.9624631455801285,Jihomoravský kraj,7187.83,Produkce podnikového odpadu,
-2018,1184729.0,277662.0,0.23436752202402406,Jihomoravský kraj,7187.83,Produkce podnikového odpadu,Doprava a skladování
-2018,1184729.0,2398573.0,2.0245752404136304,Jihomoravský kraj,7187.83,Produkce podnikového odpadu,Stavebnictví
-2018,1184729.0,28926.0,0.02441571025947706,Jihomoravský kraj,7187.83,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2018,1184729.0,381496.0,0.3220111941211872,Jihomoravský kraj,7187.83,Produkce podnikového odpadu,Zpracovatelský průmysl
-2018,1184729.0,2150.0,0.0018147610128561047,Jihomoravský kraj,7187.83,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2018,1184729.0,10346.0,0.008732798808841516,Jihomoravský kraj,7187.83,Produkce podnikového odpadu,Těžba a dobývání
-2018,1184729.0,258052.0,0.21781521343699697,Jihomoravský kraj,7187.83,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2018,632547.0,228882.0,0.36184188684793384,Olomoucký kraj,5271.54,Celková produkce komunálního odpadu,
-2018,632547.0,857873.0,1.3562201702007914,Olomoucký kraj,5271.54,Produkce podnikového odpadu,
-2018,632547.0,2877.0,0.004548278625936097,Olomoucký kraj,5271.54,Produkce podnikového odpadu,Doprava a skladování
-2018,632547.0,500267.0,0.7908771996389201,Olomoucký kraj,5271.54,Produkce podnikového odpadu,Stavebnictví
-2018,632547.0,5087.0,0.008042090152984679,Olomoucký kraj,5271.54,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2018,632547.0,232887.0,0.3681734321718386,Olomoucký kraj,5271.54,Produkce podnikového odpadu,Zpracovatelský průmysl
-2018,632547.0,2338.0,0.0036961680317826183,Olomoucký kraj,5271.54,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2018,632547.0,168.0,0.0002655929124634217,Olomoucký kraj,5271.54,Produkce podnikového odpadu,Těžba a dobývání
-2018,632547.0,45446.0,0.07184604464174203,Olomoucký kraj,5271.54,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2018,820580.0,299060.0,0.364449535694265,Ústecký kraj,5338.66,Celková produkce komunálního odpadu,
-2018,820580.0,1400215.0,1.7063723220161349,Ústecký kraj,5338.66,Produkce podnikového odpadu,
-2018,820580.0,12284.0,0.014969899339491579,Ústecký kraj,5338.66,Produkce podnikového odpadu,Doprava a skladování
-2018,820580.0,697906.0,0.8505033025421044,Ústecký kraj,5338.66,Produkce podnikového odpadu,Stavebnictví
-2018,820580.0,2079.0,0.002533573813644008,Ústecký kraj,5338.66,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2018,820580.0,409724.0,0.49931024397377466,Ústecký kraj,5338.66,Produkce podnikového odpadu,Zpracovatelský průmysl
-2018,820580.0,7571.0,0.009226400838431353,Ústecký kraj,5338.66,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2018,820580.0,10114.0,0.01232542835555339,Ústecký kraj,5338.66,Produkce podnikového odpadu,Těžba a dobývání
-2018,820580.0,157280.0,0.1916693070754832,Ústecký kraj,5338.66,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2018,441608.0,136045.0,0.30806733573667144,Liberecký kraj,3163.41,Celková produkce komunálního odpadu,
-2018,441608.0,553023.0,1.2522938896034492,Liberecký kraj,3163.41,Produkce podnikového odpadu,
-2018,441608.0,923.0,0.0020900889476639915,Liberecký kraj,3163.41,Produkce podnikového odpadu,Doprava a skladování
-2018,441608.0,258935.0,0.5863458089527364,Liberecký kraj,3163.41,Produkce podnikového odpadu,Stavebnictví
-2018,441608.0,1536.0,0.003478197858734443,Liberecký kraj,3163.41,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2018,441608.0,177785.0,0.40258555098639515,Liberecký kraj,3163.41,Produkce podnikového odpadu,Zpracovatelský průmysl
-2018,441608.0,1925.0,0.0043590695820727885,Liberecký kraj,3163.41,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2018,441608.0,16880.0,0.03822394521838372,Liberecký kraj,3163.41,Produkce podnikového odpadu,Těžba a dobývání
-2018,441608.0,71639.0,0.16222305755330518,Liberecký kraj,3163.41,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2017,579228.0,187941.0,0.324468085106383,Plzeňský kraj,7648.91,Celková produkce komunálního odpadu,
-2017,579228.0,1163261.0,2.0082955243876333,Plzeňský kraj,7648.91,Produkce podnikového odpadu,
-2017,579228.0,5592.0,0.009654229422610785,Plzeňský kraj,7648.91,Produkce podnikového odpadu,Doprava a skladování
-2017,579228.0,534896.0,0.9234636447133081,Plzeňský kraj,7648.91,Produkce podnikového odpadu,Stavebnictví
-2017,579228.0,4632.0,0.007996850980960864,Plzeňský kraj,7648.91,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2017,579228.0,303932.0,0.5247191088828579,Plzeňský kraj,7648.91,Produkce podnikového odpadu,Zpracovatelský průmysl
-2017,579228.0,56081.0,0.09682025040225956,Plzeňský kraj,7648.91,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2017,579228.0,13446.0,0.023213656798359194,Plzeňský kraj,7648.91,Produkce podnikového odpadu,Těžba a dobývání
-2017,579228.0,129019.0,0.22274303037836568,Plzeňský kraj,7648.91,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2017,508664.0,192742.0,0.3789181070411903,Kraj Vysočina,6795.73,Celková produkce komunálního odpadu,
-2017,508664.0,529158.0,1.0402898573518078,Kraj Vysočina,6795.73,Produkce podnikového odpadu,
-2017,508664.0,1342.0,0.0026382838180016672,Kraj Vysočina,6795.73,Produkce podnikového odpadu,Doprava a skladování
-2017,508664.0,148053.0,0.2910624695280185,Kraj Vysočina,6795.73,Produkce podnikového odpadu,Stavebnictví
-2017,508664.0,8782.0,0.01726483494015696,Kraj Vysočina,6795.73,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2017,508664.0,246332.0,0.4842725256751018,Kraj Vysočina,6795.73,Produkce podnikového odpadu,Zpracovatelský průmysl
-2017,508664.0,3150.0,0.006192693015428652,Kraj Vysočina,6795.73,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2017,508664.0,64730.0,0.12725492663133228,Kraj Vysočina,6795.73,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2017,1345764.0,537526.0,0.3994207008063821,Středočeský kraj,10928.5,Celková produkce komunálního odpadu,
-2017,1345764.0,1784337.0,1.3258914638822261,Středočeský kraj,10928.5,Produkce podnikového odpadu,
-2017,1345764.0,5677.0,0.004218421654911262,Středočeský kraj,10928.5,Produkce podnikového odpadu,Doprava a skladování
-2017,1345764.0,416076.0,0.3091745655256048,Středočeský kraj,10928.5,Produkce podnikového odpadu,Stavebnictví
-2017,1345764.0,17862.0,0.013272758076453227,Středočeský kraj,10928.5,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2017,1345764.0,730213.0,0.5426010801299485,Středočeský kraj,10928.5,Produkce podnikového odpadu,Zpracovatelský průmysl
-2017,1345764.0,127139.0,0.09447347380372785,Středočeský kraj,10928.5,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2017,1345764.0,1822.0,0.001353877797295811,Středočeský kraj,10928.5,Produkce podnikového odpadu,Těžba a dobývání
-2017,1345764.0,329152.0,0.24458374573848016,Středočeský kraj,10928.5,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2017,550848.0,177802.0,0.32277869757174393,Královéhradecký kraj,4759.09,Celková produkce komunálního odpadu,
-2017,550848.0,550970.0,1.0002214767050075,Královéhradecký kraj,4759.09,Produkce podnikového odpadu,
-2017,550848.0,1042.0,0.0018916289067038457,Královéhradecký kraj,4759.09,Produkce podnikového odpadu,Doprava a skladování
-2017,550848.0,156807.0,0.28466473509933776,Královéhradecký kraj,4759.09,Produkce podnikového odpadu,Stavebnictví
-2017,550848.0,8720.0,0.015830138259556176,Královéhradecký kraj,4759.09,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2017,550848.0,238054.0,0.43215914372022773,Královéhradecký kraj,4759.09,Produkce podnikového odpadu,Zpracovatelský průmysl
-2017,550848.0,439.0,0.000796953061461601,Královéhradecký kraj,4759.09,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2017,550848.0,0.0,0.0,Královéhradecký kraj,4759.09,Produkce podnikového odpadu,Těžba a dobývání
-2017,550848.0,96465.0,0.17512090449634019,Královéhradecký kraj,4759.09,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2017,1286554.0,401008.0,0.31169154190185566,Hlavní město Praha,496.21,Celková produkce komunálního odpadu,
-2017,1286554.0,5468407.0,4.250429441749044,Hlavní město Praha,496.21,Produkce podnikového odpadu,
-2017,1286554.0,127753.0,0.09929859143106314,Hlavní město Praha,496.21,Produkce podnikového odpadu,Doprava a skladování
-2017,1286554.0,2484266.0,1.9309457667536691,Hlavní město Praha,496.21,Produkce podnikového odpadu,Stavebnictví
-2017,1286554.0,7170.0,0.005573026860901291,Hlavní město Praha,496.21,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2017,1286554.0,406770.0,0.31617017241406115,Hlavní město Praha,496.21,Produkce podnikového odpadu,Zpracovatelský průmysl
-2017,1286554.0,43790.0,0.034036659168600776,Hlavní město Praha,496.21,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2017,1286554.0,544.0,0.0004228349529052026,Hlavní město Praha,496.21,Produkce podnikového odpadu,Těžba a dobývání
-2017,1286554.0,1579989.0,1.228078261775254,Hlavní město Praha,496.21,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2017,296106.0,97171.0,0.32816288761457046,Karlovarský kraj,3310.34,Celková produkce komunálního odpadu,
-2017,296106.0,154961.0,0.5233294833606884,Karlovarský kraj,3310.34,Produkce podnikového odpadu,
-2017,296106.0,400.0,0.0013508675947127042,Karlovarský kraj,3310.34,Produkce podnikového odpadu,Doprava a skladování
-2017,296106.0,40039.0,0.13521846906175491,Karlovarský kraj,3310.34,Produkce podnikového odpadu,Stavebnictví
-2017,296106.0,725.0,0.0024484475154167764,Karlovarský kraj,3310.34,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2017,296106.0,40820.0,0.13785603804043148,Karlovarský kraj,3310.34,Produkce podnikového odpadu,Zpracovatelský průmysl
-2017,296106.0,3798.0,0.012826487811797127,Karlovarský kraj,3310.34,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2017,296106.0,13473.0,0.04550059775891066,Karlovarský kraj,3310.34,Produkce podnikového odpadu,Těžba a dobývání
-2017,296106.0,25141.0,0.08490540549668024,Karlovarský kraj,3310.34,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2017,1207419.0,422055.0,0.34955139847890415,Moravskoslezský kraj,5426.83,Celková produkce komunálního odpadu,
-2017,1207419.0,2717781.0,2.2509013026960814,Moravskoslezský kraj,5426.83,Produkce podnikového odpadu,
-2017,1207419.0,8489.0,0.007030699367825088,Moravskoslezský kraj,5426.83,Produkce podnikového odpadu,Doprava a skladování
-2017,1207419.0,600170.0,0.49706854041554754,Moravskoslezský kraj,5426.83,Produkce podnikového odpadu,Stavebnictví
-2017,1207419.0,14159.0,0.01172666655071686,Moravskoslezský kraj,5426.83,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2017,1207419.0,1365145.0,1.1306307089750949,Moravskoslezský kraj,5426.83,Produkce podnikového odpadu,Zpracovatelský průmysl
-2017,1207419.0,257491.0,0.21325736964550002,Moravskoslezský kraj,5426.83,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2017,1207419.0,25900.0,0.021450714292221673,Moravskoslezský kraj,5426.83,Produkce podnikového odpadu,Těžba a dobývání
-2017,1207419.0,123440.0,0.10223460124447271,Moravskoslezský kraj,5426.83,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2017,517243.0,179962.0,0.34792544316694474,Pardubický kraj,4519.22,Celková produkce komunálního odpadu,
-2017,517243.0,640729.0,1.2387388519515972,Pardubický kraj,4519.22,Produkce podnikového odpadu,
-2017,517243.0,988.0,0.0019101273482676421,Pardubický kraj,4519.22,Produkce podnikového odpadu,Doprava a skladování
-2017,517243.0,300757.0,0.5814617114199709,Pardubický kraj,4519.22,Produkce podnikového odpadu,Stavebnictví
-2017,517243.0,6914.0,0.013367024783322346,Pardubický kraj,4519.22,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2017,517243.0,174912.0,0.33816214042529336,Pardubický kraj,4519.22,Produkce podnikového odpadu,Zpracovatelský průmysl
-2017,517243.0,4925.0,0.009521636832204592,Pardubický kraj,4519.22,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2017,517243.0,125111.0,0.24188050877440584,Pardubický kraj,4519.22,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2017,583039.0,183831.0,0.3152979474786421,Zlínský kraj,3963.04,Celková produkce komunálního odpadu,
-2017,583039.0,880825.0,1.5107479945595406,Zlínský kraj,3963.04,Produkce podnikového odpadu,
-2017,583039.0,16039.0,0.027509308982761015,Zlínský kraj,3963.04,Produkce podnikového odpadu,Doprava a skladování
-2017,583039.0,345673.0,0.592881436747799,Zlínský kraj,3963.04,Produkce podnikového odpadu,Stavebnictví
-2017,583039.0,4255.0,0.007297968060455647,Zlínský kraj,3963.04,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2017,583039.0,227384.0,0.38999792466713207,Zlínský kraj,3963.04,Produkce podnikového odpadu,Zpracovatelský průmysl
-2017,583039.0,67457.0,0.11569894981296278,Zlínský kraj,3963.04,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2017,583039.0,247.0,0.00042364232924384134,Zlínský kraj,3963.04,Produkce podnikového odpadu,Těžba a dobývání
-2017,583039.0,185253.0,0.3177368923862726,Zlínský kraj,3963.04,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2017,639180.0,236597.0,0.3701570762539504,Jihočeský kraj,10058.0,Celková produkce komunálního odpadu,
-2017,639180.0,1400098.0,2.1904596514283927,Jihočeský kraj,10058.0,Produkce podnikového odpadu,
-2017,639180.0,2456.0,0.0038424231046027724,Jihočeský kraj,10058.0,Produkce podnikového odpadu,Doprava a skladování
-2017,639180.0,521591.0,0.816031477830971,Jihočeský kraj,10058.0,Produkce podnikového odpadu,Stavebnictví
-2017,639180.0,8205.0,0.012836759598235239,Jihočeský kraj,10058.0,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2017,639180.0,256023.0,0.4005491410870177,Jihočeský kraj,10058.0,Produkce podnikového odpadu,Zpracovatelský průmysl
-2017,639180.0,66884.0,0.10464032041052598,Jihočeský kraj,10058.0,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2017,639180.0,71.0,0.00011107982102068275,Jihočeský kraj,10058.0,Produkce podnikového odpadu,Těžba a dobývání
-2017,639180.0,483303.0,0.756129728714916,Jihočeský kraj,10058.0,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2017,1180477.0,374228.0,0.31701422391118167,Jihomoravský kraj,7187.83,Celková produkce komunálního odpadu,
-2017,1180477.0,2891882.0,2.4497571744303364,Jihomoravský kraj,7187.83,Produkce podnikového odpadu,
-2017,1180477.0,33274.0,0.028186910884328963,Jihomoravský kraj,7187.83,Produkce podnikového odpadu,Doprava a skladování
-2017,1180477.0,2114467.0,1.7911971177752721,Jihomoravský kraj,7187.83,Produkce podnikového odpadu,Stavebnictví
-2017,1180477.0,23303.0,0.01974032530917587,Jihomoravský kraj,7187.83,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2017,1180477.0,363944.0,0.3083024912810669,Jihomoravský kraj,7187.83,Produkce podnikového odpadu,Zpracovatelský průmysl
-2017,1180477.0,2615.0,0.002215206225957812,Jihomoravský kraj,7187.83,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2017,1180477.0,10518.0,0.008909957584942358,Jihomoravský kraj,7187.83,Produkce podnikového odpadu,Těžba a dobývání
-2017,1180477.0,192612.0,0.16316455127884744,Jihomoravský kraj,7187.83,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2017,633133.0,230885.0,0.3646706142311331,Olomoucký kraj,5271.54,Celková produkce komunálního odpadu,
-2017,633133.0,604586.0,0.9549115272778389,Olomoucký kraj,5271.54,Produkce podnikového odpadu,
-2017,633133.0,2303.0,0.003637466377522574,Olomoucký kraj,5271.54,Produkce podnikového odpadu,Doprava a skladování
-2017,633133.0,244729.0,0.38653647811755193,Olomoucký kraj,5271.54,Produkce podnikového odpadu,Stavebnictví
-2017,633133.0,5124.0,0.008093086286767552,Olomoucký kraj,5271.54,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2017,633133.0,219084.0,0.34603156050940326,Olomoucký kraj,5271.54,Produkce podnikového odpadu,Zpracovatelský průmysl
-2017,633133.0,2491.0,0.003934402408340743,Olomoucký kraj,5271.54,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2017,633133.0,170.0,0.00026850598531430204,Olomoucký kraj,5271.54,Produkce podnikového odpadu,Těžba a dobývání
-2017,633133.0,69461.0,0.10970996615245138,Olomoucký kraj,5271.54,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2017,820937.0,296217.0,0.3608279319850366,Ústecký kraj,5338.66,Celková produkce komunálního odpadu,
-2017,820937.0,1649783.0,2.0096341132145343,Ústecký kraj,5338.66,Produkce podnikového odpadu,
-2017,820937.0,8249.0,0.01004827410629561,Ústecký kraj,5338.66,Produkce podnikového odpadu,Doprava a skladování
-2017,820937.0,916473.0,1.1163743381038984,Ústecký kraj,5338.66,Produkce podnikového odpadu,Stavebnictví
-2017,820937.0,2139.0,0.002605559257287709,Ústecký kraj,5338.66,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2017,820937.0,449502.0,0.5475474975546235,Ústecký kraj,5338.66,Produkce podnikového odpadu,Zpracovatelský průmysl
-2017,820937.0,7482.0,0.009113975859292491,Ústecký kraj,5338.66,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2017,820937.0,9225.0,0.011237159489705056,Ústecký kraj,5338.66,Produkce podnikového odpadu,Těžba a dobývání
-2017,820937.0,148380.0,0.18074468564579255,Ústecký kraj,5338.66,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
-2017,440934.0,124992.0,0.2834709956592143,Liberecký kraj,3163.41,Celková produkce komunálního odpadu,
-2017,440934.0,447062.0,1.0138977715485764,Liberecký kraj,3163.41,Produkce podnikového odpadu,
-2017,440934.0,1954.0,0.004431502220286937,Liberecký kraj,3163.41,Produkce podnikového odpadu,Doprava a skladování
-2017,440934.0,163472.0,0.3707402921979253,Liberecký kraj,3163.41,Produkce podnikového odpadu,Stavebnictví
-2017,440934.0,1458.0,0.003306617316877356,Liberecký kraj,3163.41,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství"
-2017,440934.0,157470.0,0.3571282777014247,Liberecký kraj,3163.41,Produkce podnikového odpadu,Zpracovatelský průmysl
-2017,440934.0,2181.0,0.0049463184966457565,Liberecký kraj,3163.41,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu"
-2017,440934.0,19758.0,0.04480942726122277,Liberecký kraj,3163.41,Produkce podnikového odpadu,Těžba a dobývání
-2017,440934.0,84349.0,0.19129620305986836,Liberecký kraj,3163.41,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady"
+year,population,waste_amount,waste_per_capita,region_name,region_area,region_id,stapro,cznace,cate_id
+2014,573993.0,144478.0,0.25170690234898335,Plzeňský kraj,7648.91,4,Celková produkce komunálního odpadu,,1
+2014,573993.0,1293044.0,2.2527173676334034,Plzeňský kraj,7648.91,4,Produkce podnikového odpadu,,2
+2014,573993.0,4779.0,0.00832588550731455,Plzeňský kraj,7648.91,4,Produkce podnikového odpadu,Doprava a skladování,3
+2014,573993.0,798861.0,1.3917608751326236,Plzeňský kraj,7648.91,4,Produkce podnikového odpadu,Stavebnictví,4
+2014,573993.0,3946.0,0.006874648297104669,Plzeňský kraj,7648.91,4,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2014,573993.0,244843.0,0.426560951091738,Plzeňský kraj,7648.91,4,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2014,573993.0,92108.0,0.1604688558919708,Plzeňský kraj,7648.91,4,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2014,573993.0,13362.0,0.02327902953520339,Plzeňský kraj,7648.91,4,Produkce podnikového odpadu,Těžba a dobývání,8
+2014,573993.0,65521.0,0.1141494756904701,Plzeňský kraj,7648.91,4,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2014,510006.0,167964.0,0.3293373019140951,Kraj Vysočina,6795.73,10,Celková produkce komunálního odpadu,,1
+2014,510006.0,516692.0,1.0131096496903957,Kraj Vysočina,6795.73,10,Produkce podnikového odpadu,,2
+2014,510006.0,720.0,0.001411748097081211,Kraj Vysočina,6795.73,10,Produkce podnikového odpadu,Doprava a skladování,3
+2014,510006.0,230970.0,0.45287702497617677,Kraj Vysočina,6795.73,10,Produkce podnikového odpadu,Stavebnictví,4
+2014,510006.0,9104.0,0.01785077038309353,Kraj Vysočina,6795.73,10,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2014,510006.0,191559.0,0.375601463512194,Kraj Vysočina,6795.73,10,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2014,510006.0,3942.0,0.007729320831519629,Kraj Vysočina,6795.73,10,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2014,510006.0,27.0,5.294055364054541e-05,Kraj Vysočina,6795.73,10,Produkce podnikového odpadu,Těžba a dobývání,8
+2014,510006.0,28995.0,0.056852272326207924,Kraj Vysočina,6795.73,10,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2014,1309139.0,464289.0,0.3546521797914507,Středočeský kraj,10928.5,2,Celková produkce komunálního odpadu,,1
+2014,1309139.0,1759371.0,1.3439145881376997,Středočeský kraj,10928.5,2,Produkce podnikového odpadu,,2
+2014,1309139.0,7427.0,0.005673194366679168,Středočeský kraj,10928.5,2,Produkce podnikového odpadu,Doprava a skladování,3
+2014,1309139.0,313689.0,0.23961473915298528,Středočeský kraj,10928.5,2,Produkce podnikového odpadu,Stavebnictví,4
+2014,1309139.0,11551.0,0.008823356419753747,Středočeský kraj,10928.5,2,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2014,1309139.0,550580.0,0.4205664944669741,Středočeský kraj,10928.5,2,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2014,1309139.0,295630.0,0.2258201764671284,Středočeský kraj,10928.5,2,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2014,1309139.0,9924.0,0.007580554853227961,Středočeský kraj,10928.5,2,Produkce podnikového odpadu,Těžba a dobývání,8
+2014,1309139.0,375388.0,0.2867441883558583,Středočeský kraj,10928.5,2,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2014,551730.0,150331.0,0.2724720424845486,Královéhradecký kraj,4759.09,8,Celková produkce komunálního odpadu,,1
+2014,551730.0,424812.0,0.7699635691370779,Královéhradecký kraj,4759.09,8,Produkce podnikového odpadu,,2
+2014,551730.0,641.0,0.001161800155873344,Královéhradecký kraj,4759.09,8,Produkce podnikového odpadu,Doprava a skladování,3
+2014,551730.0,109860.0,0.19911913435919742,Královéhradecký kraj,4759.09,8,Produkce podnikového odpadu,Stavebnictví,4
+2014,551730.0,8948.0,0.01621807768292462,Královéhradecký kraj,4759.09,8,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2014,551730.0,171316.0,0.31050695086364705,Královéhradecký kraj,4759.09,8,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2014,551730.0,1434.0,0.0025990973845902887,Královéhradecký kraj,4759.09,8,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2014,551730.0,266.0,0.00048211987747630183,Královéhradecký kraj,4759.09,8,Produkce podnikového odpadu,Těžba a dobývání,8
+2014,551730.0,73995.0,0.13411451253330434,Královéhradecký kraj,4759.09,8,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2014,1251075.0,376250.0,0.3007413624283117,Hlavní město Praha,496.21,1,Celková produkce komunálního odpadu,,1
+2014,1251075.0,6284710.0,5.023447834862019,Hlavní město Praha,496.21,1,Produkce podnikového odpadu,,2
+2014,1251075.0,179173.0,0.14321523489798774,Hlavní město Praha,496.21,1,Produkce podnikového odpadu,Doprava a skladování,3
+2014,1251075.0,3709023.0,2.9646687848450335,Hlavní město Praha,496.21,1,Produkce podnikového odpadu,Stavebnictví,4
+2014,1251075.0,10488.0,0.00838319045620766,Hlavní město Praha,496.21,1,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2014,1251075.0,406328.0,0.3247830865455708,Hlavní město Praha,496.21,1,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2014,1251075.0,52124.0,0.041663369502228084,Hlavní město Praha,496.21,1,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2014,1251075.0,271.0,0.00021661371220750155,Hlavní město Praha,496.21,1,Produkce podnikového odpadu,Těžba a dobývání,8
+2014,1251075.0,1257854.0,1.0054185400555522,Hlavní město Praha,496.21,1,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2014,299880.0,92045.0,0.30693944244364413,Karlovarský kraj,3310.34,5,Celková produkce komunálního odpadu,,1
+2014,299880.0,154960.0,0.5167400293450713,Karlovarský kraj,3310.34,5,Produkce podnikového odpadu,,2
+2014,299880.0,189.0,0.0006302521008403362,Karlovarský kraj,3310.34,5,Produkce podnikového odpadu,Doprava a skladování,3
+2014,299880.0,25672.0,0.08560757636387889,Karlovarský kraj,3310.34,5,Produkce podnikového odpadu,Stavebnictví,4
+2014,299880.0,764.0,0.002547685740963052,Karlovarský kraj,3310.34,5,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2014,299880.0,46744.0,0.15587568360677603,Karlovarský kraj,3310.34,5,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2014,299880.0,10530.0,0.0351140456182473,Karlovarský kraj,3310.34,5,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2014,299880.0,13050.0,0.04351740696278512,Karlovarský kraj,3310.34,5,Produkce podnikového odpadu,Těžba a dobývání,8
+2014,299880.0,24107.0,0.08038882219554488,Karlovarský kraj,3310.34,5,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2014,1219722.0,396985.0,0.32547170584772595,Moravskoslezský kraj,5426.83,13,Celková produkce komunálního odpadu,,1
+2014,1219722.0,2615899.0,2.144668211280931,Moravskoslezský kraj,5426.83,13,Produkce podnikového odpadu,,2
+2014,1219722.0,32938.0,0.02700451414338677,Moravskoslezský kraj,5426.83,13,Produkce podnikového odpadu,Doprava a skladování,3
+2014,1219722.0,593808.0,0.48683880425211645,Moravskoslezský kraj,5426.83,13,Produkce podnikového odpadu,Stavebnictví,4
+2014,1219722.0,8721.0,0.007149989915734897,Moravskoslezský kraj,5426.83,13,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2014,1219722.0,1182783.0,0.9697152301917978,Moravskoslezský kraj,5426.83,13,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2014,1219722.0,387535.0,0.31772403875637234,Moravskoslezský kraj,5426.83,13,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2014,1219722.0,29845.0,0.024468690406502465,Moravskoslezský kraj,5426.83,13,Produkce podnikového odpadu,Těžba a dobývání,8
+2014,1219722.0,121733.0,0.09980388973880934,Moravskoslezský kraj,5426.83,13,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2014,516109.0,156313.0,0.3028681925717242,Pardubický kraj,4519.22,9,Celková produkce komunálního odpadu,,1
+2014,516109.0,697884.0,1.3522027323685502,Pardubický kraj,4519.22,9,Produkce podnikového odpadu,,2
+2014,516109.0,1028.0,0.0019918273077973838,Pardubický kraj,4519.22,9,Produkce podnikového odpadu,Doprava a skladování,3
+2014,516109.0,346298.0,0.6709784173498234,Pardubický kraj,4519.22,9,Produkce podnikového odpadu,Stavebnictví,4
+2014,516109.0,4408.0,0.008540831491022246,Pardubický kraj,4519.22,9,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2014,516109.0,159710.0,0.3094501355333854,Pardubický kraj,4519.22,9,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2014,516109.0,6790.0,0.013156135622513849,Pardubický kraj,4519.22,9,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2014,516109.0,45.0,8.719088409618898e-05,Pardubický kraj,4519.22,9,Produkce podnikového odpadu,Těžba a dobývání,8
+2014,516109.0,150923.0,0.29242466223220287,Pardubický kraj,4519.22,9,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2014,585829.0,180322.0,0.30780654423048365,Zlínský kraj,3963.04,14,Celková produkce komunálního odpadu,,1
+2014,585829.0,712867.0,1.216851675147526,Zlínský kraj,3963.04,14,Produkce podnikového odpadu,,2
+2014,585829.0,932.0,0.001590907927057213,Zlínský kraj,3963.04,14,Produkce podnikového odpadu,Doprava a skladování,3
+2014,585829.0,220535.0,0.3764494417312902,Zlínský kraj,3963.04,14,Produkce podnikového odpadu,Stavebnictví,4
+2014,585829.0,4938.0,0.008429080840996264,Zlínský kraj,3963.04,14,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2014,585829.0,192918.0,0.32930769900431694,Zlínský kraj,3963.04,14,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2014,585829.0,57019.0,0.09733044967046697,Zlínský kraj,3963.04,14,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2014,585829.0,211.0,0.00036017336116853213,Zlínský kraj,3963.04,14,Produkce podnikového odpadu,Těžba a dobývání,8
+2014,585829.0,202987.0,0.34649530835789966,Zlínský kraj,3963.04,14,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2014,636911.0,207289.0,0.325459915121579,Jihočeský kraj,10058.0,3,Celková produkce komunálního odpadu,,1
+2014,636911.0,1124384.0,1.7653706718835127,Jihočeský kraj,10058.0,3,Produkce podnikového odpadu,,2
+2014,636911.0,1561.0,0.0024508918828533345,Jihočeský kraj,10058.0,3,Produkce podnikového odpadu,Doprava a skladování,3
+2014,636911.0,447994.0,0.7033855593638672,Jihočeský kraj,10058.0,3,Produkce podnikového odpadu,Stavebnictví,4
+2014,636911.0,52194.0,0.0819486553066284,Jihočeský kraj,10058.0,3,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2014,636911.0,207663.0,0.3260471243234926,Jihočeský kraj,10058.0,3,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2014,636911.0,87892.0,0.1379973026058586,Jihočeský kraj,10058.0,3,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2014,636911.0,175479.0,0.2755157313973224,Jihočeský kraj,10058.0,3,Produkce podnikového odpadu,Těžba a dobývání,8
+2014,636911.0,88776.0,0.1393852516285635,Jihočeský kraj,10058.0,3,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2014,1170678.0,344785.0,0.29451736515079296,Jihomoravský kraj,7187.83,11,Celková produkce komunálního odpadu,,1
+2014,1170678.0,2225041.0,1.9006430461664094,Jihomoravský kraj,7187.83,11,Produkce podnikového odpadu,,2
+2014,1170678.0,6554.0,0.005598465162922683,Jihomoravský kraj,7187.83,11,Produkce podnikového odpadu,Doprava a skladování,3
+2014,1170678.0,1507863.0,1.2880254006652556,Jihomoravský kraj,7187.83,11,Produkce podnikového odpadu,Stavebnictví,4
+2014,1170678.0,6430.0,0.005492543637106019,Jihomoravský kraj,7187.83,11,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2014,1170678.0,347935.0,0.29720811358887755,Jihomoravský kraj,7187.83,11,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2014,1170678.0,1652.0,0.0014111480697510332,Jihomoravský kraj,7187.83,11,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2014,1170678.0,20786.0,0.0177555228679449,Jihomoravský kraj,7187.83,11,Produkce podnikového odpadu,Těžba a dobývání,8
+2014,1170678.0,202720.0,0.17316461059317764,Jihomoravský kraj,7187.83,11,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2014,636109.0,198534.0,0.31210688734163483,Olomoucký kraj,5271.54,12,Celková produkce komunálního odpadu,,1
+2014,636109.0,647551.0,1.017987483277237,Olomoucký kraj,5271.54,12,Produkce podnikového odpadu,,2
+2014,636109.0,1777.0,0.002793546389062252,Olomoucký kraj,5271.54,12,Produkce podnikového odpadu,Doprava a skladování,3
+2014,636109.0,335882.0,0.5280258572037182,Olomoucký kraj,5271.54,12,Produkce podnikového odpadu,Stavebnictví,4
+2014,636109.0,8278.0,0.013013492970544356,Olomoucký kraj,5271.54,12,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2014,636109.0,189478.0,0.29787033354346504,Olomoucký kraj,5271.54,12,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2014,636109.0,3021.0,0.004749186067167734,Olomoucký kraj,5271.54,12,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2014,636109.0,297.0,0.0004669011128595885,Olomoucký kraj,5271.54,12,Produkce podnikového odpadu,Těžba a dobývání,8
+2014,636109.0,60328.0,0.09483909204240154,Olomoucký kraj,5271.54,12,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2014,824789.0,261880.0,0.31751150900412106,Ústecký kraj,5338.66,6,Celková produkce komunálního odpadu,,1
+2014,824789.0,1332152.0,1.6151427819721165,Ústecký kraj,5338.66,6,Produkce podnikového odpadu,,2
+2014,824789.0,9493.0,0.011509610336704296,Ústecký kraj,5338.66,6,Produkce podnikového odpadu,Doprava a skladování,3
+2014,824789.0,657580.0,0.7972705746560635,Ústecký kraj,5338.66,6,Produkce podnikového odpadu,Stavebnictví,4
+2014,824789.0,3846.0,0.004663010782151557,Ústecký kraj,5338.66,6,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2014,824789.0,366080.0,0.44384685052783196,Ústecký kraj,5338.66,6,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2014,824789.0,10349.0,0.012547451530027679,Ústecký kraj,5338.66,6,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2014,824789.0,56779.0,0.06884063681741634,Ústecký kraj,5338.66,6,Produkce podnikového odpadu,Těžba a dobývání,8
+2014,824789.0,131864.0,0.1598760410238255,Ústecký kraj,5338.66,6,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2014,438813.0,119118.0,0.27145503893458034,Liberecký kraj,3163.41,7,Celková produkce komunálního odpadu,,1
+2014,438813.0,446299.0,1.0170596586700942,Liberecký kraj,3163.41,7,Produkce podnikového odpadu,,2
+2014,438813.0,953.0,0.002171767928479785,Liberecký kraj,3163.41,7,Produkce podnikového odpadu,Doprava a skladování,3
+2014,438813.0,111908.0,0.2550243497799746,Liberecký kraj,3163.41,7,Produkce podnikového odpadu,Stavebnictví,4
+2014,438813.0,1696.0,0.0038649720951749377,Liberecký kraj,3163.41,7,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2014,438813.0,136396.0,0.310829442154175,Liberecký kraj,3163.41,7,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2014,438813.0,2176.0,0.004958832122111241,Liberecký kraj,3163.41,7,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2014,438813.0,14737.0,0.033583781702000624,Liberecký kraj,3163.41,7,Produkce podnikového odpadu,Těžba a dobývání,8
+2014,438813.0,158863.0,0.36202892803996234,Liberecký kraj,3163.41,7,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2015,575665.0,162766.0,0.28274430441315695,Plzeňský kraj,7648.91,4,Celková produkce komunálního odpadu,,1
+2015,575665.0,1158043.0,2.0116612960662885,Plzeňský kraj,7648.91,4,Produkce podnikového odpadu,,2
+2015,575665.0,4714.0,0.008188790355501898,Plzeňský kraj,7648.91,4,Produkce podnikového odpadu,Doprava a skladování,3
+2015,575665.0,446832.0,0.7762014365994111,Plzeňský kraj,7648.91,4,Produkce podnikového odpadu,Stavebnictví,4
+2015,575665.0,4070.0,0.00707008416353261,Plzeňský kraj,7648.91,4,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2015,575665.0,247901.0,0.4306341361729478,Plzeňský kraj,7648.91,4,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2015,575665.0,272473.0,0.4733186836093909,Plzeňský kraj,7648.91,4,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2015,575665.0,10623.0,0.018453440803244944,Plzeňský kraj,7648.91,4,Produkce podnikového odpadu,Těžba a dobývání,8
+2015,575665.0,105051.0,0.18248634188286592,Plzeňský kraj,7648.91,4,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2015,509507.0,170922.0,0.33546545974834496,Kraj Vysočina,6795.73,10,Celková produkce komunálního odpadu,,1
+2015,509507.0,683072.0,1.3406528271446712,Kraj Vysočina,6795.73,10,Produkce podnikového odpadu,,2
+2015,509507.0,905.0,0.0017762268231839799,Kraj Vysočina,6795.73,10,Produkce podnikového odpadu,Doprava a skladování,3
+2015,509507.0,366963.0,0.7202315179183014,Kraj Vysočina,6795.73,10,Produkce podnikového odpadu,Stavebnictví,4
+2015,509507.0,8445.0,0.016574845880429512,Kraj Vysočina,6795.73,10,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2015,509507.0,211297.0,0.4147087282412214,Kraj Vysočina,6795.73,10,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2015,509507.0,3119.0,0.006121603824873849,Kraj Vysočina,6795.73,10,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2015,509507.0,36658.0,0.07194798108760037,Kraj Vysočina,6795.73,10,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2015,1320721.0,494366.0,0.3743152414476638,Středočeský kraj,10928.5,2,Celková produkce komunálního odpadu,,1
+2015,1320721.0,1875646.0,1.420168226294577,Středočeský kraj,10928.5,2,Produkce podnikového odpadu,,2
+2015,1320721.0,5945.0,0.004501329198218246,Středočeský kraj,10928.5,2,Produkce podnikového odpadu,Doprava a skladování,3
+2015,1320721.0,420902.0,0.31869107858510615,Středočeský kraj,10928.5,2,Produkce podnikového odpadu,Stavebnictví,4
+2015,1320721.0,11295.0,0.00855214689552146,Středočeský kraj,10928.5,2,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2015,1320721.0,555473.0,0.42058315117273065,Středočeský kraj,10928.5,2,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2015,1320721.0,282870.0,0.21417846767031037,Středočeský kraj,10928.5,2,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2015,1320721.0,5991.0,0.0045361586587931895,Středočeský kraj,10928.5,2,Produkce podnikového odpadu,Těžba a dobývání,8
+2015,1320721.0,427677.0,0.3238208523980462,Středočeský kraj,10928.5,2,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2015,551270.0,162861.0,0.2954287372793731,Královéhradecký kraj,4759.09,8,Celková produkce komunálního odpadu,,1
+2015,551270.0,590596.0,1.0713370943457834,Královéhradecký kraj,4759.09,8,Produkce podnikového odpadu,,2
+2015,551270.0,755.0,0.001369564823044969,Královéhradecký kraj,4759.09,8,Produkce podnikového odpadu,Doprava a skladování,3
+2015,551270.0,267611.0,0.4854445190197181,Královéhradecký kraj,4759.09,8,Produkce podnikového odpadu,Stavebnictví,4
+2015,551270.0,8752.0,0.015876067988463003,Královéhradecký kraj,4759.09,8,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2015,551270.0,185287.0,0.33610934750666643,Královéhradecký kraj,4759.09,8,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2015,551270.0,872.0,0.0015818020207883615,Královéhradecký kraj,4759.09,8,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2015,551270.0,0.0,0.0,Královéhradecký kraj,4759.09,8,Produkce podnikového odpadu,Těžba a dobývání,8
+2015,551270.0,89755.0,0.16281495455947176,Královéhradecký kraj,4759.09,8,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2015,1262507.0,380337.0,0.3012553593762252,Hlavní město Praha,496.21,1,Celková produkce komunálního odpadu,,1
+2015,1262507.0,6197019.0,4.9085026855296645,Hlavní město Praha,496.21,1,Produkce podnikového odpadu,,2
+2015,1262507.0,137348.0,0.10878989185802534,Hlavní město Praha,496.21,1,Produkce podnikového odpadu,Doprava a skladování,3
+2015,1262507.0,3350342.0,2.6537215239202636,Hlavní město Praha,496.21,1,Produkce podnikového odpadu,Stavebnictví,4
+2015,1262507.0,20436.0,0.01618684094424823,Hlavní město Praha,496.21,1,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2015,1262507.0,381481.0,0.3021614929659796,Hlavní město Praha,496.21,1,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2015,1262507.0,47373.0,0.037522960268735146,Hlavní město Praha,496.21,1,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2015,1262507.0,77432.0,0.06133193716945728,Hlavní město Praha,496.21,1,Produkce podnikového odpadu,Těžba a dobývání,8
+2015,1262507.0,1217573.0,0.9644089102080227,Hlavní město Praha,496.21,1,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2015,298506.0,88744.0,0.297293856739898,Karlovarský kraj,3310.34,5,Celková produkce komunálního odpadu,,1
+2015,298506.0,187703.0,0.6288081311598427,Karlovarský kraj,3310.34,5,Produkce podnikového odpadu,,2
+2015,298506.0,303.0,0.0010150549737693714,Karlovarský kraj,3310.34,5,Produkce podnikového odpadu,Doprava a skladování,3
+2015,298506.0,66011.0,0.22113793357587452,Karlovarský kraj,3310.34,5,Produkce podnikového odpadu,Stavebnictví,4
+2015,298506.0,580.0,0.0019430095207466516,Karlovarský kraj,3310.34,5,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2015,298506.0,43862.0,0.146938419998258,Karlovarský kraj,3310.34,5,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2015,298506.0,3111.0,0.01042190106731523,Karlovarský kraj,3310.34,5,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2015,298506.0,21307.0,0.0713787997561188,Karlovarský kraj,3310.34,5,Produkce podnikového odpadu,Těžba a dobývání,8
+2015,298506.0,22652.0,0.07588457183440199,Karlovarský kraj,3310.34,5,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2015,1215209.0,380300.0,0.3129502826262808,Moravskoslezský kraj,5426.83,13,Celková produkce komunálního odpadu,,1
+2015,1215209.0,2776323.0,2.2846465093658788,Moravskoslezský kraj,5426.83,13,Produkce podnikového odpadu,,2
+2015,1215209.0,34240.0,0.028176223184653834,Moravskoslezský kraj,5426.83,13,Produkce podnikového odpadu,Doprava a skladování,3
+2015,1215209.0,663125.0,0.5456880256811791,Moravskoslezský kraj,5426.83,13,Produkce podnikového odpadu,Stavebnictví,4
+2015,1215209.0,5293.0,0.004355629360875372,Moravskoslezský kraj,5426.83,13,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2015,1215209.0,1232862.0,1.014526719272158,Moravskoslezský kraj,5426.83,13,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2015,1215209.0,369259.0,0.30386460271443017,Moravskoslezský kraj,5426.83,13,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2015,1215209.0,25021.0,0.020589873840631528,Moravskoslezský kraj,5426.83,13,Produkce podnikového odpadu,Těžba a dobývání,8
+2015,1215209.0,117597.0,0.09677100811465353,Moravskoslezský kraj,5426.83,13,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2015,516247.0,162432.0,0.3146400850755549,Pardubický kraj,4519.22,9,Celková produkce komunálního odpadu,,1
+2015,516247.0,723734.0,1.4019141999856657,Pardubický kraj,4519.22,9,Produkce podnikového odpadu,,2
+2015,516247.0,780.0,0.001510904663852768,Pardubický kraj,4519.22,9,Produkce podnikového odpadu,Doprava a skladování,3
+2015,516247.0,352089.0,0.6820165540913555,Pardubický kraj,4519.22,9,Produkce podnikového odpadu,Stavebnictví,4
+2015,516247.0,4847.0,0.009388916545762009,Pardubický kraj,4519.22,9,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2015,516247.0,166248.0,0.3220318955848654,Pardubický kraj,4519.22,9,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2015,516247.0,8026.0,0.015546821579592715,Pardubický kraj,4519.22,9,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2015,516247.0,289.0,0.0005598095485300641,Pardubický kraj,4519.22,9,Produkce podnikového odpadu,Těžba a dobývání,8
+2015,516247.0,166692.0,0.32289194900890467,Pardubický kraj,4519.22,9,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2015,584828.0,174800.0,0.29889129795427033,Zlínský kraj,3963.04,14,Celková produkce komunálního odpadu,,1
+2015,584828.0,994746.0,1.7009206125561704,Zlínský kraj,3963.04,14,Produkce podnikového odpadu,,2
+2015,584828.0,15260.0,0.026093141915229778,Zlínský kraj,3963.04,14,Produkce podnikového odpadu,Doprava a skladování,3
+2015,584828.0,465334.0,0.7956766775872565,Zlínský kraj,3963.04,14,Produkce podnikového odpadu,Stavebnictví,4
+2015,584828.0,4297.0,0.007347459423967389,Zlínský kraj,3963.04,14,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2015,584828.0,198548.0,0.3394981088456777,Zlínský kraj,3963.04,14,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2015,584828.0,60094.0,0.10275499805070892,Zlínský kraj,3963.04,14,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2015,584828.0,541.0,0.0009250583077417634,Zlínský kraj,3963.04,14,Produkce podnikového odpadu,Těžba a dobývání,8
+2015,584828.0,218306.0,0.37328240097943327,Zlínský kraj,3963.04,14,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2015,637292.0,220537.0,0.3460533005278585,Jihočeský kraj,10058.0,3,Celková produkce komunálního odpadu,,1
+2015,637292.0,1542155.0,2.4198562040634433,Jihočeský kraj,10058.0,3,Produkce podnikového odpadu,,2
+2015,637292.0,1704.0,0.002673813573683649,Jihočeský kraj,10058.0,3,Produkce podnikového odpadu,Doprava a skladování,3
+2015,637292.0,446977.0,0.701369231058918,Jihočeský kraj,10058.0,3,Produkce podnikového odpadu,Stavebnictví,4
+2015,637292.0,10126.0,0.01588910577882666,Jihočeský kraj,10058.0,3,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2015,637292.0,201175.0,0.3156716230550517,Jihočeský kraj,10058.0,3,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2015,637292.0,102630.0,0.1610407787952775,Jihočeský kraj,10058.0,3,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2015,637292.0,726319.0,1.1396957752490224,Jihočeský kraj,10058.0,3,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2015,1173563.0,348218.0,0.2967186252463651,Jihomoravský kraj,7187.83,11,Celková produkce komunálního odpadu,,1
+2015,1173563.0,3635845.0,3.098125111306338,Jihomoravský kraj,7187.83,11,Produkce podnikového odpadu,,2
+2015,1173563.0,8193.0,0.006981303943631488,Jihomoravský kraj,7187.83,11,Produkce podnikového odpadu,Doprava a skladování,3
+2015,1173563.0,2911286.0,2.480724085541211,Jihomoravský kraj,7187.83,11,Produkce podnikového odpadu,Stavebnictví,4
+2015,1173563.0,11290.0,0.009620276031197302,Jihomoravský kraj,7187.83,11,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2015,1173563.0,366948.0,0.31267856945046835,Jihomoravský kraj,7187.83,11,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2015,1173563.0,1729.0,0.0014732911654508536,Jihomoravský kraj,7187.83,11,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2015,1173563.0,17399.0,0.014825791201665356,Jihomoravský kraj,7187.83,11,Produkce podnikového odpadu,Těžba a dobývání,8
+2015,1173563.0,193160.0,0.16459278283313294,Jihomoravský kraj,7187.83,11,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2015,635094.0,209861.0,0.3304408481264191,Olomoucký kraj,5271.54,12,Celková produkce komunálního odpadu,,1
+2015,635094.0,990369.0,1.5594053793611655,Olomoucký kraj,5271.54,12,Produkce podnikového odpadu,,2
+2015,635094.0,1090.0,0.0017162813693720929,Olomoucký kraj,5271.54,12,Produkce podnikového odpadu,Doprava a skladování,3
+2015,635094.0,601999.0,0.9478896037436978,Olomoucký kraj,5271.54,12,Produkce podnikového odpadu,Stavebnictví,4
+2015,635094.0,8643.0,0.013609009060076145,Olomoucký kraj,5271.54,12,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2015,635094.0,262928.0,0.4139985576938217,Olomoucký kraj,5271.54,12,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2015,635094.0,3101.0,0.004882741767360422,Olomoucký kraj,5271.54,12,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2015,635094.0,297.0,0.00046764730890230425,Olomoucký kraj,5271.54,12,Produkce podnikového odpadu,Těžba a dobývání,8
+2015,635094.0,65962.0,0.10386179053809358,Olomoucký kraj,5271.54,12,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2015,823381.0,264375.0,0.32108464975509515,Ústecký kraj,5338.66,6,Celková produkce komunálního odpadu,,1
+2015,823381.0,1446743.0,1.7570760073404657,Ústecký kraj,5338.66,6,Produkce podnikového odpadu,,2
+2015,823381.0,9787.0,0.011886356376938502,Ústecký kraj,5338.66,6,Produkce podnikového odpadu,Doprava a skladování,3
+2015,823381.0,839270.0,1.0192972633568178,Ústecký kraj,5338.66,6,Produkce podnikového odpadu,Stavebnictví,4
+2015,823381.0,5222.0,0.006342142944760688,Ústecký kraj,5338.66,6,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2015,823381.0,362519.0,0.4402809877808694,Ústecký kraj,5338.66,6,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2015,823381.0,9461.0,0.011490427882110469,Ústecký kraj,5338.66,6,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2015,823381.0,11295.0,0.01371782929166449,Ústecký kraj,5338.66,6,Produkce podnikového odpadu,Těžba a dobývání,8
+2015,823381.0,106918.0,0.12985240125774095,Ústecký kraj,5338.66,6,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2015,439152.0,116816.0,0.26600357051772505,Liberecký kraj,3163.41,7,Celková produkce komunálního odpadu,,1
+2015,439152.0,445377.0,1.0141750464531643,Liberecký kraj,3163.41,7,Produkce podnikového odpadu,,2
+2015,439152.0,6827.0,0.01554587022261085,Liberecký kraj,3163.41,7,Produkce podnikového odpadu,Doprava a skladování,3
+2015,439152.0,109592.0,0.24955368528436622,Liberecký kraj,3163.41,7,Produkce podnikového odpadu,Stavebnictví,4
+2015,439152.0,1258.0,0.0028646117972820346,Liberecký kraj,3163.41,7,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2015,439152.0,146264.0,0.33306007942580246,Liberecký kraj,3163.41,7,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2015,439152.0,2068.0,0.004709075673115459,Liberecký kraj,3163.41,7,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2015,439152.0,21016.0,0.047855867672241044,Liberecký kraj,3163.41,7,Produkce podnikového odpadu,Těžba a dobývání,8
+2015,439152.0,141458.0,0.3221162604291908,Liberecký kraj,3163.41,7,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2016,577638.0,190830.0,0.33036261464792827,Plzeňský kraj,7648.91,4,Celková produkce komunálního odpadu,,1
+2016,577638.0,1782794.0,3.0863516596899787,Plzeňský kraj,7648.91,4,Produkce podnikového odpadu,,2
+2016,577638.0,3795.0,0.006569858631184236,Plzeňský kraj,7648.91,4,Produkce podnikového odpadu,Doprava a skladování,3
+2016,577638.0,1246772.0,2.1583967813751865,Plzeňský kraj,7648.91,4,Produkce podnikového odpadu,Stavebnictví,4
+2016,577638.0,4753.0,0.008228336778397544,Plzeňský kraj,7648.91,4,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2016,577638.0,285495.0,0.49424553093806156,Plzeňský kraj,7648.91,4,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2016,577638.0,34674.0,0.060027214276069094,Plzeňský kraj,7648.91,4,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2016,577638.0,11304.0,0.019569349661898976,Plzeňský kraj,7648.91,4,Produkce podnikového odpadu,Těžba a dobývání,8
+2016,577638.0,111513.0,0.19304997247411007,Plzeňský kraj,7648.91,4,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2016,509187.0,186700.0,0.36666293522811855,Kraj Vysočina,6795.73,10,Celková produkce komunálního odpadu,,1
+2016,509187.0,481678.0,0.9459746615683433,Kraj Vysočina,6795.73,10,Produkce podnikového odpadu,,2
+2016,509187.0,1109.0,0.002177981763085075,Kraj Vysočina,6795.73,10,Produkce podnikového odpadu,Doprava a skladování,3
+2016,509187.0,154964.0,0.3043361279844144,Kraj Vysočina,6795.73,10,Produkce podnikového odpadu,Stavebnictví,4
+2016,509187.0,7545.0,0.014817738866074742,Kraj Vysočina,6795.73,10,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2016,509187.0,225182.0,0.44223831323266305,Kraj Vysočina,6795.73,10,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2016,509187.0,3296.0,0.006473063923470159,Kraj Vysočina,6795.73,10,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2016,509187.0,40294.0,0.07913399203043282,Kraj Vysočina,6795.73,10,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2016,1333249.0,529175.0,0.3969063543269112,Středočeský kraj,10928.5,2,Celková produkce komunálního odpadu,,1
+2016,1333249.0,1818642.0,1.3640677772869134,Středočeský kraj,10928.5,2,Produkce podnikového odpadu,,2
+2016,1333249.0,7948.0,0.005961377057098862,Středočeský kraj,10928.5,2,Produkce podnikového odpadu,Doprava a skladování,3
+2016,1333249.0,437314.0,0.32800624639508447,Středočeský kraj,10928.5,2,Produkce podnikového odpadu,Stavebnictví,4
+2016,1333249.0,13538.0,0.01015414224949728,Středočeský kraj,10928.5,2,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2016,1333249.0,577152.0,0.432891380379809,Středočeský kraj,10928.5,2,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2016,1333249.0,272224.0,0.2041809144428385,Středočeský kraj,10928.5,2,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2016,1333249.0,2277.0,0.0017078580220198927,Středočeský kraj,10928.5,2,Produkce podnikového odpadu,Těžba a dobývání,8
+2016,1333249.0,330413.0,0.2478254249581286,Středočeský kraj,10928.5,2,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2016,551177.0,167767.0,0.30437953688198166,Královéhradecký kraj,4759.09,8,Celková produkce komunálního odpadu,,1
+2016,551177.0,495272.0,0.8985716022257823,Královéhradecký kraj,4759.09,8,Produkce podnikového odpadu,,2
+2016,551177.0,794.0,0.0014405535789773522,Královéhradecký kraj,4759.09,8,Produkce podnikového odpadu,Doprava a skladování,3
+2016,551177.0,146770.0,0.2662846962046675,Královéhradecký kraj,4759.09,8,Produkce podnikového odpadu,Stavebnictví,4
+2016,551177.0,9478.0,0.017195927986835446,Královéhradecký kraj,4759.09,8,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2016,551177.0,216318.0,0.39246557820808925,Královéhradecký kraj,4759.09,8,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2016,551177.0,596.0,0.001081322333841942,Královéhradecký kraj,4759.09,8,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2016,551177.0,0.0,0.0,Královéhradecký kraj,4759.09,8,Produkce podnikového odpadu,Těžba a dobývání,8
+2016,551177.0,83493.0,0.15148128459641821,Královéhradecký kraj,4759.09,8,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2016,1272732.0,393515.0,0.30918920872579614,Hlavní město Praha,496.21,1,Celková produkce komunálního odpadu,,1
+2016,1272732.0,5950042.0,4.6750156356562105,Hlavní město Praha,496.21,1,Produkce podnikového odpadu,,2
+2016,1272732.0,194541.0,0.15285307511714957,Hlavní město Praha,496.21,1,Produkce podnikového odpadu,Doprava a skladování,3
+2016,1272732.0,2991147.0,2.350178199338117,Hlavní město Praha,496.21,1,Produkce podnikového odpadu,Stavebnictví,4
+2016,1272732.0,26068.0,0.020481923924282566,Hlavní město Praha,496.21,1,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2016,1272732.0,385110.0,0.30258530468315403,Hlavní město Praha,496.21,1,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2016,1272732.0,59470.0,0.04672625501676708,Hlavní město Praha,496.21,1,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2016,1272732.0,523.0,0.0004109270451281181,Hlavní město Praha,496.21,1,Produkce podnikového odpadu,Těžba a dobývání,8
+2016,1272732.0,1489373.0,1.1702172963357564,Hlavní město Praha,496.21,1,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2016,297317.0,100816.0,0.3390858914895549,Karlovarský kraj,3310.34,5,Celková produkce komunálního odpadu,,1
+2016,297317.0,176078.0,0.5922231153953524,Karlovarský kraj,3310.34,5,Produkce podnikového odpadu,,2
+2016,297317.0,416.0,0.0013991799997981951,Karlovarský kraj,3310.34,5,Produkce podnikového odpadu,Doprava a skladování,3
+2016,297317.0,31635.0,0.10640158484042285,Karlovarský kraj,3310.34,5,Produkce podnikového odpadu,Stavebnictví,4
+2016,297317.0,1121.0,0.0037703864898408095,Karlovarský kraj,3310.34,5,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2016,297317.0,38764.0,0.1303793594042722,Karlovarský kraj,3310.34,5,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2016,297317.0,4934.0,0.016595082016837247,Karlovarský kraj,3310.34,5,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2016,297317.0,47550.0,0.15993031007308697,Karlovarský kraj,3310.34,5,Produkce podnikového odpadu,Těžba a dobývání,8
+2016,297317.0,18362.0,0.061758997971861684,Karlovarský kraj,3310.34,5,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2016,1211437.0,413620.0,0.3414292282636241,Moravskoslezský kraj,5426.83,13,Celková produkce komunálního odpadu,,1
+2016,1211437.0,2601796.0,2.1476940195817034,Moravskoslezský kraj,5426.83,13,Produkce podnikového odpadu,,2
+2016,1211437.0,6235.0,0.005146780228769634,Moravskoslezský kraj,5426.83,13,Produkce podnikového odpadu,Doprava a skladování,3
+2016,1211437.0,571656.0,0.4718825659113928,Moravskoslezský kraj,5426.83,13,Produkce podnikového odpadu,Stavebnictví,4
+2016,1211437.0,12061.0,0.00995594488198726,Moravskoslezský kraj,5426.83,13,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2016,1211437.0,1230439.0,1.0156855040749126,Moravskoslezský kraj,5426.83,13,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2016,1211437.0,300232.0,0.24783129457000241,Moravskoslezský kraj,5426.83,13,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2016,1211437.0,31624.0,0.02610453535759598,Moravskoslezský kraj,5426.83,13,Produkce podnikového odpadu,Těžba a dobývání,8
+2016,1211437.0,112587.0,0.0929367354637509,Moravskoslezský kraj,5426.83,13,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2016,516553.0,171452.0,0.3319156020776184,Pardubický kraj,4519.22,9,Celková produkce komunálního odpadu,,1
+2016,516553.0,798419.0,1.5456671435457736,Pardubický kraj,4519.22,9,Produkce podnikového odpadu,,2
+2016,516553.0,1330.0,0.0025747599955861255,Pardubický kraj,4519.22,9,Produkce podnikového odpadu,Doprava a skladování,3
+2016,516553.0,421230.0,0.8154632728877772,Pardubický kraj,4519.22,9,Produkce podnikového odpadu,Stavebnictví,4
+2016,516553.0,4211.0,0.00815211604617532,Pardubický kraj,4519.22,9,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2016,516553.0,170302.0,0.3296893058408334,Pardubický kraj,4519.22,9,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2016,516553.0,9496.0,0.018383399186530713,Pardubický kraj,4519.22,9,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2016,516553.0,161376.0,0.31240937522383955,Pardubický kraj,4519.22,9,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2016,584155.0,183297.0,0.3137814449931953,Zlínský kraj,3963.04,14,Celková produkce komunálního odpadu,,1
+2016,584155.0,849067.0,1.4534960755278992,Zlínský kraj,3963.04,14,Produkce podnikového odpadu,,2
+2016,584155.0,1316.0,0.002252826732630894,Zlínský kraj,3963.04,14,Produkce podnikového odpadu,Doprava a skladování,3
+2016,584155.0,388192.0,0.6645359536424408,Zlínský kraj,3963.04,14,Produkce podnikového odpadu,Stavebnictví,4
+2016,584155.0,2538.0,0.004344737270073867,Zlínský kraj,3963.04,14,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2016,584155.0,201677.0,0.34524569677568456,Zlínský kraj,3963.04,14,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2016,584155.0,69952.0,0.11974903921048352,Zlínský kraj,3963.04,14,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2016,584155.0,247.0,0.00042283298097251583,Zlínský kraj,3963.04,14,Produkce podnikového odpadu,Těžba a dobývání,8
+2016,584155.0,150364.0,0.2574042848216655,Zlínský kraj,3963.04,14,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2016,638307.0,237458.0,0.3720122135586794,Jihočeský kraj,10058.0,3,Celková produkce komunálního odpadu,,1
+2016,638307.0,1548826.0,2.4264593682977,Jihočeský kraj,10058.0,3,Produkce podnikového odpadu,,2
+2016,638307.0,2615.0,0.004096774749454416,Jihočeský kraj,10058.0,3,Produkce podnikového odpadu,Doprava a skladování,3
+2016,638307.0,547496.0,0.8577314677733442,Jihočeský kraj,10058.0,3,Produkce podnikového odpadu,Stavebnictví,4
+2016,638307.0,10122.0,0.015857573236702716,Jihočeský kraj,10058.0,3,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2016,638307.0,259463.0,0.40648622058037903,Jihočeský kraj,10058.0,3,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2016,638307.0,118786.0,0.18609540550236797,Jihočeský kraj,10058.0,3,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2016,638307.0,59.0,9.243201155556809e-05,Jihočeský kraj,10058.0,3,Produkce podnikového odpadu,Těžba a dobývání,8
+2016,638307.0,560134.0,0.8775307179773996,Jihočeský kraj,10058.0,3,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2016,1176972.0,364094.0,0.30934805585859304,Jihomoravský kraj,7187.83,11,Celková produkce komunálního odpadu,,1
+2016,1176972.0,2811180.0,2.3884850276812024,Jihomoravský kraj,7187.83,11,Produkce podnikového odpadu,,2
+2016,1176972.0,11494.0,0.009765737842531513,Jihomoravský kraj,7187.83,11,Produkce podnikového odpadu,Doprava a skladování,3
+2016,1176972.0,2087721.0,1.7738068535190301,Jihomoravský kraj,7187.83,11,Produkce podnikového odpadu,Stavebnictví,4
+2016,1176972.0,11243.0,0.009552478733563755,Jihomoravský kraj,7187.83,11,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2016,1176972.0,345367.0,0.29343688719867594,Jihomoravský kraj,7187.83,11,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2016,1176972.0,2848.0,0.002419768694582369,Jihomoravský kraj,7187.83,11,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2016,1176972.0,4924.0,0.004183616942459124,Jihomoravský kraj,7187.83,11,Produkce podnikového odpadu,Těžba a dobývání,8
+2016,1176972.0,218454.0,0.18560679438423344,Jihomoravský kraj,7187.83,11,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2016,634081.0,222118.0,0.3502990942797529,Olomoucký kraj,5271.54,12,Celková produkce komunálního odpadu,,1
+2016,634081.0,599504.0,0.9454691119904239,Olomoucký kraj,5271.54,12,Produkce podnikového odpadu,,2
+2016,634081.0,2676.0,0.004220281005108181,Olomoucký kraj,5271.54,12,Produkce podnikového odpadu,Doprava a skladování,3
+2016,634081.0,250403.0,0.3949069598363616,Olomoucký kraj,5271.54,12,Produkce podnikového odpadu,Stavebnictví,4
+2016,634081.0,7084.0,0.011172074230263956,Olomoucký kraj,5271.54,12,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2016,634081.0,190404.0,0.30028340227825784,Olomoucký kraj,5271.54,12,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2016,634081.0,3178.0,0.005011977964960313,Olomoucký kraj,5271.54,12,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2016,634081.0,547.0,0.0008626658108348933,Olomoucký kraj,5271.54,12,Produkce podnikového odpadu,Těžba a dobývání,8
+2016,634081.0,78523.0,0.12383749079376294,Olomoucký kraj,5271.54,12,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2016,822300.0,285872.0,0.34764927641979815,Ústecký kraj,5338.66,6,Celková produkce komunálního odpadu,,1
+2016,822300.0,1459487.0,1.7748838623373464,Ústecký kraj,5338.66,6,Produkce podnikového odpadu,,2
+2016,822300.0,13797.0,0.016778547975191536,Ústecký kraj,5338.66,6,Produkce podnikového odpadu,Doprava a skladování,3
+2016,822300.0,786124.0,0.956006323726134,Ústecký kraj,5338.66,6,Produkce podnikového odpadu,Stavebnictví,4
+2016,822300.0,3557.0,0.004325671895901739,Ústecký kraj,5338.66,6,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2016,822300.0,400768.0,0.4873744375532044,Ústecký kraj,5338.66,6,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2016,822300.0,7707.0,0.009372491791317038,Ústecký kraj,5338.66,6,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2016,822300.0,7908.0,0.009616928128420285,Ústecký kraj,5338.66,6,Produkce podnikového odpadu,Těžba a dobývání,8
+2016,822300.0,134369.0,0.16340629940411042,Ústecký kraj,5338.66,6,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2016,440179.0,132899.0,0.30192035512825466,Liberecký kraj,3163.41,7,Celková produkce komunálního odpadu,,1
+2016,440179.0,429031.0,0.9746739394655356,Liberecký kraj,3163.41,7,Produkce podnikového odpadu,,2
+2016,440179.0,4730.0,0.01074562848295807,Liberecký kraj,3163.41,7,Produkce podnikového odpadu,Doprava a skladování,3
+2016,440179.0,80561.0,0.18301872647263953,Liberecký kraj,3163.41,7,Produkce podnikového odpadu,Stavebnictví,4
+2016,440179.0,1255.0,0.0028511128427298896,Liberecký kraj,3163.41,7,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2016,440179.0,144206.0,0.32760763234956686,Liberecký kraj,3163.41,7,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2016,440179.0,1854.0,0.004211922876829653,Liberecký kraj,3163.41,7,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2016,440179.0,36842.0,0.08369776840785226,Liberecký kraj,3163.41,7,Produkce podnikového odpadu,Těžba a dobývání,8
+2016,440179.0,142845.0,0.3245157083822718,Liberecký kraj,3163.41,7,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2018,582601.0,196569.0,0.3373990089272075,Plzeňský kraj,7648.91,4,Celková produkce komunálního odpadu,,1
+2018,582601.0,930665.0,1.5974311750237298,Plzeňský kraj,7648.91,4,Produkce podnikového odpadu,,2
+2018,582601.0,3084.0,0.005293502757461797,Plzeňský kraj,7648.91,4,Produkce podnikového odpadu,Doprava a skladování,3
+2018,582601.0,364688.0,0.6259652832727716,Plzeňský kraj,7648.91,4,Produkce podnikového odpadu,Stavebnictví,4
+2018,582601.0,6347.0,0.01089424837925098,Plzeňský kraj,7648.91,4,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2018,582601.0,289705.0,0.49726141905008747,Plzeňský kraj,7648.91,4,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2018,582601.0,55131.0,0.09462908577225236,Plzeňský kraj,7648.91,4,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2018,582601.0,11442.0,0.019639513148793086,Plzeňský kraj,7648.91,4,Produkce podnikového odpadu,Těžba a dobývání,8
+2018,582601.0,131897.0,0.22639336355413053,Plzeňský kraj,7648.91,4,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2018,509019.0,197182.0,0.38737650264528434,Kraj Vysočina,6795.73,10,Celková produkce komunálního odpadu,,1
+2018,509019.0,580035.0,1.1395154208389078,Kraj Vysočina,6795.73,10,Produkce podnikového odpadu,,2
+2018,509019.0,1246.0,0.0024478457582133477,Kraj Vysočina,6795.73,10,Produkce podnikového odpadu,Doprava a skladování,3
+2018,509019.0,194187.0,0.3814926358348117,Kraj Vysočina,6795.73,10,Produkce podnikového odpadu,Stavebnictví,4
+2018,509019.0,13342.0,0.02621120233232944,Kraj Vysočina,6795.73,10,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2018,509019.0,243895.0,0.47914714381977885,Kraj Vysočina,6795.73,10,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2018,509019.0,1268.0,0.0024910661488078047,Kraj Vysočina,6795.73,10,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2018,509019.0,43487.0,0.08543296026277998,Kraj Vysočina,6795.73,10,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2018,1360998.0,547676.0,0.40240764497817044,Středočeský kraj,10928.5,2,Celková produkce komunálního odpadu,,1
+2018,1360998.0,1892443.0,1.3904818375927077,Středočeský kraj,10928.5,2,Produkce podnikového odpadu,,2
+2018,1360998.0,9114.0,0.006696556497511385,Středočeský kraj,10928.5,2,Produkce podnikového odpadu,Doprava a skladování,3
+2018,1360998.0,553699.0,0.40683307396484053,Středočeský kraj,10928.5,2,Produkce podnikového odpadu,Stavebnictví,4
+2018,1360998.0,13513.0,0.009928743466191721,Středočeský kraj,10928.5,2,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2018,1360998.0,637439.0,0.46836145240477944,Středočeský kraj,10928.5,2,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2018,1360998.0,41906.0,0.030790640397708152,Středočeský kraj,10928.5,2,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2018,1360998.0,290.0,0.00021307893178388213,Středočeský kraj,10928.5,2,Produkce podnikového odpadu,Těžba a dobývání,8
+2018,1360998.0,468124.0,0.34395642021516565,Středočeský kraj,10928.5,2,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2018,550688.0,182670.0,0.33171233075716194,Královéhradecký kraj,4759.09,8,Celková produkce komunálního odpadu,,1
+2018,550688.0,642172.0,1.1661267360102272,Královéhradecký kraj,4759.09,8,Produkce podnikového odpadu,,2
+2018,550688.0,1009.0,0.0018322534720204545,Královéhradecký kraj,4759.09,8,Produkce podnikového odpadu,Doprava a skladování,3
+2018,550688.0,240109.0,0.4360164013016445,Královéhradecký kraj,4759.09,8,Produkce podnikového odpadu,Stavebnictví,4
+2018,550688.0,11655.0,0.02116443430762973,Královéhradecký kraj,4759.09,8,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2018,550688.0,206122.0,0.3742990586321111,Královéhradecký kraj,4759.09,8,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2018,550688.0,710.0,0.0012892962984484863,Královéhradecký kraj,4759.09,8,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2018,550688.0,133242.0,0.24195551746179325,Královéhradecký kraj,4759.09,8,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2018,1301135.0,404733.0,0.31106149630899177,Hlavní město Praha,496.21,1,Celková produkce komunálního odpadu,,1
+2018,1301135.0,8043425.0,6.181852767007267,Hlavní město Praha,496.21,1,Produkce podnikového odpadu,,2
+2018,1301135.0,139032.0,0.1068544001967513,Hlavní město Praha,496.21,1,Produkce podnikového odpadu,Doprava a skladování,3
+2018,1301135.0,4210257.0,3.2358340986907583,Hlavní město Praha,496.21,1,Produkce podnikového odpadu,Stavebnictví,4
+2018,1301135.0,10895.0,0.00837345855733648,Hlavní město Praha,496.21,1,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2018,1301135.0,425690.0,0.3271682031457151,Hlavní město Praha,496.21,1,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2018,1301135.0,47950.0,0.03685244036936982,Hlavní město Praha,496.21,1,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2018,1301135.0,676.0,0.0005195463960311574,Hlavní město Praha,496.21,1,Produkce podnikového odpadu,Těžba a dobývání,8
+2018,1301135.0,2381264.0,1.830143682246654,Hlavní město Praha,496.21,1,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2018,295285.0,96936.0,0.32827945882791204,Karlovarský kraj,3310.34,5,Celková produkce komunálního odpadu,,1
+2018,295285.0,208954.0,0.7076349966981053,Karlovarský kraj,3310.34,5,Produkce podnikového odpadu,,2
+2018,295285.0,384.0,0.0013004385593579084,Karlovarský kraj,3310.34,5,Produkce podnikového odpadu,Doprava a skladování,3
+2018,295285.0,85705.0,0.2902450175254415,Karlovarský kraj,3310.34,5,Produkce podnikového odpadu,Stavebnictví,4
+2018,295285.0,590.0,0.0019980696615134533,Karlovarský kraj,3310.34,5,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2018,295285.0,41851.0,0.1417308701762704,Karlovarský kraj,3310.34,5,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2018,295285.0,3887.0,0.013163553854750496,Karlovarský kraj,3310.34,5,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2018,295285.0,10983.0,0.03719457473288518,Karlovarský kraj,3310.34,5,Produkce podnikového odpadu,Těžba a dobývání,8
+2018,295285.0,34843.0,0.11799786646798856,Karlovarský kraj,3310.34,5,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2018,1204346.0,433716.0,0.3601257445949918,Moravskoslezský kraj,5426.83,13,Celková produkce komunálního odpadu,,1
+2018,1204346.0,2729960.0,2.2667572275741357,Moravskoslezský kraj,5426.83,13,Produkce podnikového odpadu,,2
+2018,1204346.0,10519.0,0.008734200968824574,Moravskoslezský kraj,5426.83,13,Produkce podnikového odpadu,Doprava a skladování,3
+2018,1204346.0,685523.0,0.5692076861632787,Moravskoslezský kraj,5426.83,13,Produkce podnikového odpadu,Stavebnictví,4
+2018,1204346.0,23314.0,0.01935822429766861,Moravskoslezský kraj,5426.83,13,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2018,1204346.0,1371156.0,1.1385067082051172,Moravskoslezský kraj,5426.83,13,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2018,1204346.0,197561.0,0.16404006821959802,Moravskoslezský kraj,5426.83,13,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2018,1204346.0,18672.0,0.01550385022244438,Moravskoslezský kraj,5426.83,13,Produkce podnikového odpadu,Těžba a dobývání,8
+2018,1204346.0,162089.0,0.13458673836256357,Moravskoslezský kraj,5426.83,13,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2018,519125.0,178309.0,0.3434798940524922,Pardubický kraj,4519.22,9,Celková produkce komunálního odpadu,,1
+2018,519125.0,807410.0,1.55532867806405,Pardubický kraj,4519.22,9,Produkce podnikového odpadu,,2
+2018,519125.0,1195.0,0.0023019503973031544,Pardubický kraj,4519.22,9,Produkce podnikového odpadu,Doprava a skladování,3
+2018,519125.0,456369.0,0.8791119672525884,Pardubický kraj,4519.22,9,Produkce podnikového odpadu,Stavebnictví,4
+2018,519125.0,7255.0,0.013975439441367686,Pardubický kraj,4519.22,9,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2018,519125.0,185849.0,0.35800433421622924,Pardubický kraj,4519.22,9,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2018,519125.0,7903.0,0.015223693715386467,Pardubický kraj,4519.22,9,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2018,519125.0,101.0,0.00019455815073440887,Pardubický kraj,4519.22,9,Produkce podnikového odpadu,Těžba a dobývání,8
+2018,519125.0,115272.0,0.22205056585600771,Pardubický kraj,4519.22,9,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2018,582860.0,193089.0,0.3312785231444944,Zlínský kraj,3963.04,14,Celková produkce komunálního odpadu,,1
+2018,582860.0,950338.0,1.6304738702261263,Zlínský kraj,3963.04,14,Produkce podnikového odpadu,,2
+2018,582860.0,1657.0,0.0028428782211851905,Zlínský kraj,3963.04,14,Produkce podnikového odpadu,Doprava a skladování,3
+2018,582860.0,384808.0,0.6602065676148646,Zlínský kraj,3963.04,14,Produkce podnikového odpadu,Stavebnictví,4
+2018,582860.0,4754.0,0.00815633256699722,Zlínský kraj,3963.04,14,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2018,582860.0,239513.0,0.4109271523178808,Zlínský kraj,3963.04,14,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2018,582860.0,67298.0,0.11546168891328965,Zlínský kraj,3963.04,14,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2018,582860.0,3181.0,0.005457571286415263,Zlínský kraj,3963.04,14,Produkce podnikového odpadu,Těžba a dobývání,8
+2018,582860.0,207899.0,0.3566877123151357,Zlínský kraj,3963.04,14,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2018,640909.0,251400.0,0.39225537478799644,Jihočeský kraj,10058.0,3,Celková produkce komunálního odpadu,,1
+2018,640909.0,1083075.0,1.6899044950219142,Jihočeský kraj,10058.0,3,Produkce podnikového odpadu,,2
+2018,640909.0,1699.0,0.002650922361832959,Jihočeský kraj,10058.0,3,Produkce podnikového odpadu,Doprava a skladování,3
+2018,640909.0,570279.0,0.8897971474889571,Jihočeský kraj,10058.0,3,Produkce podnikového odpadu,Stavebnictví,4
+2018,640909.0,8906.0,0.01389588849587071,Jihočeský kraj,10058.0,3,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2018,640909.0,246048.0,0.38390473530563624,Jihočeský kraj,10058.0,3,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2018,640909.0,68310.0,0.1065829938415594,Jihočeský kraj,10058.0,3,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2018,640909.0,78.0,0.00012170214492229006,Jihočeský kraj,10058.0,3,Produkce podnikového odpadu,Těžba a dobývání,8
+2018,640909.0,131032.0,0.2044471211981732,Jihočeský kraj,10058.0,3,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2018,1184729.0,385951.0,0.325771547754803,Jihomoravský kraj,7187.83,11,Celková produkce komunálního odpadu,,1
+2018,1184729.0,3509716.0,2.9624631455801285,Jihomoravský kraj,7187.83,11,Produkce podnikového odpadu,,2
+2018,1184729.0,277662.0,0.23436752202402406,Jihomoravský kraj,7187.83,11,Produkce podnikového odpadu,Doprava a skladování,3
+2018,1184729.0,2398573.0,2.0245752404136304,Jihomoravský kraj,7187.83,11,Produkce podnikového odpadu,Stavebnictví,4
+2018,1184729.0,28926.0,0.02441571025947706,Jihomoravský kraj,7187.83,11,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2018,1184729.0,381496.0,0.3220111941211872,Jihomoravský kraj,7187.83,11,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2018,1184729.0,2150.0,0.0018147610128561047,Jihomoravský kraj,7187.83,11,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2018,1184729.0,10346.0,0.008732798808841516,Jihomoravský kraj,7187.83,11,Produkce podnikového odpadu,Těžba a dobývání,8
+2018,1184729.0,258052.0,0.21781521343699697,Jihomoravský kraj,7187.83,11,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2018,632547.0,228882.0,0.36184188684793384,Olomoucký kraj,5271.54,12,Celková produkce komunálního odpadu,,1
+2018,632547.0,857873.0,1.3562201702007914,Olomoucký kraj,5271.54,12,Produkce podnikového odpadu,,2
+2018,632547.0,2877.0,0.004548278625936097,Olomoucký kraj,5271.54,12,Produkce podnikového odpadu,Doprava a skladování,3
+2018,632547.0,500267.0,0.7908771996389201,Olomoucký kraj,5271.54,12,Produkce podnikového odpadu,Stavebnictví,4
+2018,632547.0,5087.0,0.008042090152984679,Olomoucký kraj,5271.54,12,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2018,632547.0,232887.0,0.3681734321718386,Olomoucký kraj,5271.54,12,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2018,632547.0,2338.0,0.0036961680317826183,Olomoucký kraj,5271.54,12,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2018,632547.0,168.0,0.0002655929124634217,Olomoucký kraj,5271.54,12,Produkce podnikového odpadu,Těžba a dobývání,8
+2018,632547.0,45446.0,0.07184604464174203,Olomoucký kraj,5271.54,12,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2018,820580.0,299060.0,0.364449535694265,Ústecký kraj,5338.66,6,Celková produkce komunálního odpadu,,1
+2018,820580.0,1400215.0,1.7063723220161349,Ústecký kraj,5338.66,6,Produkce podnikového odpadu,,2
+2018,820580.0,12284.0,0.014969899339491579,Ústecký kraj,5338.66,6,Produkce podnikového odpadu,Doprava a skladování,3
+2018,820580.0,697906.0,0.8505033025421044,Ústecký kraj,5338.66,6,Produkce podnikového odpadu,Stavebnictví,4
+2018,820580.0,2079.0,0.002533573813644008,Ústecký kraj,5338.66,6,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2018,820580.0,409724.0,0.49931024397377466,Ústecký kraj,5338.66,6,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2018,820580.0,7571.0,0.009226400838431353,Ústecký kraj,5338.66,6,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2018,820580.0,10114.0,0.01232542835555339,Ústecký kraj,5338.66,6,Produkce podnikového odpadu,Těžba a dobývání,8
+2018,820580.0,157280.0,0.1916693070754832,Ústecký kraj,5338.66,6,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2018,441608.0,136045.0,0.30806733573667144,Liberecký kraj,3163.41,7,Celková produkce komunálního odpadu,,1
+2018,441608.0,553023.0,1.2522938896034492,Liberecký kraj,3163.41,7,Produkce podnikového odpadu,,2
+2018,441608.0,923.0,0.0020900889476639915,Liberecký kraj,3163.41,7,Produkce podnikového odpadu,Doprava a skladování,3
+2018,441608.0,258935.0,0.5863458089527364,Liberecký kraj,3163.41,7,Produkce podnikového odpadu,Stavebnictví,4
+2018,441608.0,1536.0,0.003478197858734443,Liberecký kraj,3163.41,7,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2018,441608.0,177785.0,0.40258555098639515,Liberecký kraj,3163.41,7,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2018,441608.0,1925.0,0.0043590695820727885,Liberecký kraj,3163.41,7,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2018,441608.0,16880.0,0.03822394521838372,Liberecký kraj,3163.41,7,Produkce podnikového odpadu,Těžba a dobývání,8
+2018,441608.0,71639.0,0.16222305755330518,Liberecký kraj,3163.41,7,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2017,579228.0,187941.0,0.324468085106383,Plzeňský kraj,7648.91,4,Celková produkce komunálního odpadu,,1
+2017,579228.0,1163261.0,2.0082955243876333,Plzeňský kraj,7648.91,4,Produkce podnikového odpadu,,2
+2017,579228.0,5592.0,0.009654229422610785,Plzeňský kraj,7648.91,4,Produkce podnikového odpadu,Doprava a skladování,3
+2017,579228.0,534896.0,0.9234636447133081,Plzeňský kraj,7648.91,4,Produkce podnikového odpadu,Stavebnictví,4
+2017,579228.0,4632.0,0.007996850980960864,Plzeňský kraj,7648.91,4,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2017,579228.0,303932.0,0.5247191088828579,Plzeňský kraj,7648.91,4,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2017,579228.0,56081.0,0.09682025040225956,Plzeňský kraj,7648.91,4,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2017,579228.0,13446.0,0.023213656798359194,Plzeňský kraj,7648.91,4,Produkce podnikového odpadu,Těžba a dobývání,8
+2017,579228.0,129019.0,0.22274303037836568,Plzeňský kraj,7648.91,4,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2017,508664.0,192742.0,0.3789181070411903,Kraj Vysočina,6795.73,10,Celková produkce komunálního odpadu,,1
+2017,508664.0,529158.0,1.0402898573518078,Kraj Vysočina,6795.73,10,Produkce podnikového odpadu,,2
+2017,508664.0,1342.0,0.0026382838180016672,Kraj Vysočina,6795.73,10,Produkce podnikového odpadu,Doprava a skladování,3
+2017,508664.0,148053.0,0.2910624695280185,Kraj Vysočina,6795.73,10,Produkce podnikového odpadu,Stavebnictví,4
+2017,508664.0,8782.0,0.01726483494015696,Kraj Vysočina,6795.73,10,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2017,508664.0,246332.0,0.4842725256751018,Kraj Vysočina,6795.73,10,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2017,508664.0,3150.0,0.006192693015428652,Kraj Vysočina,6795.73,10,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2017,508664.0,64730.0,0.12725492663133228,Kraj Vysočina,6795.73,10,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2017,1345764.0,537526.0,0.3994207008063821,Středočeský kraj,10928.5,2,Celková produkce komunálního odpadu,,1
+2017,1345764.0,1784337.0,1.3258914638822261,Středočeský kraj,10928.5,2,Produkce podnikového odpadu,,2
+2017,1345764.0,5677.0,0.004218421654911262,Středočeský kraj,10928.5,2,Produkce podnikového odpadu,Doprava a skladování,3
+2017,1345764.0,416076.0,0.3091745655256048,Středočeský kraj,10928.5,2,Produkce podnikového odpadu,Stavebnictví,4
+2017,1345764.0,17862.0,0.013272758076453227,Středočeský kraj,10928.5,2,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2017,1345764.0,730213.0,0.5426010801299485,Středočeský kraj,10928.5,2,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2017,1345764.0,127139.0,0.09447347380372785,Středočeský kraj,10928.5,2,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2017,1345764.0,1822.0,0.001353877797295811,Středočeský kraj,10928.5,2,Produkce podnikového odpadu,Těžba a dobývání,8
+2017,1345764.0,329152.0,0.24458374573848016,Středočeský kraj,10928.5,2,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2017,550848.0,177802.0,0.32277869757174393,Královéhradecký kraj,4759.09,8,Celková produkce komunálního odpadu,,1
+2017,550848.0,550970.0,1.0002214767050075,Královéhradecký kraj,4759.09,8,Produkce podnikového odpadu,,2
+2017,550848.0,1042.0,0.0018916289067038457,Královéhradecký kraj,4759.09,8,Produkce podnikového odpadu,Doprava a skladování,3
+2017,550848.0,156807.0,0.28466473509933776,Královéhradecký kraj,4759.09,8,Produkce podnikového odpadu,Stavebnictví,4
+2017,550848.0,8720.0,0.015830138259556176,Královéhradecký kraj,4759.09,8,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2017,550848.0,238054.0,0.43215914372022773,Královéhradecký kraj,4759.09,8,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2017,550848.0,439.0,0.000796953061461601,Královéhradecký kraj,4759.09,8,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2017,550848.0,0.0,0.0,Královéhradecký kraj,4759.09,8,Produkce podnikového odpadu,Těžba a dobývání,8
+2017,550848.0,96465.0,0.17512090449634019,Královéhradecký kraj,4759.09,8,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2017,1286554.0,401008.0,0.31169154190185566,Hlavní město Praha,496.21,1,Celková produkce komunálního odpadu,,1
+2017,1286554.0,5468407.0,4.250429441749044,Hlavní město Praha,496.21,1,Produkce podnikového odpadu,,2
+2017,1286554.0,127753.0,0.09929859143106314,Hlavní město Praha,496.21,1,Produkce podnikového odpadu,Doprava a skladování,3
+2017,1286554.0,2484266.0,1.9309457667536691,Hlavní město Praha,496.21,1,Produkce podnikového odpadu,Stavebnictví,4
+2017,1286554.0,7170.0,0.005573026860901291,Hlavní město Praha,496.21,1,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2017,1286554.0,406770.0,0.31617017241406115,Hlavní město Praha,496.21,1,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2017,1286554.0,43790.0,0.034036659168600776,Hlavní město Praha,496.21,1,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2017,1286554.0,544.0,0.0004228349529052026,Hlavní město Praha,496.21,1,Produkce podnikového odpadu,Těžba a dobývání,8
+2017,1286554.0,1579989.0,1.228078261775254,Hlavní město Praha,496.21,1,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2017,296106.0,97171.0,0.32816288761457046,Karlovarský kraj,3310.34,5,Celková produkce komunálního odpadu,,1
+2017,296106.0,154961.0,0.5233294833606884,Karlovarský kraj,3310.34,5,Produkce podnikového odpadu,,2
+2017,296106.0,400.0,0.0013508675947127042,Karlovarský kraj,3310.34,5,Produkce podnikového odpadu,Doprava a skladování,3
+2017,296106.0,40039.0,0.13521846906175491,Karlovarský kraj,3310.34,5,Produkce podnikového odpadu,Stavebnictví,4
+2017,296106.0,725.0,0.0024484475154167764,Karlovarský kraj,3310.34,5,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2017,296106.0,40820.0,0.13785603804043148,Karlovarský kraj,3310.34,5,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2017,296106.0,3798.0,0.012826487811797127,Karlovarský kraj,3310.34,5,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2017,296106.0,13473.0,0.04550059775891066,Karlovarský kraj,3310.34,5,Produkce podnikového odpadu,Těžba a dobývání,8
+2017,296106.0,25141.0,0.08490540549668024,Karlovarský kraj,3310.34,5,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2017,1207419.0,422055.0,0.34955139847890415,Moravskoslezský kraj,5426.83,13,Celková produkce komunálního odpadu,,1
+2017,1207419.0,2717781.0,2.2509013026960814,Moravskoslezský kraj,5426.83,13,Produkce podnikového odpadu,,2
+2017,1207419.0,8489.0,0.007030699367825088,Moravskoslezský kraj,5426.83,13,Produkce podnikového odpadu,Doprava a skladování,3
+2017,1207419.0,600170.0,0.49706854041554754,Moravskoslezský kraj,5426.83,13,Produkce podnikového odpadu,Stavebnictví,4
+2017,1207419.0,14159.0,0.01172666655071686,Moravskoslezský kraj,5426.83,13,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2017,1207419.0,1365145.0,1.1306307089750949,Moravskoslezský kraj,5426.83,13,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2017,1207419.0,257491.0,0.21325736964550002,Moravskoslezský kraj,5426.83,13,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2017,1207419.0,25900.0,0.021450714292221673,Moravskoslezský kraj,5426.83,13,Produkce podnikového odpadu,Těžba a dobývání,8
+2017,1207419.0,123440.0,0.10223460124447271,Moravskoslezský kraj,5426.83,13,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2017,517243.0,179962.0,0.34792544316694474,Pardubický kraj,4519.22,9,Celková produkce komunálního odpadu,,1
+2017,517243.0,640729.0,1.2387388519515972,Pardubický kraj,4519.22,9,Produkce podnikového odpadu,,2
+2017,517243.0,988.0,0.0019101273482676421,Pardubický kraj,4519.22,9,Produkce podnikového odpadu,Doprava a skladování,3
+2017,517243.0,300757.0,0.5814617114199709,Pardubický kraj,4519.22,9,Produkce podnikového odpadu,Stavebnictví,4
+2017,517243.0,6914.0,0.013367024783322346,Pardubický kraj,4519.22,9,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2017,517243.0,174912.0,0.33816214042529336,Pardubický kraj,4519.22,9,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2017,517243.0,4925.0,0.009521636832204592,Pardubický kraj,4519.22,9,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2017,517243.0,125111.0,0.24188050877440584,Pardubický kraj,4519.22,9,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2017,583039.0,183831.0,0.3152979474786421,Zlínský kraj,3963.04,14,Celková produkce komunálního odpadu,,1
+2017,583039.0,880825.0,1.5107479945595406,Zlínský kraj,3963.04,14,Produkce podnikového odpadu,,2
+2017,583039.0,16039.0,0.027509308982761015,Zlínský kraj,3963.04,14,Produkce podnikového odpadu,Doprava a skladování,3
+2017,583039.0,345673.0,0.592881436747799,Zlínský kraj,3963.04,14,Produkce podnikového odpadu,Stavebnictví,4
+2017,583039.0,4255.0,0.007297968060455647,Zlínský kraj,3963.04,14,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2017,583039.0,227384.0,0.38999792466713207,Zlínský kraj,3963.04,14,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2017,583039.0,67457.0,0.11569894981296278,Zlínský kraj,3963.04,14,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2017,583039.0,247.0,0.00042364232924384134,Zlínský kraj,3963.04,14,Produkce podnikového odpadu,Těžba a dobývání,8
+2017,583039.0,185253.0,0.3177368923862726,Zlínský kraj,3963.04,14,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2017,639180.0,236597.0,0.3701570762539504,Jihočeský kraj,10058.0,3,Celková produkce komunálního odpadu,,1
+2017,639180.0,1400098.0,2.1904596514283927,Jihočeský kraj,10058.0,3,Produkce podnikového odpadu,,2
+2017,639180.0,2456.0,0.0038424231046027724,Jihočeský kraj,10058.0,3,Produkce podnikového odpadu,Doprava a skladování,3
+2017,639180.0,521591.0,0.816031477830971,Jihočeský kraj,10058.0,3,Produkce podnikového odpadu,Stavebnictví,4
+2017,639180.0,8205.0,0.012836759598235239,Jihočeský kraj,10058.0,3,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2017,639180.0,256023.0,0.4005491410870177,Jihočeský kraj,10058.0,3,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2017,639180.0,66884.0,0.10464032041052598,Jihočeský kraj,10058.0,3,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2017,639180.0,71.0,0.00011107982102068275,Jihočeský kraj,10058.0,3,Produkce podnikového odpadu,Těžba a dobývání,8
+2017,639180.0,483303.0,0.756129728714916,Jihočeský kraj,10058.0,3,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2017,1180477.0,374228.0,0.31701422391118167,Jihomoravský kraj,7187.83,11,Celková produkce komunálního odpadu,,1
+2017,1180477.0,2891882.0,2.4497571744303364,Jihomoravský kraj,7187.83,11,Produkce podnikového odpadu,,2
+2017,1180477.0,33274.0,0.028186910884328963,Jihomoravský kraj,7187.83,11,Produkce podnikového odpadu,Doprava a skladování,3
+2017,1180477.0,2114467.0,1.7911971177752721,Jihomoravský kraj,7187.83,11,Produkce podnikového odpadu,Stavebnictví,4
+2017,1180477.0,23303.0,0.01974032530917587,Jihomoravský kraj,7187.83,11,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2017,1180477.0,363944.0,0.3083024912810669,Jihomoravský kraj,7187.83,11,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2017,1180477.0,2615.0,0.002215206225957812,Jihomoravský kraj,7187.83,11,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2017,1180477.0,10518.0,0.008909957584942358,Jihomoravský kraj,7187.83,11,Produkce podnikového odpadu,Těžba a dobývání,8
+2017,1180477.0,192612.0,0.16316455127884744,Jihomoravský kraj,7187.83,11,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2017,633133.0,230885.0,0.3646706142311331,Olomoucký kraj,5271.54,12,Celková produkce komunálního odpadu,,1
+2017,633133.0,604586.0,0.9549115272778389,Olomoucký kraj,5271.54,12,Produkce podnikového odpadu,,2
+2017,633133.0,2303.0,0.003637466377522574,Olomoucký kraj,5271.54,12,Produkce podnikového odpadu,Doprava a skladování,3
+2017,633133.0,244729.0,0.38653647811755193,Olomoucký kraj,5271.54,12,Produkce podnikového odpadu,Stavebnictví,4
+2017,633133.0,5124.0,0.008093086286767552,Olomoucký kraj,5271.54,12,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2017,633133.0,219084.0,0.34603156050940326,Olomoucký kraj,5271.54,12,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2017,633133.0,2491.0,0.003934402408340743,Olomoucký kraj,5271.54,12,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2017,633133.0,170.0,0.00026850598531430204,Olomoucký kraj,5271.54,12,Produkce podnikového odpadu,Těžba a dobývání,8
+2017,633133.0,69461.0,0.10970996615245138,Olomoucký kraj,5271.54,12,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2017,820937.0,296217.0,0.3608279319850366,Ústecký kraj,5338.66,6,Celková produkce komunálního odpadu,,1
+2017,820937.0,1649783.0,2.0096341132145343,Ústecký kraj,5338.66,6,Produkce podnikového odpadu,,2
+2017,820937.0,8249.0,0.01004827410629561,Ústecký kraj,5338.66,6,Produkce podnikového odpadu,Doprava a skladování,3
+2017,820937.0,916473.0,1.1163743381038984,Ústecký kraj,5338.66,6,Produkce podnikového odpadu,Stavebnictví,4
+2017,820937.0,2139.0,0.002605559257287709,Ústecký kraj,5338.66,6,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2017,820937.0,449502.0,0.5475474975546235,Ústecký kraj,5338.66,6,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2017,820937.0,7482.0,0.009113975859292491,Ústecký kraj,5338.66,6,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2017,820937.0,9225.0,0.011237159489705056,Ústecký kraj,5338.66,6,Produkce podnikového odpadu,Těžba a dobývání,8
+2017,820937.0,148380.0,0.18074468564579255,Ústecký kraj,5338.66,6,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9
+2017,440934.0,124992.0,0.2834709956592143,Liberecký kraj,3163.41,7,Celková produkce komunálního odpadu,,1
+2017,440934.0,447062.0,1.0138977715485764,Liberecký kraj,3163.41,7,Produkce podnikového odpadu,,2
+2017,440934.0,1954.0,0.004431502220286937,Liberecký kraj,3163.41,7,Produkce podnikového odpadu,Doprava a skladování,3
+2017,440934.0,163472.0,0.3707402921979253,Liberecký kraj,3163.41,7,Produkce podnikového odpadu,Stavebnictví,4
+2017,440934.0,1458.0,0.003306617316877356,Liberecký kraj,3163.41,7,Produkce podnikového odpadu,"Zemědělství, lesnictví, rybářství",5
+2017,440934.0,157470.0,0.3571282777014247,Liberecký kraj,3163.41,7,Produkce podnikového odpadu,Zpracovatelský průmysl,6
+2017,440934.0,2181.0,0.0049463184966457565,Liberecký kraj,3163.41,7,Produkce podnikového odpadu,"Výroba a rozvod elektřiny, plynu, tepla a klimatizovaného vzduchu",7
+2017,440934.0,19758.0,0.04480942726122277,Liberecký kraj,3163.41,7,Produkce podnikového odpadu,Těžba a dobývání,8
+2017,440934.0,84349.0,0.19129620305986836,Liberecký kraj,3163.41,7,Produkce podnikového odpadu,"Činnosti související s odpadními vodami, shromažďování, sběr a odstraňování odpadů, úprava odpadů k dalšímu využití a sanace a jiné činnosti související s odpady",9

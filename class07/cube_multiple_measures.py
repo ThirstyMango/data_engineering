@@ -69,15 +69,15 @@ def as_data_cube(data: pd.DataFrame) -> Graph:
     result.bind("xsd", XSD)
     result.bind("owl", OWL)
 
-    dimensions = create_dimensions(result)
+    dimensions, dimension_attributes = create_dimensions(result)
     measures = create_measures(result)
-    structure = create_structure(result, dimensions, measures)
+    structure = create_structure(result, dimensions, dimension_attributes, measures)
     dataset = create_dataset(result, structure)
     create_observations(result, dataset, data)
 
     return result
 
-def create_dimensions(collector: Graph) -> list:
+def create_dimensions(collector: Graph) -> tuple:
     """
     Creates dimensions in the RDF graph.
 
@@ -85,7 +85,7 @@ def create_dimensions(collector: Graph) -> list:
         collector (rdflib.Graph): The RDF graph.
 
     Returns:
-        list: List of dimension nodes.
+        list: A tuple containing list of dimension resources and a list of theirs attributes.
     """
     year = NS.year
     collector.add((year, RDF.type, RDFS.Property))
@@ -124,7 +124,7 @@ def create_dimensions(collector: Graph) -> list:
     collector.add((region_area, RDFS.domain, region))
     collector.add((region_area, RDFS.range, XSD.string))
 
-    return [year, waste_category, region]
+    return ([year, waste_category, region], [[], [sta_pro, cznace], [region_name, region_area]])
 
 def create_measures(collector: Graph) -> list:
     """
@@ -139,7 +139,7 @@ def create_measures(collector: Graph) -> list:
     population = NS.population
     collector.add((population, RDF.type, QB.MeasureProperty))
     collector.add((population, RDFS.label, Literal("Population", lang="en")))
-    collector.add((population, RDFS.range, XSD.integer))
+    collector.add((population, RDFS.range, XSD.int))
 
     waste_amount = NS.waste_amount
     collector.add((waste_amount, RDF.type, QB.MeasureProperty))
@@ -153,7 +153,7 @@ def create_measures(collector: Graph) -> list:
 
     return [population, waste_amount, waste_per_capita]
 
-def create_structure(collector: Graph, dimensions: list, measures: list) -> BNode:
+def create_structure(collector: Graph, dimensions: list, dimension_attributes: list, measures: list) -> BNode:
     """
     Creates the structure of the RDF Data Cube.
 
@@ -166,12 +166,18 @@ def create_structure(collector: Graph, dimensions: list, measures: list) -> BNod
         rdflib.BNode: The structure of the RDF Data Cube.
     """
     structure = NS.structure
+    collector.add((structure, RDF.type, QB.DataStructureDefinition))
 
     for index, dimension in enumerate(dimensions):
         component = BNode()
         collector.add((structure, QB.component, component))
         collector.add((component, QB.dimension, dimension))
         collector.add((component, QB.order, Literal(index + 1)))
+        attributes = dimension_attributes[index]
+        for attribute in attributes:
+            att_component = BNode()
+            collector.add((component, QB.component, att_component))
+            collector.add((att_component, QB.attribute, attribute))
 
     for measure in measures:
         component = BNode()
@@ -195,8 +201,6 @@ def create_dataset(collector: Graph, structure: BNode) -> BNode:
     collector.add((dataset, RDF.type, QB.DataSet))
     collector.add((dataset, RDFS.label, Literal("Waste Data Cube", lang="en")))
     collector.add((dataset, QB.structure, structure))
-    collector.add((dataset, DCTERMS.publisher, Literal("Publisher Name", lang="en")))
-    collector.add((dataset, DCTERMS.issued, Literal("2024-04-04", datatype=XSD.date)))
 
     return dataset
 
@@ -215,7 +219,7 @@ def create_observations(collector: Graph, dataset: BNode, data: pd.DataFrame) ->
         collector.add((resource, RDF.type, QB.Observation))
         collector.add((resource, QB.dataSet, dataset))
         
-        collector.add((resource, NS.year, Literal(row['year'], datatype=XSD.integer)))
+        collector.add((resource, NS.year, Literal(row['year'], datatype=XSD.int)))
 
         # Dimension: Waste Category
         waste_category = BNode()
@@ -230,7 +234,7 @@ def create_observations(collector: Graph, dataset: BNode, data: pd.DataFrame) ->
         collector.add((region, NS.region_area, Literal(row['region_area'], datatype=XSD.string)))
         
         # Measures
-        collector.add((resource, NS.population, Literal(row['population'], datatype=XSD.integer)))
+        collector.add((resource, NS.population, Literal(row['population'], datatype=XSD.int)))
         collector.add((resource, NS.waste_amount, Literal(row['waste_amount'], datatype=XSD.float)))
         collector.add((resource, NS.waste_per_capita, Literal(row['waste_per_capita'], datatype=XSD.float)))
 

@@ -63,7 +63,7 @@ def main() -> None:
 
         # Define the SQL query
         sql_query = '''
-            SELECT year, population, waste_amount, waste_per_capita, region_name, region_area, stapro, cznace 
+            SELECT year, population, waste_amount, waste_per_capita, region_name, region_area, region_id, stapro, cznace, cate_id 
             FROM "public".fact_waste 
             JOIN "public".dim_regions ON fact_waste.region_ref = dim_regions.region_id
             JOIN "public".dim_waste_category ON fact_waste.cate_ref = dim_waste_category.cate_id
