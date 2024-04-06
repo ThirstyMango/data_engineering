@@ -73,7 +73,7 @@ class IntegrityConstraints:
     IC3 = """
     ASK {
       ?dsd a qb:DataStructureDefinition .
-      FILTER NOT EXISTS { ?dsd qb:component [qb:componentProperty [a qb:MeasureProperty]] }
+      FILTER NOT EXISTS { ?dsd qb:component [qb:measure [a qb:MeasureProperty]] }
     }
     """
 
