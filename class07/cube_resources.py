@@ -85,9 +85,9 @@ def as_data_cube(data: pd.DataFrame) -> Graph:
         create_concept_schemes(result)
         create_concept_classes(result)
         create_concepts(result, data)
-        dimensions, dimension_attributes = create_dimensions(result)
+        dimensions = create_dimensions(result)
         measures = create_measures(result)
-        structure = create_structure(result, dimensions, dimension_attributes, measures)
+        structure = create_structure(result, dimensions, measures)
         dataset = create_dataset(result, structure)
         create_observations(result, dataset, data)
 
@@ -105,32 +105,23 @@ def create_concept_schemes(collector: Graph) -> None:
         collector (Graph): The Data Cube graph to add concept schemes to.
     """
     try:
-        region_name_scheme = SDMX_CODE.regionName
-        collector.add((region_name_scheme, RDF.type, SKOS.ConceptScheme))        
-        collector.add((region_name_scheme, SKOS.prefLabel, Literal("Název kraje", lang="cs")))
-        collector.add((region_name_scheme, SKOS.prefLabel, Literal("Region name", lang="en")))
-        collector.add((region_name_scheme, RDFS.label, Literal("Název kraje", lang="cs")))
-        collector.add((region_name_scheme, RDFS.label, Literal("Region name", lang="en")))
-        collector.add((region_name_scheme, SKOS.note, Literal("This code list provides a list of regions in Czechia.", lang="en")))
-        collector.add((region_name_scheme, RDFS.seeAlso, NSR.RegionName))
+        region = SDMX_CODE.region
+        collector.add((region, RDF.type, SKOS.ConceptScheme))        
+        collector.add((region, SKOS.prefLabel, Literal("Kraj", lang="cs")))
+        collector.add((region, SKOS.prefLabel, Literal("Region", lang="en")))
+        collector.add((region, RDFS.label, Literal("Kraj", lang="cs")))
+        collector.add((region, RDFS.label, Literal("Region", lang="en")))
+        collector.add((region, SKOS.note, Literal("This code list provides a list of regions in Czechia.", lang="en")))
+        collector.add((region, RDFS.seeAlso, NSR.Region))
 
-        stapro_scheme = SDMX_CODE.stapro
-        collector.add((stapro_scheme, RDF.type, SKOS.ConceptScheme))
-        collector.add((stapro_scheme, SKOS.prefLabel, Literal("Stapro", lang="cs")))
-        collector.add((stapro_scheme, SKOS.prefLabel, Literal("Stapro", lang="en")))
-        collector.add((stapro_scheme, RDFS.label, Literal("Stapro", lang="cs")))
-        collector.add((stapro_scheme, RDFS.label, Literal("Stapro", lang="en")))
-        collector.add((stapro_scheme, SKOS.note, Literal("This code list provides a list of Stapro.", lang="en")))
-        collector.add((stapro_scheme, RDFS.seeAlso, NSR.Stapro))
-
-        cznace_scheme = SDMX_CODE.cznace
-        collector.add((cznace_scheme, RDF.type, SKOS.ConceptScheme))
-        collector.add((cznace_scheme, SKOS.prefLabel, Literal("Cznace", lang="cs")))
-        collector.add((cznace_scheme, SKOS.prefLabel, Literal("Cznace", lang="en")))
-        collector.add((cznace_scheme, RDFS.label, Literal("Cznace", lang="cs")))
-        collector.add((cznace_scheme, RDFS.label, Literal("Cznace", lang="en")))
-        collector.add((cznace_scheme, SKOS.note, Literal("This code list provides a list of Cznace.", lang="en")))
-        collector.add((cznace_scheme, RDFS.seeAlso, NSR.Cznace))
+        waste_category = SDMX_CODE.wasteCategory
+        collector.add((waste_category, RDF.type, SKOS.ConceptScheme))
+        collector.add((waste_category, SKOS.prefLabel, Literal("Kategorie odpadu", lang="cs")))
+        collector.add((waste_category, SKOS.prefLabel, Literal("Waste category", lang="en")))
+        collector.add((waste_category, RDFS.label, Literal("Kategorie odpadu", lang="cs")))
+        collector.add((waste_category, RDFS.label, Literal("Waste category", lang="en")))
+        collector.add((waste_category, SKOS.note, Literal("This code list provides a list of waste categories.", lang="en")))
+        collector.add((waste_category, RDFS.seeAlso, NSR.WasteCategory))
     except Exception as e:
         logging.error(f"Error creating concept schemes: {e}")
 
@@ -142,35 +133,25 @@ def create_concept_classes(collector: Graph) -> None:
         collector (Graph): The Data Cube graph to add resource classes to.
     """
     try:
-        region_name = SDMX_CODE.RegionName
-        collector.add((region_name, RDF.type, RDFS.Class))
-        collector.add((region_name, RDF.type, OWL.Class))
-        collector.add((region_name, RDFS.subClassOf, SKOS.Concept))
-        collector.add((region_name, RDFS.label, Literal("Název kraje", lang="cs")))
-        collector.add((region_name, RDFS.label, Literal("Region name", lang="en")))
-        collector.add((region_name, SKOS.prefLabel, Literal("Název kraje", lang="cs")))
-        collector.add((region_name, SKOS.prefLabel, Literal("Region name", lang="en")))
-        collector.add((region_name, RDFS.seeAlso, NSR.regionName))
+        region = SDMX_CODE.Region
+        collector.add((region, RDF.type, RDFS.Class))
+        collector.add((region, RDF.type, OWL.Class))
+        collector.add((region, RDFS.subClassOf, SKOS.Concept))
+        collector.add((region, RDFS.label, Literal("Kraj", lang="cs")))
+        collector.add((region, RDFS.label, Literal("Region", lang="en")))
+        collector.add((region, SKOS.prefLabel, Literal("Kraj", lang="cs")))
+        collector.add((region, SKOS.prefLabel, Literal("Region", lang="en")))
+        collector.add((region, RDFS.seeAlso, NSR.region))
 
-        stapro = SDMX_CODE.Stapro
-        collector.add((stapro, RDF.type, RDFS.Class))
-        collector.add((stapro, RDF.type, OWL.Class))
-        collector.add((stapro, RDFS.subClassOf, SKOS.Concept))
-        collector.add((stapro, RDFS.label, Literal("Stapro", lang="cs")))
-        collector.add((stapro, RDFS.label, Literal("Stapro", lang="en")))
-        collector.add((stapro, SKOS.prefLabel, Literal("Stapro", lang="cs")))
-        collector.add((stapro, SKOS.prefLabel, Literal("Stapro", lang="en")))
-        collector.add((stapro, RDFS.seeAlso, NSR.stapro))
-
-        cznace = SDMX_CODE.Cznace
-        collector.add((cznace, RDF.type, RDFS.Class))
-        collector.add((cznace, RDF.type, OWL.Class))
-        collector.add((cznace, RDFS.subClassOf, SKOS.Concept))
-        collector.add((cznace, RDFS.label, Literal("Cznace", lang="cs")))
-        collector.add((cznace, RDFS.label, Literal("Cznace", lang="en")))
-        collector.add((cznace, SKOS.prefLabel, Literal("Cznace", lang="cs")))
-        collector.add((cznace, SKOS.prefLabel, Literal("Cznace", lang="en")))
-        collector.add((cznace, RDFS.seeAlso, NSR.cznace))
+        waste_category = SDMX_CODE.WasteCategory
+        collector.add((waste_category, RDF.type, RDFS.Class))
+        collector.add((waste_category, RDF.type, OWL.Class))
+        collector.add((waste_category, RDFS.subClassOf, SKOS.Concept))
+        collector.add((waste_category, RDFS.label, Literal("Kategorie odpadu", lang="cs")))
+        collector.add((waste_category, RDFS.label, Literal("Waste category", lang="en")))
+        collector.add((waste_category, SKOS.prefLabel, Literal("Kategorie odpadu", lang="cs")))
+        collector.add((waste_category, SKOS.prefLabel, Literal("Waste category", lang="en")))
+        collector.add((waste_category, RDFS.seeAlso, NSR.wasteCategory))
     except Exception as e:
         logging.error(f"Error creating resource classes: {e}")
 
@@ -186,47 +167,34 @@ def create_concepts(collector: Graph, data: pd.DataFrame) -> None:
         None.
     """
     try:
-        # Create resources for region names
-        region_names = data["region_name"].unique()
-        region_names_index = pd.Index(region_names)
-        data["region_name_index"] = data["region_name"].apply(lambda x: region_names_index.get_loc(x))
-        for index,region_name in enumerate(region_names):
-            region_name_resource = NSR[f"region_name/{index}"]
-            collector.add((region_name_resource, RDF.type, SKOS.Concept))
-            collector.add((region_name_resource, RDF.type, SDMX_CODE.RegionName))
-            collector.add((region_name_resource, SKOS.topConceptOf, SDMX_CODE.regionName))
-            collector.add((region_name_resource, SKOS.prefLabel, Literal(region_name, lang="cs")))
-            collector.add((region_name_resource, SKOS.inScheme, SDMX_CODE.regionName))
+        # Create resources for regions
+        regions = data.drop_duplicates(subset=["region_name"])[["region_name", "region_id"]]
+        for _, region_row in regions.iterrows():
+            region_resource = NSR[f"region_name/{region_row['region_id']}"]
+            collector.add((region_resource, RDF.type, SKOS.Concept))
+            collector.add((region_resource, RDF.type, SDMX_CODE.Region))
+            collector.add((region_resource, SKOS.topConceptOf, SDMX_CODE.region))
+            collector.add((region_resource, SKOS.prefLabel, Literal(region_row["region_name"], lang="cs")))
+            collector.add((region_resource, SKOS.inScheme, SDMX_CODE.region))
 
-        # Create resources for stapros
-        stapros = data["stapro"].unique()
-        stapros_index = pd.Index(stapros)
-        data["stapro_index"] = data["stapro"].apply(lambda x: stapros_index.get_loc(x))
-        for index, stapro in enumerate(stapros):
-            stapro_resource = NSR[f"stapro/{index}"]
-            collector.add((stapro_resource, RDF.type, SKOS.Concept))
-            collector.add((stapro_resource, RDF.type, SDMX_CODE.Stapro))
-            collector.add((stapro_resource, SKOS.topConceptOf, SDMX_CODE.stapro))
-            collector.add((stapro_resource, SKOS.prefLabel, Literal(stapro, lang="cs")))
-            collector.add((stapro_resource, SKOS.inScheme, SDMX_CODE.stapro))
-
-        # Create resources for cznaces
-        cznaces = data["cznace"].unique()
-        cznaces_index = pd.Index(cznaces)
-        data["cznace_index"] = data["cznace"].apply(lambda x: cznaces_index.get_loc(x))
-        for index, cznace in enumerate(cznaces):
-            cznace_resource = NSR[f"cznace/{index}"]
-            collector.add((cznace_resource, RDF.type, SKOS.Concept))
-            collector.add((cznace_resource, RDF.type, SDMX_CODE.Cznace))
-            collector.add((cznace_resource, SKOS.topConceptOf, SDMX_CODE.cznace))
-            collector.add((cznace_resource, SKOS.prefLabel, Literal(cznace, lang="cs")))
-            collector.add((cznace_resource, SKOS.inScheme, SDMX_CODE.cznace))
+        # Create resources for waste categories
+        waste_categories = data.drop_duplicates(subset=["stapro", "cznace"])[["stapro", "cznace", "cate_id"]]
+        for _, waste_row in waste_categories.iterrows():
+            waste_category_resource = NSR[f"wasteCategory/{waste_row['cate_id']}"]
+            collector.add((waste_category_resource, RDF.type, SKOS.Concept))
+            collector.add((waste_category_resource, RDF.type, SDMX_CODE.WasteCategory))
+            collector.add((waste_category_resource, SKOS.topConceptOf, SDMX_CODE.wasteCategory))
+            if pd.isna(waste_row['cznace']) or waste_row['cznace'] == "":
+                collector.add((waste_category_resource, SKOS.prefLabel, Literal(waste_row["stapro"], lang="cs")))
+            else:
+                collector.add((waste_category_resource, SKOS.prefLabel, Literal(waste_row["cznace"], lang="cs")))
+            collector.add((waste_category_resource, SKOS.inScheme, SDMX_CODE.wasteCategory))
     except Exception as e:
         logging.error(f"Error creating resources: {e}")
         return {}
 
 
-def create_dimensions(collector: Graph) -> tuple:
+def create_dimensions(collector: Graph) -> list:
     """
     Create dimensions in the Data Cube.
 
@@ -234,7 +202,7 @@ def create_dimensions(collector: Graph) -> tuple:
         collector (Graph): The Data Cube graph to add dimensions to.
 
     Returns:
-        list: A tuple containing list of dimension resources and a list of theirs attributes.
+        list: A list containing dimension resources.
     """
     try:
         year = NS.year
@@ -251,50 +219,20 @@ def create_dimensions(collector: Graph) -> tuple:
         collector.add((waste_category, RDF.type, QB.DimensionProperty))
         collector.add((waste_category, RDFS.label, Literal("Kategorie odpadu", lang="cs")))
         collector.add((waste_category, RDFS.label, Literal("Waste Category", lang="en")))
-
-        stapro = NS.stapro
-        collector.add((stapro, RDF.type, QB.CodedProperty))
-        collector.add((stapro, QB.codeList, SDMX_CODE.stapro))
-        collector.add((stapro, RDFS.range, SDMX_CODE.Stapro))        
-        collector.add((stapro, RDFS.label, Literal("Stapro", lang="cs")))
-        collector.add((stapro, RDFS.label, Literal("Stapro", lang="en")))
-        collector.add((stapro, RDFS.domain, waste_category))
-
-        cznace = NS.cznace
-        collector.add((cznace, RDF.type, QB.CodedProperty))
-        collector.add((cznace, QB.codeList, SDMX_CODE.cznace))
-        collector.add((cznace, RDFS.range, SDMX_CODE.Cznace))
-        collector.add((cznace, RDFS.label, Literal("Cznace", lang="cs")))
-        collector.add((cznace, RDFS.label, Literal("Cznace", lang="en")))
-        collector.add((cznace, RDFS.domain, waste_category))
+        collector.add((waste_category, RDFS.subPropertyOf, SDMX_CODE.WasteCategory))
+        collector.add((waste_category, RDFS.range, SDMX_CODE.WasteCategory))
+        collector.add((waste_category, QB.codeList, SDMX_CODE.wasteCategory))
 
         region = NS.region
         collector.add((region, RDF.type, RDFS.Property))
         collector.add((region, RDF.type, QB.DimensionProperty))
         collector.add((region, RDFS.label, Literal("Kraj", lang="cs")))
         collector.add((region, RDFS.label, Literal("Region", lang="en")))
+        collector.add((region, RDFS.subPropertyOf, SDMX_CODE.Region))
+        collector.add((region, RDFS.range, SDMX_CODE.Region))
+        collector.add((region, QB.codeList, SDMX_CODE.region))
 
-        region_name = NS.region_name
-        collector.add((region_name, RDF.type, QB.CodedProperty))
-        collector.add((region_name, QB.codeList, SDMX_CODE.regionName))
-        collector.add((region_name, RDFS.range, SDMX_CODE.RegionName))
-        collector.add((region_name, RDFS.label, Literal("Název kraje", lang="cs")))
-        collector.add((region_name, RDFS.label, Literal("Region name", lang="en")))
-        collector.add((region_name, RDFS.domain, region))
-
-        region_area = NS.region_area
-        collector.add((region_area, RDF.type, RDFS.Property))
-        collector.add((region_area, RDFS.label, Literal("Rozloha kraje", lang="cs")))
-        collector.add((region_area, RDFS.label, Literal("Region area", lang="en")))
-        collector.add((region_area, RDFS.range, XSD.float))        
-        collector.add((region_area, RDFS.domain, region))
-        
-
-        collector.add((region_area, RDFS.subPropertyOf, SDMX_CONCEPT.Decimals))
-        collector.add((region_area, RDFS.range, XSD.float))
-        collector.add((region_area, QB.concept, SDMX_CONCEPT.decimals))
-
-        return ([year, waste_category, region], [[], [stapro, cznace], [region_name, region_area]])
+        return [year, waste_category, region]
     except Exception as e:
         logging.error(f"Error creating dimensions: {e}")
         return []
@@ -323,7 +261,7 @@ def create_measures(collector: Graph) -> list:
         logging.error(f"Error creating measures: {e}")
         return []
 
-def create_structure(collector: Graph, dimensions: list, dimension_attributes: list, measures: list) -> BNode:
+def create_structure(collector: Graph, dimensions: list, measures: list) -> BNode:
     """
     Create the structure in the Data Cube.
 
@@ -344,11 +282,6 @@ def create_structure(collector: Graph, dimensions: list, dimension_attributes: l
             collector.add((structure, QB.component, component))
             collector.add((component, QB.dimension, dimension))
             collector.add((component, QB.order, Literal(index + 1)))
-            attributes = dimension_attributes[index]
-            for attribute in attributes:
-                att_component = BNode()
-                collector.add((component, QB.component, att_component))
-                collector.add((att_component, QB.attribute, attribute))
 
         for measure in measures:
             component = BNode()
@@ -412,16 +345,10 @@ def create_observations(collector: Graph, dataset, data: pd.DataFrame):
             collector.add((resource, NS.year, NSR[f"year/{row['year']}"]))
 
             # Dimension: Waste Category
-            waste_category = BNode()
-            collector.add((resource, NS.waste_category, waste_category))
-            collector.add((waste_category, NS.stapro, NSR[f"stapro/{row['stapro_index']}"]))
-            collector.add((waste_category, NS.cznace, NSR[f"cznace/{row['cznace_index']}"]))
+            collector.add((resource, NS.waste_category, NSR[f"wasteCategory/{row['cate_id']}"]))
             
             # Dimension: Region
-            region = BNode()
-            collector.add((resource, NS.region, region))
-            collector.add((region, NS.region_name, NSR[f"regionName/{row['region_name_index']}"]))
-            collector.add((region, NS.region_area, Literal(row['region_area'], datatype=XSD.string)))
+            collector.add((resource, NS.region, NSR[f"region/{row['region_id']}"]))
             
             # Measures
             collector.add((resource, NS.waste_per_capita, Literal(row['waste_per_capita'], datatype=XSD.float)))

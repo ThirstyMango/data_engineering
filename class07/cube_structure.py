@@ -73,16 +73,16 @@ def as_data_cube(data: pd.DataFrame) -> Graph:
         result.bind("xsd", XSD)
         result.bind("owl", OWL)
 
-        dimensions, dimension_attributes = create_dimensions(result)
+        dimensions = create_dimensions(result)
         measures = create_measures(result)
-        structure = create_structure(result, dimensions, dimension_attributes, measures)
+        structure = create_structure(result, dimensions, measures)
 
         return result
     except Exception as e:
         logging.error(f"Error creating Data Cube: {e}")
         return Graph()
 
-def create_dimensions(collector: Graph) -> tuple:
+def create_dimensions(collector: Graph) -> list:
     """
     Create dimensions for the Data Cube.
 
@@ -90,7 +90,7 @@ def create_dimensions(collector: Graph) -> tuple:
         collector (Graph): The Data Cube graph to add dimensions to.
 
     Returns:
-        list: A tuple containing list of dimension resources and a list of theirs attributes.
+        list: A list containing dimension resources.
     """
     try:
         year = NS.year
@@ -105,42 +105,16 @@ def create_dimensions(collector: Graph) -> tuple:
         collector.add((waste_category, RDF.type, QB.DimensionProperty))
         collector.add((waste_category, RDFS.label, Literal("Kategorie odpadu", lang="cs")))
         collector.add((waste_category, RDFS.label, Literal("Waste Category", lang="en")))
-
-        sta_pro = NS.stapro
-        collector.add((sta_pro, RDF.type, RDFS.Property))
-        collector.add((sta_pro, RDFS.domain, waste_category))
-        collector.add((sta_pro, RDFS.range, XSD.string))
-        collector.add((sta_pro, RDFS.label, Literal("Stapro", lang="cs")))
-        collector.add((sta_pro, RDFS.label, Literal("Stapro", lang="en")))
-
-        cznace = NS.cznace
-        collector.add((cznace, RDF.type, RDFS.Property))
-        collector.add((cznace, RDFS.domain, waste_category))
-        collector.add((cznace, RDFS.range, XSD.string))
-        collector.add((cznace, RDFS.label, Literal("Cznace", lang="cs")))
-        collector.add((cznace, RDFS.label, Literal("Cznace", lang="en")))
+        collector.add((waste_category, RDFS.range, XSD.string))
 
         region = NS.region
         collector.add((region, RDF.type, RDFS.Property))
         collector.add((region, RDF.type, QB.DimensionProperty))
         collector.add((region, RDFS.label, Literal("Kraj", lang="cs")))
         collector.add((region, RDFS.label, Literal("Region", lang="en")))
-        
-        region_name = NS.region_name
-        collector.add((region_name, RDF.type, RDFS.Property))
-        collector.add((region_name, RDFS.domain, region))
-        collector.add((region_name, RDFS.range, XSD.string))
-        collector.add((region_name, RDFS.label, Literal("Název kraje", lang="cs")))
-        collector.add((region_name, RDFS.label, Literal("Region name", lang="en")))
+        collector.add((region, RDFS.range, XSD.string))
 
-        region_area = NS.region_area
-        collector.add((region_area, RDF.type, RDFS.Property))
-        collector.add((region_area, RDFS.domain, region))
-        collector.add((region_area, RDFS.range, XSD.string))
-        collector.add((region_area, RDFS.label, Literal("Rozloha kraje", lang="cs")))
-        collector.add((region_area, RDFS.label, Literal("Region area", lang="en")))
-
-        return ([year, waste_category, region], [[], [sta_pro, cznace], [region_name, region_area]])
+        return [year, waste_category, region]
     except Exception as e:
         logging.error(f"Error creating dimensions: {e}")
         return []
@@ -167,7 +141,7 @@ def create_measures(collector: Graph) -> list:
         logging.error(f"Error creating measures: {e}")
         return []
 
-def create_structure(collector: Graph, dimensions: list, dimension_attributes: list, measures: list) -> BNode:
+def create_structure(collector: Graph, dimensions: list, measures: list) -> BNode:
     """
     Create the structure of the Data Cube.
 
@@ -188,11 +162,6 @@ def create_structure(collector: Graph, dimensions: list, dimension_attributes: l
             collector.add((structure, QB.component, component))
             collector.add((component, QB.dimension, dimension))
             collector.add((component, QB.order, Literal(index + 1)))
-            attributes = dimension_attributes[index]
-            for attribute in attributes:
-                att_component = BNode()
-                collector.add((component, QB.component, att_component))
-                collector.add((att_component, QB.attribute, attribute))
 
         for measure in measures:
             component = BNode()

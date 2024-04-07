@@ -48,7 +48,7 @@ def load_csv_file_as_dataframe(file_path: str) -> pd.DataFrame:
         pd.DataFrame: The pandas DataFrame containing the data from the CSV file.
     """
     try:
-        result = pd.read_csv(file_path, low_memory=False)
+        result = pd.read_csv(file_path, low_memory=False, dtype=str)
         logging.info("CSV file loaded successfully.")
         return result
     except Exception as e:
@@ -76,9 +76,9 @@ def as_data_cube(data: pd.DataFrame) -> Graph:
         result.bind("xsd", XSD)
         result.bind("owl", OWL)
 
-        dimensions, dimension_attributes = create_dimensions(result)
+        dimensions = create_dimensions(result)
         measures = create_measures(result)
-        structure = create_structure(result, dimensions, dimension_attributes, measures)
+        structure = create_structure(result, dimensions, measures)
         dataset = create_dataset(result, structure)
         create_observations(result, dataset, data)
 
@@ -88,7 +88,7 @@ def as_data_cube(data: pd.DataFrame) -> Graph:
         logging.error(f"Error creating Data Cube: {e}")
         return None
 
-def create_dimensions(collector: Graph) -> tuple:
+def create_dimensions(collector: Graph) -> list:
     """
     Create dimension properties in the RDF Graph.
 
@@ -96,7 +96,7 @@ def create_dimensions(collector: Graph) -> tuple:
         collector (Graph): The RDF Graph to which the dimension properties will be added.
 
     Returns:
-        list: A tuple containing list of dimension resources and a list of theirs attributes.
+        list: A list containing dimension resources.
     """
     try:
         year = NS.year
@@ -111,42 +111,16 @@ def create_dimensions(collector: Graph) -> tuple:
         collector.add((waste_category, RDF.type, QB.DimensionProperty))
         collector.add((waste_category, RDFS.label, Literal("Kategorie odpadu", lang="cs")))
         collector.add((waste_category, RDFS.label, Literal("Waste Category", lang="en")))
-
-        sta_pro = NS.stapro
-        collector.add((sta_pro, RDF.type, RDFS.Property))
-        collector.add((sta_pro, RDFS.domain, waste_category))
-        collector.add((sta_pro, RDFS.range, XSD.string))
-        collector.add((sta_pro, RDFS.label, Literal("Stapro", lang="cs")))
-        collector.add((sta_pro, RDFS.label, Literal("Stapro", lang="en")))
-
-        cznace = NS.cznace
-        collector.add((cznace, RDF.type, RDFS.Property))
-        collector.add((cznace, RDFS.domain, waste_category))
-        collector.add((cznace, RDFS.range, XSD.string))
-        collector.add((cznace, RDFS.label, Literal("Cznace", lang="cs")))
-        collector.add((cznace, RDFS.label, Literal("Cznace", lang="en")))
+        collector.add((waste_category, RDFS.range, XSD.string))
 
         region = NS.region
         collector.add((region, RDF.type, RDFS.Property))
         collector.add((region, RDF.type, QB.DimensionProperty))
         collector.add((region, RDFS.label, Literal("Kraj", lang="cs")))
         collector.add((region, RDFS.label, Literal("Region", lang="en")))
+        collector.add((region, RDFS.range, XSD.string))
 
-        region_name = NS.region_name
-        collector.add((region_name, RDF.type, RDFS.Property))
-        collector.add((region_name, RDFS.domain, region))
-        collector.add((region_name, RDFS.range, XSD.string))
-        collector.add((region_name, RDFS.label, Literal("Název kraje", lang="cs")))
-        collector.add((region_name, RDFS.label, Literal("Region name", lang="en")))
-
-        region_area = NS.region_area
-        collector.add((region_area, RDF.type, RDFS.Property))
-        collector.add((region_area, RDFS.domain, region))
-        collector.add((region_area, RDFS.range, XSD.string))
-        collector.add((region_area, RDFS.label, Literal("Rozloha kraje", lang="cs")))
-        collector.add((region_area, RDFS.label, Literal("Region area", lang="en")))
-
-        return ([year, waste_category, region], [[], [sta_pro, cznace], [region_name, region_area]])
+        return [year, waste_category, region]
     except Exception as e:
         logging.error(f"Error creating dimensions: {e}")
         return []
@@ -175,7 +149,7 @@ def create_measures(collector: Graph) -> list:
         logging.error(f"Error creating measures: {e}")
         return []
 
-def create_structure(collector: Graph, dimensions: list, dimension_attributes: list, measures: list) -> BNode:
+def create_structure(collector: Graph, dimensions: list, measures: list) -> BNode:
     """
     Create the structure of the Data Cube in the RDF Graph.
 
@@ -193,11 +167,6 @@ def create_structure(collector: Graph, dimensions: list, dimension_attributes: l
             collector.add((structure, QB.component, component))
             collector.add((component, QB.dimension, dimension))
             collector.add((component, QB.order, Literal(index + 1)))
-            attributes = dimension_attributes[index]
-            for attribute in attributes:
-                att_component = BNode()
-                collector.add((component, QB.component, att_component))
-                collector.add((att_component, QB.attribute, attribute))
 
         for measure in measures:
             component = BNode()
@@ -205,7 +174,6 @@ def create_structure(collector: Graph, dimensions: list, dimension_attributes: l
             collector.add((component, QB.measure, measure))
 
         return structure
-
     except Exception as e:
         logging.error(f"Error creating structure: {e}")
 
@@ -247,16 +215,13 @@ def create_observations(collector: Graph, dataset: BNode, data: pd.DataFrame) ->
             collector.add((resource, NS.year, Literal(row['year'], datatype=XSD.int)))
 
             # Dimension: Waste Category
-            waste_category = BNode()
-            collector.add((resource, NS.waste_category, waste_category))
-            collector.add((waste_category, NS.stapro, Literal(row['stapro'], datatype=XSD.string)))
-            collector.add((waste_category, NS.cznace, Literal(row['cznace'], datatype=XSD.string)))
+            if pd.isna(row['cznace']) or row['cznace'] == "":
+                collector.add((resource, NS.waste_category, Literal(row['stapro'], datatype=XSD.string)))
+            else:
+                collector.add((resource, NS.waste_category, Literal(row['cznace'], datatype=XSD.string)))
             
             # Dimension: Region
-            region = BNode()
-            collector.add((resource, NS.region, region))
-            collector.add((region, NS.region_name, Literal(row['region_name'], datatype=XSD.string)))
-            collector.add((region, NS.region_area, Literal(row['region_area'], datatype=XSD.string)))
+            collector.add((resource, NS.region, Literal(row['region_name'], datatype=XSD.string)))
             
             # Measures
             collector.add((resource, NS.waste_per_capita, Literal(row['waste_per_capita'], datatype=XSD.float)))
