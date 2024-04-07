@@ -108,33 +108,43 @@ def create_dimensions(collector: Graph) -> tuple:
 
         waste_category = NS.waste_category
         collector.add((waste_category, RDF.type, RDFS.Property))
-        collector.add((waste_category, RDF.type, OWL.Class))
+        collector.add((waste_category, RDF.type, QB.DimensionProperty))
+        collector.add((waste_category, RDFS.label, Literal("Kategorie odpadu", lang="cs")))
         collector.add((waste_category, RDFS.label, Literal("Waste Category", lang="en")))
 
         sta_pro = NS.stapro
         collector.add((sta_pro, RDF.type, RDFS.Property))
         collector.add((sta_pro, RDFS.domain, waste_category))
         collector.add((sta_pro, RDFS.range, XSD.string))
+        collector.add((sta_pro, RDFS.label, Literal("Stapro", lang="cs")))
+        collector.add((sta_pro, RDFS.label, Literal("Stapro", lang="en")))
 
         cznace = NS.cznace
         collector.add((cznace, RDF.type, RDFS.Property))
         collector.add((cznace, RDFS.domain, waste_category))
         collector.add((cznace, RDFS.range, XSD.string))
+        collector.add((cznace, RDFS.label, Literal("Cznace", lang="cs")))
+        collector.add((cznace, RDFS.label, Literal("Cznace", lang="en")))
 
         region = NS.region
         collector.add((region, RDF.type, RDFS.Property))
-        collector.add((region, RDF.type, OWL.Class))
+        collector.add((region, RDF.type, QB.DimensionProperty))
+        collector.add((region, RDFS.label, Literal("Kraj", lang="cs")))
         collector.add((region, RDFS.label, Literal("Region", lang="en")))
 
         region_name = NS.region_name
         collector.add((region_name, RDF.type, RDFS.Property))
         collector.add((region_name, RDFS.domain, region))
         collector.add((region_name, RDFS.range, XSD.string))
+        collector.add((region_name, RDFS.label, Literal("Název kraje", lang="cs")))
+        collector.add((region_name, RDFS.label, Literal("Region name", lang="en")))
 
         region_area = NS.region_area
         collector.add((region_area, RDF.type, RDFS.Property))
         collector.add((region_area, RDFS.domain, region))
         collector.add((region_area, RDFS.range, XSD.string))
+        collector.add((region_area, RDFS.label, Literal("Rozloha kraje", lang="cs")))
+        collector.add((region_area, RDFS.label, Literal("Region area", lang="en")))
 
         return ([year, waste_category, region], [[], [sta_pro, cznace], [region_name, region_area]])
 
@@ -155,6 +165,7 @@ def create_measures(collector: Graph) -> list:
     try:
         waste_per_capita = NS.waste_per_capita
         collector.add((waste_per_capita, RDF.type, QB.MeasureProperty))
+        collector.add((waste_per_capita, RDFS.label, Literal("Odpad na obyvatele", lang="cs")))
         collector.add((waste_per_capita, RDFS.label, Literal("Waste Per Capita", lang="en")))
         collector.add((waste_per_capita, RDFS.range, XSD.float))
 

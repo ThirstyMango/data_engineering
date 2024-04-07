@@ -105,37 +105,37 @@ def create_concept_schemes(collector: Graph) -> None:
         collector (Graph): The Data Cube graph to add concept schemes to.
     """
     try:
-        year_scheme = NSR.year_scheme
+        year_scheme = NSR.year
         collector.add((year_scheme, RDF.type, SKOS.ConceptScheme))
         collector.add((year_scheme, RDFS.label, Literal("Rok", lang="cs")))
         collector.add((year_scheme, RDFS.label, Literal("Year", lang="en")))
         collector.add((year_scheme, SKOS.prefLabel, Literal("Rok", lang="cs")))
         collector.add((year_scheme, SKOS.prefLabel, Literal("Year", lang="en")))
-        collector.add((year_scheme, RDFS.seeAlso, NSR.year_scheme))
+        collector.add((year_scheme, RDFS.seeAlso, NSR.year))
 
-        region_name_scheme = NSR.region_name_scheme
+        region_name_scheme = NSR.regionName
         collector.add((region_name_scheme, RDF.type, SKOS.ConceptScheme))
         collector.add((region_name_scheme, RDFS.label, Literal("Název kraje", lang="cs")))
         collector.add((region_name_scheme, RDFS.label, Literal("Region name", lang="en")))
         collector.add((region_name_scheme, SKOS.prefLabel, Literal("Název kraje", lang="cs")))
         collector.add((region_name_scheme, SKOS.prefLabel, Literal("Region name", lang="en")))
-        collector.add((region_name_scheme, RDFS.seeAlso, NSR.region_name_scheme))
+        collector.add((region_name_scheme, RDFS.seeAlso, NSR.regionName))
 
-        stapro_scheme = NSR.stapro_scheme
+        stapro_scheme = NSR.stapro
         collector.add((stapro_scheme, RDF.type, SKOS.ConceptScheme))
         collector.add((stapro_scheme, RDFS.label, Literal("Stapro", lang="cs")))
         collector.add((stapro_scheme, RDFS.label, Literal("Stapro", lang="en")))
         collector.add((stapro_scheme, SKOS.prefLabel, Literal("Stapro", lang="cs")))
         collector.add((stapro_scheme, SKOS.prefLabel, Literal("Stapro", lang="en")))
-        collector.add((stapro_scheme, RDFS.seeAlso, NSR.stapro_scheme))
+        collector.add((stapro_scheme, RDFS.seeAlso, NSR.stapro))
 
-        cznace_scheme = NSR.cznace_scheme
+        cznace_scheme = NSR.cznace
         collector.add((cznace_scheme, RDF.type, SKOS.ConceptScheme))
         collector.add((cznace_scheme, RDFS.label, Literal("Cznace", lang="cs")))
         collector.add((cznace_scheme, RDFS.label, Literal("Cznace", lang="en")))
         collector.add((cznace_scheme, SKOS.prefLabel, Literal("Cznace", lang="cs")))
         collector.add((cznace_scheme, SKOS.prefLabel, Literal("Cznace", lang="en")))
-        collector.add((cznace_scheme, RDFS.seeAlso, NSR.cznace_scheme))
+        collector.add((cznace_scheme, RDFS.seeAlso, NSR.cznace))
     except Exception as e:
         logging.error(f"Error creating concept schemes: {e}")
 
@@ -147,41 +147,41 @@ def create_resource_classes(collector: Graph) -> None:
         collector (Graph): The Data Cube graph to add resource classes to.
     """
     try:
-        year = NSR.year
+        year = NSR.Year
         collector.add((year, RDF.type, RDFS.Class))
         collector.add((year, RDF.type, OWL.Class))
         collector.add((year, RDFS.label, Literal("Rok", lang="cs")))
         collector.add((year, RDFS.label, Literal("Year", lang="en")))
         collector.add((year, SKOS.prefLabel, Literal("Rok", lang="cs")))
         collector.add((year, SKOS.prefLabel, Literal("Year", lang="en")))
-        collector.add((year, RDFS.seeAlso, NSR.year))
+        collector.add((year, RDFS.seeAlso, NSR.Year))
 
-        region_name = NSR.region_name
+        region_name = NSR.RegionName
         collector.add((region_name, RDF.type, RDFS.Class))
         collector.add((region_name, RDF.type, OWL.Class))
         collector.add((region_name, RDFS.label, Literal("Název kraje", lang="cs")))
         collector.add((region_name, RDFS.label, Literal("Region name", lang="en")))
         collector.add((region_name, SKOS.prefLabel, Literal("Název kraje", lang="cs")))
         collector.add((region_name, SKOS.prefLabel, Literal("Region name", lang="en")))
-        collector.add((region_name, RDFS.seeAlso, NSR.region_name))
+        collector.add((region_name, RDFS.seeAlso, NSR.RegionName))
 
-        stapro = NSR.stapro
+        stapro = NSR.Stapro
         collector.add((stapro, RDF.type, RDFS.Class))
         collector.add((stapro, RDF.type, OWL.Class))
         collector.add((stapro, RDFS.label, Literal("Stapro", lang="cs")))
         collector.add((stapro, RDFS.label, Literal("Stapro", lang="en")))
         collector.add((stapro, SKOS.prefLabel, Literal("Stapro", lang="cs")))
         collector.add((stapro, SKOS.prefLabel, Literal("Stapro", lang="en")))
-        collector.add((stapro, RDFS.seeAlso, NSR.stapro))
+        collector.add((stapro, RDFS.seeAlso, NSR.Stapro))
 
-        cznace = NSR.cznace
+        cznace = NSR.Cznace
         collector.add((cznace, RDF.type, RDFS.Class))
         collector.add((cznace, RDF.type, OWL.Class))
         collector.add((cznace, RDFS.label, Literal("Cznace", lang="cs")))
         collector.add((cznace, RDFS.label, Literal("Cznace", lang="en")))
         collector.add((cznace, SKOS.prefLabel, Literal("Cznace", lang="cs")))
         collector.add((cznace, SKOS.prefLabel, Literal("Cznace", lang="en")))
-        collector.add((cznace, RDFS.seeAlso, NSR.cznace))
+        collector.add((cznace, RDFS.seeAlso, NSR.Cznace))
     except Exception as e:
         logging.error(f"Error creating resource classes: {e}")
 
@@ -203,7 +203,7 @@ def create_resources(collector: Graph, data: pd.DataFrame) -> None:
             year_resource = NSR[f"year/{year}"]
             collector.add((year_resource, RDF.type, SKOS.Concept))
             collector.add((year_resource, RDF.type, SDMX_CODE.Area))
-            collector.add((year_resource, RDF.type, NSR.year))
+            collector.add((year_resource, RDF.type, NSR.Year))
             collector.add((year_resource, RDFS.label, Literal(year, lang="cs")))
             collector.add((year_resource, SKOS.prefLabel, Literal(year, lang="cs")))
             collector.add((year_resource, SKOS.inScheme, NSR.year))
@@ -217,10 +217,10 @@ def create_resources(collector: Graph, data: pd.DataFrame) -> None:
             region_name_resource = NSR[f"region_name/{index}"]
             collector.add((region_name_resource, RDF.type, SKOS.Concept))
             collector.add((region_name_resource, RDF.type, SDMX_CODE.Region))
-            collector.add((region_name_resource, RDF.type, NSR.region_name))
+            collector.add((region_name_resource, RDF.type, NSR.RegionName))
             collector.add((region_name_resource, RDFS.label, Literal(region_name, lang="cs")))
             collector.add((region_name_resource, SKOS.prefLabel, Literal(region_name, lang="cs")))
-            collector.add((region_name_resource, SKOS.inScheme, NSR.region_name))
+            collector.add((region_name_resource, SKOS.inScheme, NSR.regionName))
             collector.add((region_name_resource, SKOS.inScheme, SDMX_CODE.region))
 
         # Create resources for stapros
@@ -230,7 +230,7 @@ def create_resources(collector: Graph, data: pd.DataFrame) -> None:
         for index, stapro in enumerate(stapros):
             stapro_resource = NSR[f"stapro/{index}"]
             collector.add((stapro_resource, RDF.type, SKOS.Concept))
-            collector.add((stapro_resource, RDF.type, NSR.stapro))
+            collector.add((stapro_resource, RDF.type, NSR.Stapro))
             collector.add((stapro_resource, RDFS.label, Literal(stapro, lang="cs")))
             collector.add((stapro_resource, SKOS.prefLabel, Literal(stapro, lang="cs")))
             collector.add((stapro_resource, SKOS.inScheme, NSR.stapro))
@@ -242,7 +242,7 @@ def create_resources(collector: Graph, data: pd.DataFrame) -> None:
         for index, cznace in enumerate(cznaces):
             cznace_resource = NSR[f"cznace/{index}"]
             collector.add((cznace_resource, RDF.type, SKOS.Concept))
-            collector.add((cznace_resource, RDF.type, NSR.cznace))
+            collector.add((cznace_resource, RDF.type, NSR.Cznace))
             collector.add((cznace_resource, RDFS.label, Literal(cznace, lang="cs")))
             collector.add((cznace_resource, SKOS.prefLabel, Literal(cznace, lang="cs")))
             collector.add((cznace_resource, SKOS.inScheme, NSR.cznace))
@@ -269,13 +269,13 @@ def create_dimensions(collector: Graph) -> tuple:
         collector.add((year, RDFS.label, Literal("Rok", lang="cs")))
         collector.add((year, RDFS.label, Literal("Year", lang="en")))
         collector.add((year, RDFS.range, XSD.int))
-        collector.add((year, QB.codeList, NSR.year))
+        collector.add((year, QB.codeList, NSR.Year))
         collector.add((year, QB.concept, SDMX_CONCEPT.refPeriod))
         collector.add((year, RDFS.subPropertyOf, SDMX_DIMENSION.refPeriod))
 
         waste_category = NS.waste_category
         collector.add((waste_category, RDF.type, RDFS.Property))
-        collector.add((waste_category, RDF.type, OWL.Class))
+        collector.add((waste_category, RDF.type, QB.DimensionProperty))
         collector.add((waste_category, RDFS.label, Literal("Kategorie odpadu", lang="cs")))
         collector.add((waste_category, RDFS.label, Literal("Waste Category", lang="en")))
 
@@ -285,7 +285,7 @@ def create_dimensions(collector: Graph) -> tuple:
         collector.add((stapro, RDFS.label, Literal("Stapro", lang="cs")))
         collector.add((stapro, RDFS.label, Literal("Stapro", lang="en")))
         collector.add((stapro, RDFS.domain, waste_category))
-        collector.add((stapro, RDFS.range, NSR.stapro))
+        collector.add((stapro, RDFS.range, NSR.Stapro))
 
         cznace = NS.cznace
         collector.add((cznace, RDF.type, RDFS.Property))
@@ -293,11 +293,11 @@ def create_dimensions(collector: Graph) -> tuple:
         collector.add((cznace, RDFS.label, Literal("Cznace", lang="cs")))
         collector.add((cznace, RDFS.label, Literal("Cznace", lang="en")))
         collector.add((cznace, RDFS.domain, waste_category))
-        collector.add((cznace, RDFS.range, NSR.cznace))
+        collector.add((cznace, RDFS.range, NSR.Cznace))
 
         region = NS.region
         collector.add((region, RDF.type, RDFS.Property))
-        collector.add((region, RDF.type, OWL.Class))
+        collector.add((region, RDF.type, QB.DimensionProperty))
         collector.add((region, RDFS.label, Literal("Kraj", lang="cs")))
         collector.add((region, RDFS.label, Literal("Region", lang="en")))
 
@@ -307,7 +307,7 @@ def create_dimensions(collector: Graph) -> tuple:
         collector.add((region_name, RDFS.label, Literal("Název kraje", lang="cs")))
         collector.add((region_name, RDFS.label, Literal("Region name", lang="en")))
         collector.add((region_name, RDFS.domain, region))
-        collector.add((region_name, RDFS.range, NSR.region_name))
+        collector.add((region_name, RDFS.range, NSR.RegionName))
         collector.add((region_name, QB.concept, SDMX_CONCEPT.refArea))
         collector.add((region_name, RDFS.subPropertyOf, SDMX_DIMENSION.refArea))
 
@@ -316,7 +316,7 @@ def create_dimensions(collector: Graph) -> tuple:
         collector.add((region_area, RDFS.label, Literal("Rozloha kraje", lang="cs")))
         collector.add((region_area, RDFS.label, Literal("Region area", lang="en")))
         collector.add((region_area, RDFS.domain, region))
-        collector.add((region_area, RDFS.range, NSR.region_area))
+        collector.add((region_area, RDFS.range, XSD.float))
 
         return ([year, waste_category, region], [[], [stapro, cznace], [region_name, region_area]])
     except Exception as e:
@@ -337,6 +337,7 @@ def create_measures(collector: Graph) -> list:
         waste_per_capita = NS.waste_per_capita
         collector.add((waste_per_capita, RDF.type, RDFS.Property))
         collector.add((waste_per_capita, RDF.type, QB.MeasureProperty))
+        collector.add((waste_per_capita, RDFS.label, Literal("Odpad na obyvatele", lang="cs")))
         collector.add((waste_per_capita, RDFS.label, Literal("Waste Per Capita", lang="en")))
         collector.add((waste_per_capita, RDFS.range, XSD.float))
         collector.add((waste_per_capita, RDFS.subPropertyOf, SDMX_MEASURE.obsValue))
