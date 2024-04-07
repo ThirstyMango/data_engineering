@@ -170,7 +170,7 @@ def create_concepts(collector: Graph, data: pd.DataFrame) -> None:
         # Create resources for regions
         regions = data.drop_duplicates(subset=["region_name"])[["region_name", "region_id"]]
         for _, region_row in regions.iterrows():
-            region_resource = NSR[f"region_name/{region_row['region_id']}"]
+            region_resource = NSR[f"region/{region_row['region_id']}"]
             collector.add((region_resource, RDF.type, SKOS.Concept))
             collector.add((region_resource, RDF.type, SDMX_CODE.Region))
             collector.add((region_resource, SKOS.topConceptOf, SDMX_CODE.region))
