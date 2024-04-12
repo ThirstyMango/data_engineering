@@ -112,7 +112,8 @@ class IntegrityConstraints:
     IC7 = """
     ASK {
         ?sliceKey a qb:SliceKey .
-        FILTER NOT EXISTS { [a qb:DataStructureDefinition] qb:sliceKey ?sliceKey }
+        ?dataStructureDefinition a qb:DataStructureDefinition .
+        FILTER NOT EXISTS { ?dataStructureDefinition qb:sliceKey ?sliceKey }
     }
     """
 
