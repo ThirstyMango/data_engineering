@@ -44,7 +44,7 @@ def get_prov_data() -> Graph:
 
 
 def create_entities(collector: Graph):
-    dataset_regions = NS.DatasetRegions
+    dataset_regions = NS.WebPageRegions
     collector.add((dataset_regions, RDF.type, PROV.Entity))
     collector.add((dataset_regions, PROV.wasAttributedTo, NS.Wikipedia))
     collector.add((dataset_regions, PROV.atLocation, Literal("https://cs.wikipedia.org/wiki/Kraje_v_Česku", datatype=XSD.anyURI)))
@@ -107,7 +107,7 @@ def create_entities(collector: Graph):
     dim_regions = NS.DimRegions
     collector.add((dim_regions, RDF.type, PROV.Entity))
     collector.add((dim_regions, PROV.wasGeneratedBy, NS.ApacheAirflowActivity))
-    collector.add((dim_regions, PROV.hadPrimarySource, NS.DatasetRegions))
+    collector.add((dim_regions, PROV.hadPrimarySource, NS.WebPageRegions))
     collector.add((dim_regions, PROV.wasAttributedTo, NS.PavelKoupil))
 
     dim_years = NS.DimYears
@@ -135,28 +135,28 @@ def create_entities(collector: Graph):
     fact_waste_population = NS.FactWastePopulation
     collector.add((fact_waste_population, RDF.type, PROV.Entity))
     collector.add((fact_waste_population, PROV.wasGeneratedBy, NS.ApacheAirflowActivity))
-    collector.add((dim_years, PROV.wasInfluencedBy, NS.DatasetPopulation2014))
-    collector.add((dim_years, PROV.wasInfluencedBy, NS.DatasetPopulation2015))
-    collector.add((dim_years, PROV.wasInfluencedBy, NS.DatasetPopulation2016))
-    collector.add((dim_years, PROV.wasInfluencedBy, NS.DatasetPopulation2017))
-    collector.add((dim_years, PROV.wasInfluencedBy, NS.DatasetPopulation2018))
-    collector.add((dim_years, PROV.wasInfluencedBy, NS.DatasetPopulation2019))
-    collector.add((dim_years, PROV.wasInfluencedBy, NS.DatasetPopulation2020))
-    collector.add((dim_years, PROV.wasInfluencedBy, NS.DatasetPopulation2021))
-    collector.add((dim_years, PROV.wasInfluencedBy, NS.DatasetPopulation2022))
-    collector.add((dim_years, PROV.hadPrimarySource, NS.DatasetWaste))
+    collector.add((fact_waste_population, PROV.wasInfluencedBy, NS.DatasetPopulation2014))
+    collector.add((fact_waste_population, PROV.wasInfluencedBy, NS.DatasetPopulation2015))
+    collector.add((fact_waste_population, PROV.wasInfluencedBy, NS.DatasetPopulation2016))
+    collector.add((fact_waste_population, PROV.wasInfluencedBy, NS.DatasetPopulation2017))
+    collector.add((fact_waste_population, PROV.wasInfluencedBy, NS.DatasetPopulation2018))
+    collector.add((fact_waste_population, PROV.wasInfluencedBy, NS.DatasetPopulation2019))
+    collector.add((fact_waste_population, PROV.wasInfluencedBy, NS.DatasetPopulation2020))
+    collector.add((fact_waste_population, PROV.wasInfluencedBy, NS.DatasetPopulation2021))
+    collector.add((fact_waste_population, PROV.wasInfluencedBy, NS.DatasetPopulation2022))
+    collector.add((fact_waste_population, PROV.hadPrimarySource, NS.DatasetWaste))
     collector.add((fact_waste_population, PROV.wasAttributedTo, NS.PavelKoupil))
 
     dim_expenses_categories = NS.DimExpensesCategories
     collector.add((dim_expenses_categories, RDF.type, PROV.Entity))
     collector.add((dim_expenses_categories, PROV.wasGeneratedBy, NS.ApacheAirflowActivity))
-    collector.add((dim_years, PROV.hadPrimarySource, NS.DatasetExpenses))
+    collector.add((dim_expenses_categories, PROV.hadPrimarySource, NS.DatasetExpenses))
     collector.add((dim_expenses_categories, PROV.wasAttributedTo, NS.PavelKoupil))
 
     fact_expenses = NS.FactExpenses
     collector.add((fact_expenses, RDF.type, PROV.Entity))
     collector.add((fact_expenses, PROV.wasGeneratedBy, NS.ApacheAirflowActivity))
-    collector.add((dim_years, PROV.hadPrimarySource, NS.DatasetExpenses))
+    collector.add((fact_expenses, PROV.hadPrimarySource, NS.DatasetExpenses))
     collector.add((fact_expenses, PROV.wasAttributedTo, NS.PavelKoupil))
     
 
@@ -165,7 +165,6 @@ def create_agents(collector: Graph):
     collector.add((apache_airflow, RDF.type, PROV.SoftwareAgent))
     collector.add((apache_airflow, RDF.type, PROV.Agent))
     collector.add((apache_airflow, PROV.actedOnBehalfOf, NS.PavelKoupil))
-    #collector.add((apache_airflow, PROV.atLocation, URIRef("file://TODO")))
     collector.add((apache_airflow, FOAF.name, Literal("Apache Airflow", lang="en")))
     
     author = NS.PavelKoupil
@@ -201,7 +200,7 @@ def create_activities(collector: Graph):
     collector.add((airflow_activity, RDF.type, PROV.Activity))
     collector.add((airflow_activity, PROV.startedAtTime, Literal("2024-03-25T12:00:00", datatype=XSD.dateTime)))
     collector.add((airflow_activity, PROV.endedAtTime, Literal("2024-03-25T12:01:00", datatype=XSD.dateTime)))
-    collector.add((airflow_activity, PROV.used, NS.DatasetRegions))
+    collector.add((airflow_activity, PROV.used, NS.WebPageRegions))
     collector.add((airflow_activity, PROV.used, NS.DatasetPopulation2014))
     collector.add((airflow_activity, PROV.used, NS.DatasetPopulation2015))
     collector.add((airflow_activity, PROV.used, NS.DatasetPopulation2016))

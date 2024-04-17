@@ -44,15 +44,14 @@ def get_prov_data() -> Graph:
 
 
 def create_entities(collector: Graph):
-    dataset_regions = NS.DatasetRegions
+    dataset_regions = NS.WebPageRegions
     collector.add((dataset_regions, RDF.type, PROV.Entity))
     collector.add((dataset_regions, PROV.wasAttributedTo, NS.Wikipedia))
-    collector.add((dataset_regions, PROV.atLocation, Literal("https://cs.wikipedia.org/wiki/Kraje_v_Česku", datatype=XSD.anyURI)))
     
     dim_regions = NS.DimRegions
     collector.add((dim_regions, RDF.type, PROV.Entity))
     collector.add((dim_regions, PROV.wasGeneratedBy, NS.ApacheAirflowActivity))
-    collector.add((dim_regions, PROV.wasDerivedFrom, NS.DatasetRegions))
+    collector.add((dim_regions, PROV.wasDerivedFrom, NS.WebPageRegions))
     collector.add((dim_regions, PROV.wasAttributedTo, NS.PavelKoupil))
     
 
@@ -60,7 +59,6 @@ def create_agents(collector: Graph):
     apache_airflow = NS.ApacheAirflow
     collector.add((apache_airflow, RDF.type, PROV.Agent)) #SoftwareAgent
     collector.add((apache_airflow, PROV.actedOnBehalfOf, NS.PavelKoupil))
-    #collector.add((apache_airflow, PROV.atLocation, URIRef("file://TODO")))
     collector.add((apache_airflow, FOAF.name, Literal("Apache Airflow", lang="en")))
     
     author = NS.PavelKoupil
@@ -86,10 +84,8 @@ def create_activities(collector: Graph):
     collector.add((airflow_activity, RDF.type, PROV.Activity))
     collector.add((airflow_activity, PROV.startedAtTime, Literal("2024-03-25T12:00:00", datatype=XSD.dateTime)))
     collector.add((airflow_activity, PROV.endedAtTime, Literal("2024-03-25T12:01:00", datatype=XSD.dateTime)))
-    collector.add((airflow_activity, PROV.used, NS.DatasetRegions))
+    collector.add((airflow_activity, PROV.used, NS.WebPageRegions))
     collector.add((airflow_activity, PROV.wasAssociatedWith, NS.ApacheAirflow))
-    
-    
 
 def create_prov_data(output_path = "."):
     prov_data = get_prov_data()
