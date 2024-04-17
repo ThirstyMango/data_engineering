@@ -33,8 +33,8 @@ import sys
 logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")
 
 # Define namespaces
-NS = Namespace("https://ndbi046.pavel.koupil/ontology#")
-NSR = Namespace("https://ndbi046.pavel.koupil/resources/")
+NS = Namespace("https://ksi.mff.cuni.cz/~koupil/232-NDBI046/ontology#")
+NSR = Namespace("https://ksi.mff.cuni.cz/~koupil/232-NDBI046/resources/")
 RDFS = Namespace("http://www.w3.org/2000/01/rdf-schema#")
 
 def load_csv_file_as_dataframe(file_path: str) -> pd.DataFrame:

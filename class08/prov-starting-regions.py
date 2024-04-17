@@ -26,8 +26,8 @@
 from rdflib import Graph, Literal, Namespace, URIRef, BNode
 from rdflib.namespace import RDF, FOAF, XSD, PROV
 
-NSP = Namespace("https://ndbi046.pavel.koupil/provenance#")
-NSR = Namespace("https://ndbi046.pavel.koupil/resources/")
+NSP = Namespace("https://ksi.mff.cuni.cz/~koupil/232-NDBI046/provenance#")
+NSR = Namespace("https://ksi.mff.cuni.cz/~koupil/232-NDBI046/resources/")
 
 def get_prov_data() -> Graph:
     result = Graph()
