@@ -23,15 +23,20 @@
 
 #!/usr/bin/env python3
 
-from rdflib import Graph, Literal, Namespace, URIRef, BNode
+from rdflib import Graph, Literal, Namespace, URIRef
 from rdflib.namespace import RDF, FOAF, XSD, PROV
+import logging, sys
 
 NS = Namespace("https://ksi.mff.cuni.cz/~koupil/232-NDBI046#")
 
-def get_prov_data() -> Graph:
-    result = Graph()
+def create_prov_data() -> Graph:
+    """
+    Generate provenance data graph.
 
-    # Bind namespaces to prefixes
+    Returns:
+        Graph: RDFLib graph containing provenance data.
+    """
+    result = Graph()
     result.bind("", NS)
     result.bind("rdf", RDF)
     result.bind("xsd", XSD)
@@ -43,7 +48,13 @@ def get_prov_data() -> Graph:
     return result
 
 
-def create_entities(collector: Graph):
+def create_entities(collector: Graph) -> None:
+    """
+    Create entities in the provenance data graph.
+
+    Args:
+        collector (Graph): The RDFLib graph to add entities to.
+    """
     dataset_regions = NS.WebPageRegions
     collector.add((dataset_regions, RDF.type, PROV.Entity))
     collector.add((dataset_regions, PROV.wasAttributedTo, NS.Wikipedia))
@@ -55,7 +66,13 @@ def create_entities(collector: Graph):
     collector.add((dim_regions, PROV.wasAttributedTo, NS.PavelKoupil))
     
 
-def create_agents(collector: Graph):
+def create_agents(collector: Graph) -> None:
+    """
+    Create agents in the provenance data graph.
+
+    Args:
+        collector (Graph): The RDFLib graph to add agents to.
+    """
     apache_airflow = NS.ApacheAirflow
     collector.add((apache_airflow, RDF.type, PROV.Agent)) #SoftwareAgent
     collector.add((apache_airflow, PROV.actedOnBehalfOf, NS.PavelKoupil))
@@ -79,7 +96,13 @@ def create_agents(collector: Graph):
     collector.add((wikipedia, FOAF.homepage, Literal("https://en.wikipedia.org/wiki/Main_Page", datatype=XSD.anyURI)))
     
 
-def create_activities(collector: Graph):
+def create_activities(collector: Graph) -> None:
+    """
+    Create activities in the provenance data graph.
+
+    Args:
+        collector (Graph): The RDFLib graph to add activities to.
+    """
     airflow_activity = NS.ApacheAirflowActivity
     collector.add((airflow_activity, RDF.type, PROV.Activity))
     collector.add((airflow_activity, PROV.startedAtTime, Literal("2024-03-25T12:00:00", datatype=XSD.dateTime)))
@@ -87,10 +110,11 @@ def create_activities(collector: Graph):
     collector.add((airflow_activity, PROV.used, NS.WebPageRegions))
     collector.add((airflow_activity, PROV.wasAssociatedWith, NS.ApacheAirflow))
 
-def create_prov_data(output_path = "."):
-    prov_data = get_prov_data()
-    prov_data.serialize(format="trig", destination = "regions.trig")
-
 
 if __name__ == "__main__":
-    create_prov_data()
+    if len(sys.argv) != 2:
+        logging.error("Usage: python script.py <output_file_path>")
+        sys.exit(1)
+    
+    prov_data = create_prov_data()
+    prov_data.serialize(format="trig", destination=sys.argv[1])
