@@ -28,11 +28,9 @@ from rdflib.namespace import RDF, XSD, DCAT, DCTERMS, FOAF, RDFS
 import logging, sys
 
 NDBI = Namespace("https://ksi.mff.cuni.cz/~koupil/232-NDBI046/resources")
-EUROVOC = Namespace("http://eurovoc.europa.eu/")
-EUA = Namespace("http://publications.europa.eu/resource/authority/")
 VCARD = Namespace("https://www.w3.org/TR/vcard-rdf/")
 
-def create_prov_data() -> Graph:
+def create_catalog_description() -> Graph:
     result = Graph()
     result.bind("ndbi", NDBI)
     result.bind("rdf", RDF)
@@ -115,5 +113,5 @@ if __name__ == "__main__":
         logging.error("Usage: python script.py <output_file_path>")
         sys.exit(1)
     
-    prov_data = create_prov_data()
+    prov_data = create_catalog_description()
     prov_data.serialize(format="turtle", destination=sys.argv[1])

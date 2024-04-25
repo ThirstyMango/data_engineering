@@ -29,7 +29,7 @@ import logging, sys
 
 NDBI = Namespace("https://ksi.mff.cuni.cz/~koupil/232-NDBI046/resources")
 
-def create_prov_data() -> Graph:
+def create_catalog_description() -> Graph:
     result = Graph()
     result.bind("ndbi", NDBI)
     result.bind("rdf", RDF)
@@ -79,5 +79,5 @@ if __name__ == "__main__":
         logging.error("Usage: python script.py <output_file_path>")
         sys.exit(1)
     
-    prov_data = create_prov_data()
+    prov_data = create_catalog_description()
     prov_data.serialize(format="turtle", destination=sys.argv[1])
