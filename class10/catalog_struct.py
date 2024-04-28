@@ -79,5 +79,5 @@ if __name__ == "__main__":
         logging.error("Usage: python script.py <output_file_path>")
         sys.exit(1)
     
-    prov_data = create_catalog_description()
-    prov_data.serialize(format="turtle", destination=sys.argv[1])
+    data_catalog = create_catalog_description()
+    data_catalog.serialize(format="turtle", destination=sys.argv[1])

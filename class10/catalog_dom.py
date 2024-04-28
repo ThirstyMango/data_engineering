@@ -57,8 +57,6 @@ def create_catalog(collector: Graph) -> None:
     # Domain metadata
     collector.add((catalog, DCTERMS.title, Literal("NDBI046 Data Catalog 2023/2024", lang="en")))
     collector.add((catalog, DCTERMS.title, Literal("NDBI046 Datový katalog 2023/2024", lang="cs")))
-    collector.add((catalog, RDFS.label, Literal("NDBI046 Data Catalog 2023/2024", lang="en")))
-    collector.add((catalog, RDFS.label, Literal("NDBI046 Datový katalog 2023/2024", lang="cs")))
 
 
 def create_publisher(collector: Graph) -> None:
@@ -97,8 +95,8 @@ def create_dataset(collector: Graph) -> None:
     collector.add((waste_dataset, DCAT.keyword, Literal("kraje", lang="cs")))
     collector.add((waste_dataset, DCAT.keyword, Literal("obyvatelstvo", lang="cs")))
     collector.add((waste_dataset, DCAT.theme, EUROVOC["4259"]))
-    collector.add((waste_dataset, DCAT.theme, EUROVOC["4259"]))
-    collector.add((waste_dataset, DCAT.theme, EUROVOC["4259"]))
+    collector.add((waste_dataset, DCAT.theme, EUROVOC["1158"]))
+    collector.add((waste_dataset, DCAT.theme, EUROVOC["7816"]))
     collector.add((waste_dataset, DCTERMS.spatial, EUA["country/CZE"]))
 
     periodOfTime = BNode()
@@ -148,5 +146,5 @@ if __name__ == "__main__":
         logging.error("Usage: python script.py <output_file_path>")
         sys.exit(1)
     
-    prov_data = create_catalog_description()
-    prov_data.serialize(format="turtle", destination=sys.argv[1])
+    data_catalog = create_catalog_description()
+    data_catalog.serialize(format="turtle", destination=sys.argv[1])
