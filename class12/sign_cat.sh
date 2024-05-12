@@ -1,3 +1,5 @@
+#!/bin/bash
+
 openssl dgst \
   -sha256 \
   -sign private.key \
