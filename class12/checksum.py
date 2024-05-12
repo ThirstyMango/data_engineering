@@ -138,7 +138,6 @@ def create_distributions(collector: Graph, csv_dist: str, ttl_dist:str) -> None:
         csv_file = TextIOWrapper(file)  # Wrap the file object with TextIOWrapper
         csv_checksum = sha1(csv_file.read().encode()).hexdigest()
 
-
         csv_checksum_node = BNode()        
         collector.add((csv_distribution, SPDX.checksum, csv_checksum_node))
         collector.add((csv_checksum_node, RDF.type, SPDX.Checksum))
@@ -164,12 +163,12 @@ def create_distributions(collector: Graph, csv_dist: str, ttl_dist:str) -> None:
         ttl_file = TextIOWrapper(file)  # Wrap the file object with TextIOWrapper
         ttl_checksum = sha1(ttl_file.read().encode()).hexdigest()
 
-
         ttl_checksum_node = BNode()        
         collector.add((ttl_distribution, SPDX.checksum, ttl_checksum_node))
         collector.add((ttl_checksum_node, RDF.type, SPDX.Checksum))
         collector.add((ttl_checksum_node, SPDX.algorithm, SPDX.checksumAlgorithm_sha1))
         collector.add((ttl_checksum_node, SPDX.checksumValue, Literal(ttl_checksum, datatype=XSD.hexBinary)))
+
 
 if __name__ == "__main__":
     if len(sys.argv) != 4:
