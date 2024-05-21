@@ -134,9 +134,8 @@ def create_distributions(collector: Graph, csv_dist: str, ttl_dist:str) -> None:
     collector.add((csv_distribution, DCTERMS.title, Literal("CSV distribuce datové sady 'Produkce odpadů v České republice podle zdrojů odpadů a regionů v letech 2014 až 2022'", lang="cs")))
 
     # Checksum
-    with open(csv_dist, "rb") as file:  # Open the file in binary mode
-        csv_file = TextIOWrapper(file)  # Wrap the file object with TextIOWrapper
-        csv_checksum = sha1(csv_file.read().encode()).hexdigest()
+    with open(csv_dist, "rb") as file:
+        csv_checksum = sha1(file.read()).hexdigest()
 
         csv_checksum_node = BNode()        
         collector.add((csv_distribution, SPDX.checksum, csv_checksum_node))
@@ -159,9 +158,8 @@ def create_distributions(collector: Graph, csv_dist: str, ttl_dist:str) -> None:
     collector.add((ttl_distribution, DCTERMS.title, Literal("RDF turtle distribuce datové sady 'Produkce odpadů v České republice podle zdrojů odpadů a regionů v letech 2014 až 2022'", lang="cs")))
 
     # Checksum
-    with open(ttl_dist, "rb") as file:  # Open the file in binary mode
-        ttl_file = TextIOWrapper(file)  # Wrap the file object with TextIOWrapper
-        ttl_checksum = sha1(ttl_file.read().encode()).hexdigest()
+    with open(ttl_dist, "rb") as file:
+        ttl_checksum = sha1(file.read()).hexdigest()
 
         ttl_checksum_node = BNode()        
         collector.add((ttl_distribution, SPDX.checksum, ttl_checksum_node))
