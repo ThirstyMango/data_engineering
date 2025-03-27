@@ -116,15 +116,16 @@ def etl_regions():
         )
 
         urls = [
-            "https://www.czso.cz/documents/10180/20549019/1504101.xlsx/013dd504-4f1d-455e-90b9-b51cbd2ee6a3?version=1.3",
-            "https://www.czso.cz/documents/10180/32906856/1604101.xlsx/1b3e6a67-f183-455f-84a2-bfb32f4d527d?version=1.2",
-            "https://www.czso.cz/documents/10180/46120827/1704101.xlsx/c695bd78-0538-498e-bd0c-2d1329e0673e?version=1.3",
-            "https://www.czso.cz/documents/10180/61165702/1804101.xlsx/4f758002-78a6-4eba-be69-ae6277f376ad?version=1.5",
-            "https://www.czso.cz/documents/10180/91195091/1904101.xlsx/77352eb9-2d15-4c73-b48c-9045236acde0?version=1.3",
-            "https://www.czso.cz/documents/10180/122245259/2004101.xlsx/e16c2895-cb69-44cc-ac91-fb7b7ee75d0c?version=1.5",
-            "https://www.czso.cz/documents/10180/141845536/2104101.xlsx/93cb3e4c-0f2c-4de4-8a97-3c6116113de6?version=1.7",
-            "https://www.czso.cz/documents/10180/164986141/2204101.xlsx/43b4ff20-55ce-4423-bb6a-c965c682e491?version=1.3",
-            "https://www.czso.cz/documents/10180/190876467/2304101.xlsx/c8f1d7b9-6cd3-4c71-bcb7-0dc3f6e5bc9a?version=1.1",
+            "https://csu.gov.cz/docs/107508/8d6a0ddd-2e7f-587c-def7-7aaffcbe6b26/1504101.xlsx?version=1.0",
+            "https://csu.gov.cz/docs/107508/7cd8a795-35a2-2275-231f-e49818300ba0/1604101.xlsx?version=1.0",
+            "https://csu.gov.cz/docs/107508/8c727482-0e43-b738-ac2a-a8b88e773383/1704101.xlsx?version=1.0",
+            "https://csu.gov.cz/docs/107508/9f799d93-8b7c-3297-96b8-dd60899769bb/1804101.xlsx?version=1.0",
+            "https://csu.gov.cz/docs/107508/37627ddc-ef45-bcd5-1633-9a8d828c97c9/1904101.xlsx?version=1.0",
+            "https://csu.gov.cz/docs/107508/b2f68e40-40dc-a862-9b2d-14409aeb1f2f/2004101.xlsx?version=1.0",
+            "https://csu.gov.cz/docs/107508/99d49312-3459-5111-a1a9-ee0c595ee5dc/2104101.xlsx?version=1.0",
+            "https://csu.gov.cz/docs/107508/812c556e-1848-0e8c-c3ea-b9785aae2dcd/2204101.xlsx?version=1.0",
+            "https://csu.gov.cz/docs/107508/6a814cc6-4cb4-cdac-2fcf-ca892c32a677/2304101.xlsx?version=1.0",
+            "https://csu.gov.cz/docs/107508/cab2ae2d-353e-df47-ec66-11959eebce37/2404101.xlsx?version=1.1",
         ]
         population_data_file = extract_population_data(urls)
         waste_data_file = extract_waste_data(
